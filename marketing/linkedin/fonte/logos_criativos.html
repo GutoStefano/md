@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=block">
+<style>
+  :root { --bg: #0D1118; --iv: #F2EFEA; --go: #D6B27C; --dg: #A97C42; --br: #F6DFAE; --si: #AEB4BD; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1290px; background: #1A1F27; font-family: Poppins, sans-serif; color: #E9EAEC; padding: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 400px); gap: 21px; }
+  .card { background: #11151C; border-radius: 14px; overflow: hidden; }
+  .card > svg { display: block; width: 400px; height: 400px; }
+  .info { padding: 12px 16px 16px; display: flex; gap: 14px; align-items: center; justify-content: space-between; }
+  .t b { font-weight: 600; font-size: 17px; display: block; }
+  .t span { font-weight: 300; font-size: 12.5px; line-height: 1.35; color: #AEB4BD; display: block; margin-top: 2px; }
+  .mini { display: flex; gap: 8px; align-items: center; flex: none; }
+  .mini svg { border-radius: 50%; display: block; }
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <clipPath id="sq"><rect x="66" y="66" width="268" height="268" rx="34"/></clipPath>
+  <clipPath id="ced"><rect x="40" y="86" width="320" height="238"/></clipPath>
+
+  <symbol id="m1" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0D1118"/>
+    <polygon points="70,80 130,80 230,270 170,270" fill="#AEB4BD"/>
+    <polygon points="330,80 270,80 170,270 230,270" fill="#A97C42"/>
+    <polygon points="200,213 230,270 170,270" fill="#F6DFAE"/>
+    <rect x="70" y="80" width="60" height="240" fill="#F2EFEA"/>
+    <rect x="270" y="80" width="60" height="240" fill="#D6B27C"/>
+  </symbol>
+
+  <symbol id="m2" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0D1118"/>
+    <g clip-path="url(#sq)">
+      <rect x="66" y="66" width="268" height="268" fill="#F2EFEA"/>
+      <polygon points="66,300 134,122 200,238 266,122 334,300 334,334 66,334" fill="#D6B27C"/>
+      <polyline points="66,300 134,122 200,238 266,122 334,300" fill="none" stroke="#0D1118" stroke-width="12" stroke-linejoin="miter" stroke-miterlimit="6"/>
+    </g>
+  </symbol>
+
+  <symbol id="m3" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0D1118"/>
+    <rect x="58" y="92" width="284" height="42" rx="6" fill="#D6B27C"/>
+    <rect x="90" y="134" width="46" height="186" fill="#F2EFEA"/>
+    <rect x="264" y="134" width="46" height="186" fill="#F2EFEA"/>
+    <polygon points="146,146 254,146 200,246" fill="#D6B27C"/>
+  </symbol>
+
+  <symbol id="m4" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0D1118"/>
+    <g clip-path="url(#ced)" fill="none" stroke-linejoin="miter" stroke-miterlimit="20">
+      <path d="M92 324 V70 L200 232 L308 70 V324" stroke="#D6B27C" stroke-width="78"/>
+      <path d="M92 330 V70 L200 232 L308 70 V330" stroke="#0D1118" stroke-width="60"/>
+      <path d="M92 330 V70 L200 232 L308 70 V330" stroke="#D6B27C" stroke-width="42"/>
+      <path d="M92 332 V70 L200 232 L308 70 V332" stroke="#0D1118" stroke-width="24"/>
+      <path d="M92 332 V70 L200 232 L308 70 V332" stroke="#F2EFEA" stroke-width="8"/>
+    </g>
+  </symbol>
+
+  <symbol id="m5" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0D1118"/>
+    <polygon points="50,320 150,90 250,320" fill="#F2EFEA"/>
+    <polygon points="150,320 250,90 350,320" fill="#D6B27C"/>
+    <polygon points="200,205 250,320 150,320" fill="#A97C42"/>
+  </symbol>
+
+  <symbol id="m6" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0D1118"/>
+    <polygon points="200,130 270,200 200,270 130,200" fill="#F6DFAE"/>
+    <polygon points="150,80 270,200 150,320 30,200" fill="none" stroke="#F2EFEA" stroke-width="15" stroke-linejoin="miter"/>
+    <polygon points="250,80 370,200 250,320 130,200" fill="none" stroke="#D6B27C" stroke-width="15" stroke-linejoin="miter"/>
+  </symbol>
+</defs></svg>
+
+<div class="grid">
+  <div class="card"><svg id="a1"><use href="#m1"/></svg><div class="info"><div class="t"><b>1. Dobra</b><span>Uma fita dobrada vira M; as duas partes se cruzam no centro</span></div><div class="mini"><svg width="64" height="64"><use href="#m1" width="64" height="64"/></svg><svg width="32" height="32"><use href="#m1" width="32" height="32"/></svg></div></div></div>
+  <div class="card"><svg id="a2"><use href="#m2"/></svg><div class="info"><div class="t"><b>2. Encaixe</b><span>Duas peças que se encaixam; a linha do encaixe desenha o M</span></div><div class="mini"><svg width="64" height="64"><use href="#m2" width="64" height="64"/></svg><svg width="32" height="32"><use href="#m2" width="32" height="32"/></svg></div></div></div>
+  <div class="card"><svg id="a3"><use href="#m3"/></svg><div class="info"><div class="t"><b>3. Mesa</b><span>O M é uma mesa: tampo, pernas e o triângulo do negócio fechado</span></div><div class="mini"><svg width="64" height="64"><use href="#m3" width="64" height="64"/></svg><svg width="32" height="32"><use href="#m3" width="32" height="32"/></svg></div></div></div>
+  <div class="card"><svg id="a4"><use href="#m4"/></svg><div class="info"><div class="t"><b>4. Cédula</b><span>Linhas paralelas como as gravuras de dinheiro e títulos</span></div><div class="mini"><svg width="64" height="64"><use href="#m4" width="64" height="64"/></svg><svg width="32" height="32"><use href="#m4" width="32" height="32"/></svg></div></div></div>
+  <div class="card"><svg id="a5"><use href="#m5"/></svg><div class="info"><div class="t"><b>5. Picos</b><span>Duas montanhas se sobrepõem; onde se unem nasce uma terceira</span></div><div class="mini"><svg width="64" height="64"><use href="#m5" width="64" height="64"/></svg><svg width="32" height="32"><use href="#m5" width="32" height="32"/></svg></div></div></div>
+  <div class="card"><svg id="a6"><use href="#m6"/></svg><div class="info"><div class="t"><b>6. Núcleo</b><span>Dois losangos com um centro em comum, como um encontro de empresas</span></div><div class="mini"><svg width="64" height="64"><use href="#m6" width="64" height="64"/></svg><svg width="32" height="32"><use href="#m6" width="32" height="32"/></svg></div></div></div>
+</div>
+</body></html>

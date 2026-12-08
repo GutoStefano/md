@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>{{ titulo_doc|default((eyebrow|default("Estudo Setorial")) ~ " — " ~ (title|default(sector)) ~ " — MergeDesk") }}</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" />
+<style>
+  :root{
+    --ink:#2E3A44; --ink2:#4C5F6B; --mut:#7E939C; --soft:#B0C2C6;
+    --line:#DDE4E1; --surface:#EEF1EF; --cream:#F6F4EE; --acc:var(--ink2);
+    --disp:'Fraunces',Georgia,'Times New Roman',serif;
+    --sans:'Manrope',"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  }
+  *{ -webkit-print-color-adjust:exact; print-color-adjust:exact; box-sizing:border-box; }
+  @page{ size:A4; margin:20mm 14mm 24mm 14mm;
+    @bottom-left{ content:"{{ footer_txt|safe }}"; font:500 7pt 'Manrope',"Segoe UI",Arial,sans-serif;
+      letter-spacing:.1px; color:#7E939C; border-top:1px solid #DDE4E1; padding-top:2mm;
+      vertical-align:top; text-align:left; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    @bottom-right{ content:"{{ aviso_txt|default('Confidencial')|safe }}"; font:500 7pt 'Manrope',"Segoe UI",Arial,sans-serif;
+      letter-spacing:.1px; color:#7E939C; border-top:1px solid #DDE4E1; padding-top:2mm;
+      vertical-align:top; text-align:right; width:{{ '60mm' if marca else '22mm' }}; white-space:nowrap; } }
+  html,body{ margin:0; padding:0; }
+  body{ font-family:var(--sans); color:var(--ink); font-size:10.5pt; line-height:1.55; }
+
+  /* rodapé: caixas de margem do @page (ficam FORA da área de texto, então o corpo nunca é coberto) */
+
+  /* ---------- cover (Institucional centrado) ----------
+     a capa ocupa a folha A4 inteira: a 1ª página não tem margem nem rodapé (@page :first) */
+  @page :first{ margin:0;
+    @bottom-left{ content:none; border:0; } @bottom-right{ content:none; border:0; } }
+  .cover{ break-after:page; page-break-after:always; width:210mm; height:296.5mm; margin:0 auto;
+    background:var(--cream); position:relative; overflow:hidden;
+    display:flex; flex-direction:column; align-items:center; text-align:center;
+    padding:70mm 30mm 26mm; }
+  .cover::before{ content:""; position:absolute; inset:12mm; border:1px solid var(--line); border-radius:4px; pointer-events:none; }
+  @media screen{ .cover{ margin:0 auto 10mm; } }
+  .cover .logo{ width:26mm; height:26mm; }
+  .cover .eyebrow{ margin-top:12mm; font-size:11.5pt; letter-spacing:6px;
+    color:var(--mut); text-transform:uppercase; font-weight:600; }
+  .cover h1{ font-family:var(--disp); font-weight:600; font-size:32pt; line-height:1.12;
+    margin:7mm 0 0; color:var(--ink); max-width:150mm; }
+  .cover .rule{ width:16mm; height:2.5px; background:var(--acc); margin:8mm 0; border-radius:2px; }
+  /* modelo do fundo (Config › Modelo dos relatórios) */
+  .cover .logo-img{ max-width:70mm; max-height:26mm; object-fit:contain; }
+  .cover .logo-img.placa{ background:#fff; padding:3mm 4.5mm; border-radius:2mm; max-height:32mm; max-width:78mm; }
+  .cover.pos-esquerda{ align-items:flex-start; text-align:left; padding-left:26mm; }
+  .cover.pos-base{ padding-top:150mm; }
+  .cover .sub{ font-size:12.5pt; color:var(--mut); }
+  .cover .spacer{ flex:1; }
+  .cover .meta{ font-size:10.5pt; color:var(--mut); line-height:1.9; }
+  .cover .conf{ margin-top:8mm; font-size:9pt; letter-spacing:3px;
+    color:var(--soft); text-transform:uppercase; }
+
+  /* ---------- body ---------- */
+  .content h1{ font-family:var(--disp); font-size:19pt; font-weight:600; color:var(--ink); margin:0 0 4mm; }
+  .content h2{ font-family:var(--disp); font-size:15pt; font-weight:600; color:#fff;
+    background:linear-gradient(135deg,var(--ink),var(--ink2));
+    padding:3mm 5mm; border-radius:6px; margin:9mm 0 4mm; page-break-after:avoid; }
+  .content h3{ font-size:12pt; font-weight:700; color:var(--ink); margin:6mm 0 2mm;
+    border-left:3px solid var(--acc); padding-left:3mm; page-break-after:avoid; }
+  .content h4{ font-size:10.5pt; font-weight:700; color:var(--ink2); margin:4mm 0 1mm; }
+  .content p{ margin:0 0 2.6mm; text-align:justify; }
+  .content ul,.content ol{ margin:0 0 3mm; padding-left:6mm; }
+  .content li{ margin:0 0 1.2mm; }
+  .content strong{ color:var(--ink); font-weight:600; }
+  .content a{ color:var(--ink2); text-decoration:none; }
+  .content blockquote{ margin:3mm 0; padding:2mm 5mm; background:var(--surface);
+    border-left:3px solid var(--acc); color:var(--ink2); }
+  .content hr{ border:none; border-top:1px solid var(--line); margin:6mm 0; }
+
+  table{ width:100%; border-collapse:collapse; margin:3mm 0 5mm; font-size:9pt; }
+  thead{ display:table-header-group; }
+  tr{ page-break-inside:avoid; }
+  th{ background:var(--ink); color:#fff; text-align:left; padding:2mm 3mm; font-weight:600; }
+  td{ padding:2mm 3mm; border-bottom:1px solid var(--line); vertical-align:top;
+    word-break:normal; overflow-wrap:break-word; hyphens:manual; }
+  td .nw{ white-space:nowrap; }
+  tbody tr:nth-child(even){ background:var(--surface); }
+  /* números (colunas alinhadas à direita) nunca quebram no meio */
+  td[style*="right"], th[style*="right"]{ white-space:nowrap; word-break:normal; overflow-wrap:normal; }
+  td .sub{ display:block; font-size:7.5pt; color:var(--mut); }
+
+  code{ background:var(--surface); padding:0 2px; border-radius:3px; font-size:9pt; }
+
+  /* indicadores e barras (relatório para investidores): seguem as cores e o desenho do modelo */
+  .r-kpis{ display:grid; gap:2.6mm; margin:1mm 0 5mm; }
+  .r-kpi{ background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:3.2mm 2mm; text-align:center; }
+  .r-kpi-v{ font-family:var(--disp); font-size:19pt; font-weight:600; color:var(--ink); line-height:1.1; }
+  .r-kpi-r{ font-size:8.2pt; color:var(--mut); line-height:1.3; margin-top:1.4mm; }
+  .r-bars{ margin:2mm 0 5mm; }
+  .r-bar{ display:flex; align-items:center; gap:3mm; margin:1.5mm 0; }
+  .r-bar-l{ width:30mm; font-weight:600; font-size:9.5pt; }
+  .r-bar-t{ flex:1; background:var(--surface); border-radius:4px; height:6.5mm; }
+  .r-bar-f{ height:100%; border-radius:4px; background:linear-gradient(90deg,var(--ink),var(--mut)); }
+  .r-bar-n{ width:12mm; text-align:right; font-weight:700; font-size:10pt; }
+  .r-bar-d{ width:34mm; color:var(--mut); font-size:8.3pt; }
+  .r-mut{ color:var(--mut); }
+{% if marca %}{{ marca.css|safe }}{% endif %}
+</style>
+</head>
+<body>
+
+  {% if marca and marca.ppt_a4 %}
+  <section class="cover ppt">
+    {% for c in marca.ppt_a4 %}<div class="ppt-ov" style="{{ c.css }}">{{ c.texto }}</div>
+    {% endfor %}
+  </section>
+  {% else %}
+  <section class="cover{% if marca and marca.classes %} {{ marca.classes }}{% endif %}">
+    {% if marca %}{% if marca.logo %}<img class="logo-img{% if marca.placa %} placa{% endif %}" src="{{ marca.logo }}" alt="" />{% endif %}
+    {% else %}<svg viewBox="0 0 46 46" class="logo" aria-hidden="true">
+      <circle cx="23" cy="23" r="20.5" fill="none" stroke="#7E939C" stroke-width="1.4"/>
+      <circle cx="23" cy="23" r="12.5" fill="none" stroke="#C4D0CE" stroke-width="1"/>
+      <line x1="2.5" y1="23" x2="43.5" y2="23" stroke="#C4D0CE" stroke-width="1"/>
+      <line x1="23" y1="2.5" x2="23" y2="43.5" stroke="#C4D0CE" stroke-width="1"/>
+      <path d="M23 23 L23 2.5 A20.5 20.5 0 0 1 41 13 Z" fill="#4C5F6B" opacity=".32"/>
+      <circle cx="33.5" cy="13.8" r="3.1" fill="#2E3A44"/>
+    </svg>{% endif %}
+    <div class="eyebrow">{{ eyebrow|default("Estudo Setorial") }}</div>
+    <h1>{{ title|default(sector) }}</h1>
+    <div class="rule"></div>
+    <div class="sub">{{ subtitle|default("Mercado Brasileiro · Horizonte 2020–2030 · BRL") }}</div>
+    <div class="spacer"></div>
+    <div class="meta">
+      Data: {{ date }}{% if marca %}{% if preparado_por %}<br/>
+      Preparado por {{ preparado_por }}{% endif %}{% else %}<br/>
+      Preparado por {{ preparado_por|default("MergeDesk · Financial Market Intelligence", true) }}{% endif %}
+    </div>
+    <div class="conf">{{ conf_txt|default("Documento Confidencial") }}</div>
+  </section>
+  {% endif %}
+
+  <main class="content">
+    {{ body|safe }}
+  </main>
+</body>
+</html>

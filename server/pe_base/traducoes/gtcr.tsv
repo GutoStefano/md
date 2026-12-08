@@ -1,0 +1,138 @@
+# GTCR: índice|setor|subsetor|descrição|país. País = "Location" da página (quando há). Repetidas em dois setores do site = x.
+# Saídas: só as que o site detalha (as sem nenhuma informação ficaram de fora).
+0|F|Gestão de recursos|Gestora independente com mais de US$ 600 bi sob consultoria em ações, renda fixa, money market e multiativos.
+1|F|Tecnologia para gestão de patrimônio|Tecnologia e serviços para consultores financeiros independentes montarem e gerirem carteiras de clientes.
+2|F|Consultoria de investimentos|Consultoria de investimentos registrada, com US$ 390 bi sob consultoria e clientes nos 50 estados.
+3|B|Verificação de antecedentes|Verificação de antecedentes de funcionários e dados setoriais para setores regulados.
+4|F|Avaliação de imóveis|Tecnologia, análise de dados e soluções de avaliação de imóveis para os setores hipotecário e imobiliário.
+5|F|Administração de carteiras de crédito|Software e administração de carteiras de empréstimos especializados para originadores e financiadores.
+6|T|Marketing para consultores financeiros|Automação de marketing para consultores financeiros, corretores de seguros e empresas, com compliance.
+7|F|Gestão de patrimônio e custódia|Gestão de patrimônio, trustee e custódia para famílias de alta renda, fundada em 1885 como family office.
+8|F|Gestão de fundações filantrópicas|Maior administradora de fundações do país, com software em nuvem e serviços administrativos, fiscais e de compliance.
+9|F|Pagamentos|Tecnologia de pagamentos e software para empresas de todos os portes (antiga Worldpay).
+10|T|Software para provedores de internet|Software de operação e cobrança (OSS/BSS) para provedores regionais de banda larga, concessionárias e cooperativas.
+11|F|Corretora de seguros|Corretora de seguros que compra e integra corretoras locais e regionais voltadas a pequenas e médias empresas.
+12|F|Soluções de depósitos|Soluções de depósitos e liquidez para bancos, cooperativas, corretoras e gestoras.
+13|F|Venda de seguros direto ao consumidor|Serviços de seguros direto ao consumidor: marketing, vendas, pós-venda e tecnologia para grandes seguradoras.
+14|F|Administração de fundos|Administração de fundos mútuos, ETFs, fundos privados e produtos alternativos para gestoras.
+15|F|Corretora de seguros de vida|Corretora independente de seguros de vida para clientes de alta renda, family offices e institucionais.
+16|S|Dermatologia|Gestão de clínicas de dermatologia geral, cirúrgica e estética, com laboratório de patologia, na Flórida e na Geórgia.
+17|S|Rede odontológica|Plataforma de serviços de saúde com várias unidades, começando pela 7to7 Dental, rede odontológica do Texas.
+18|S|Terapia para autismo|Centros de terapia ABA para crianças com autismo, com mais de 50 centros no Meio-Oeste e no Noroeste.
+19|S|Tecnologia médica|Plataforma de aquisições em tecnologia médica e ciências da vida.
+20|S|CDMO farmacêutica|Uma das dez maiores organizações de pesquisa, desenvolvimento e fabricação sob contrato para biofarmacêuticas.
+21|S|Rede odontológica|Maior rede de consultórios odontológicos do Canadá, formada pela compra de consultórios.
+22|S|Cadeia de suprimentos em saúde|Plataforma de aquisições em produtos e serviços terceirizados da cadeia de suprimentos da saúde.
+23|S|Intérpretes para saúde|Tecnologia de interpretação de idiomas por vídeo para hospitais (antiga Cloudbreak Health).
+24|S|Software para pronto atendimento|Software SaaS e serviços para clínicas de pronto atendimento: prontuário, gestão, engajamento e ciclo de receita.
+25|S|Soluções farmacêuticas|Plataforma de aquisições em soluções farmacêuticas com tecnologia.
+26|S|Insumos para ciências da vida|Ferramentas e diagnósticos para ciências da vida, montada por aquisições.
+27|S|Laboratório de patologia|Um dos maiores laboratórios independentes do país: patologia, diagnóstico molecular e análises clínicas.
+28|S|Fabricação de dispositivos médicos|Fabricação sob contrato de dispositivos médicos (Resonetics).
+29|S|Produtos para consultórios odontológicos|Tratamento de água e separação de amálgama para mais de 85 mil consultórios odontológicos.
+30|S|Revestimentos para dispositivos médicos|Fabricação sob contrato de dispositivos médicos e revestimentos hidrofílicos para dispositivos intervencionistas.
+31|x|||
+32|S|Farmacêutica especializada|Farmacêutica especializada formada por compra de empresas e produtos.
+33|S|Medicamentos genéricos|Plataforma farmacêutica europeia de genéricos, especialidades e medicamentos isentos de prescrição em mais de 40 países.
+34|M|Esportes amadores|Plataforma de tecnologia e mídia para esportes juvenis e amadores.
+35|T|Dados de commodities|Plataforma de dados, benchmarks e análise para mercados de commodities e industriais.
+36|M|Operadora móvel virtual|Operadora móvel virtual pós-paga para o público acima de 50 anos, com cerca de 4 milhões de clientes.
+37|x|||
+38|x|||
+39|M|Internet a bordo|Conectividade e entretenimento a bordo para a aviação executiva.
+40|T|Software de publicidade|Plataforma de tecnologia de marketing, com software de planejamento de mídia (SQAD).
+41|x|||
+42|B|Manutenção de aviação executiva|Programas de manutenção por hora de voo e serviços financeiros para a aviação executiva.
+43|T|Software para segurança pública|Políticas, treinamento e bem-estar para bombeiros, policiais e servidores públicos.
+44|T|Tecnologia marítima|Plataforma de aquisições em tecnologia para o setor marítimo.
+45|M|Banda larga rural|Aquisição de redes de banda larga em mercados pequenos e médios e áreas rurais.
+46|T|Risco na cadeia de suprimentos|Gestão de risco e compliance da cadeia de suprimentos para a construção civil, líder na Europa.
+47|M|Provedor de internet|Internet e voz para residências e empresas em mercados rurais e suburbanos.
+48|T|Rede de comércio eletrônico|Rede de comércio que conecta marcas, fornecedores e varejistas (CommerceHub, ChannelAdvisor).
+49|M|Publicidade programática local|Publicidade programática localizada para marcas, agências e grupos de mídia locais.
+50|T|Testes de software|Testes automatizados de qualidade de software para aplicações corporativas.
+51|M|Fibra e internet rural|Fibra e internet sem fio fixa para residências e empresas no Mountain West.
+52|C|Ingressos online|Maior marketplace independente de ingressos para esportes, shows e teatro.
+53|x|||
+54|B|Segurança comercial|Integradora e prestadora de serviços de segurança e incêndio para mais de 300 mil locais (antiga ADT Commercial).
+55|x|||
+56|I|Embalagens flexíveis|Impressão flexográfica de filmes, sacos e embalagens flexíveis para bens de consumo e saúde.
+57|C|Jardinagem e controle de pragas|Jardinagem e controle de pragas por assinatura para residências.
+58|C|Alarme residencial|Sistemas de segurança residencial.
+59|x|||
+60|C|Câmeras de trilha|Câmeras de trilha e segurança conectadas por celular, com assinatura.
+61|x|||
+62|S|Gestão de cuidados|Serviços terceirizados de gestão de cuidados e saúde comportamental para governos, planos de saúde e empregadores.
+63|S|Fisioterapia|Clínicas de fisioterapia e reabilitação ambulatorial, com mais de 100 unidades.
+64|S|Farmacêutica especializada|Compra e operação de empresas e produtos farmacêuticos especializados.
+65|F|Participações em gestoras|Holding que fazia investimentos relevantes em gestoras tradicionais e alternativas.
+66|F|Distribuição de seguros|Distribuidora de seguros e serviços financeiros com rede nacional de empresas associadas.
+67|S|Análises clínicas|Exames laboratoriais especializados e de rotina.
+68|S|Farmácia para casas de repouso|Serviços de farmácia para casas de repouso e instituições de longa permanência.
+69|B|Consultoria de TI|Consultoria de TI e e-business.
+70|S|Bioprocessamento|Bombas peristálticas, bioprocessamento descartável e produtos de ciências da vida e diagnóstico.
+71|T|Integração de sistemas|Software e integração de sistemas para internet.
+72|F|Corretora de seguros|Corretora de seguros montada por aquisições.
+73|T|Informação comercial|Informação empresarial online e inteligência de vendas (antiga OneSource).
+74|T|Gestão de serviços terceirizados|Software SaaS de compra de serviços e gestão de força de trabalho terceirizada.
+75|T|Software de manutenção de aeronaves|Software SaaS de controle de manutenção de aeronaves para a aviação executiva.
+76|B|Monitoramento de alarmes|Compra de empresas regionais de monitoramento de alarmes.
+77|S|Hospitais comunitários|Hospitais comunitários em cidades médias.
+78|I|Química especializada|Plataforma de aquisições em química especializada, materiais e ingredientes.
+79|T|Dados para saúde|Dados e análise para o setor de saúde.
+80|E|Medição de energia|Leitura automática de medidores e automação da distribuição para concessionárias de gás, água e energia.
+81|T|Software de relações públicas|Software e serviços de mídia espontânea para relações públicas e comunicação.
+82|M|Conteúdo infantil|Marcas de entretenimento infantil, familiar e de cultura pop.
+83|B|Lavanderias em condomínios|Lavanderias terceirizadas em condomínios e lavanderias de autosserviço.
+84|S|Produtos de laboratório|Fabricação e distribuição de produtos para laboratórios de pesquisa.
+85|F|Planos odontológicos|Planos de saúde odontológicos e oftalmológicos.
+86|F|Corretora institucional|Corretagem e serviços de negociação para investidores institucionais.
+87|S|Células-tronco de cordão umbilical|Coleta, processamento e armazenagem de sangue de cordão umbilical para famílias.
+88|S|Saúde prisional|Saúde para presídios e unidades de saúde comportamental municipais, estaduais e de condados.
+89|S|Farmacêutica especializada|Compra de empresas e produtos farmacêuticos de nicho.
+90|S|Farmácia especializada|Medicamentos especializados e apoio a pacientes com doenças crônicas.
+91|S|Home care e hospice|Atendimento domiciliar e cuidados paliativos.
+92|F|Tecnologia de trading|Tecnologia de negociação de opções e ações e execução por agência para institucionais.
+93|S|Dispositivos para mama|Dispositivos médicos, como a Mammotome, para biópsia de mama.
+94|T|TI para governo|Redes gerenciadas, segurança da informação e integração de sistemas para o governo.
+95|I|Sistemas de energia para defesa|Sistemas de energia críticos para o Departamento de Defesa e missões da NASA.
+96|T|Software bancário|Software de pagamentos corporativos e entre bancos.
+97|S|Genéricos injetáveis|Desenvolvimento e venda de medicamentos genéricos injetáveis para hospitais.
+98|S|Teleassistência para idosos|Resposta a emergências e saúde conectada para idosos.
+99|B|Monitoramento de alarmes|Projeto, instalação e monitoramento de sistemas de segurança eletrônica.
+100|F|Planos de saúde|Planos de saúde comerciais e Medicare Advantage em quatro estados.
+101|C|Campos de golfe|Proprietária e operadora de campos de golfe.
+102|F|Crédito imobiliário|REIT de crédito imobiliário residencial com rede de lojas de originação.
+103|F|Seguros especializados|Seguros patrimoniais e de responsabilidade civil para imóveis comerciais.|Bermudas
+104|L|Serviços aeroportuários (FBO)|Rede de FBOs com abastecimento, manutenção e apoio em solo para a aviação.
+105|S|Hospitais de longa permanência|Hospitais de cuidados agudos de longa permanência.
+106|T|Videotelemetria de frotas|Videotelemetria para frotas comerciais e públicas melhorarem a direção e reduzirem colisões.
+107|S|Central de compras em saúde|Central de compras para farmácias de cuidados de longa duração e outros segmentos.
+108|B|Serviços de TI e staffing|Implantação de ERP, redes, desenvolvimento offshore e staffing de TI.
+109|T|Software para crédito imobiliário|Software em nuvem e serviços de rede para o mercado de crédito imobiliário.
+110|T|Compliance para instituições financeiras|Fluxos de compliance e gestão de dados para instituições financeiras.
+111|S|Farmacêutica especializada|Compra de medicamentos de marca pouco promovidos e produtos em fase final de desenvolvimento.
+112|T|Manutenção de data centers|Maior prestadora independente de manutenção e serviços gerenciados de TI do mundo.
+113|F|Processamento de pagamentos|Processamento de pagamentos e credenciamento para PMEs.
+114|F|Financiamento de prêmios de seguro|Financiamento de prêmios de seguros para consumidores e empresas.|Reino Unido, Irlanda
+115|F|Banco privado|Serviços financeiros personalizados para empresas, famílias de alta renda e profissionais.
+116|B|Monitoramento de alarmes|Instalação, manutenção e monitoramento de alarmes de incêndio, intrusão e CFTV.
+117|S|Hospitais|Hospitais gerais em mercados não urbanos.
+118|T|Comunicação de cobrança|Comunicação e pagamentos para saúde e serviços financeiros.
+119|M|TV a cabo rural|Sistemas de TV a cabo em mercados pequenos e rurais (vendida à Cable One).
+120|S|Hospitais especializados e reabilitação|Hospitais especializados e clínicas de reabilitação ambulatorial.
+121|B|Inteligência para defesa|Serviços de segurança nacional e inteligência de defesa.
+122|F|Cartões de folha de pagamento|Contas sem talão de cheques e cartões de folha para pessoas sem conta bancária.
+123|T|Software para sinistros automotivos|Consultoria, serviços e tecnologia para sinistros de danos a veículos.
+124|M|Comunicação para surdos|Serviços de vídeo-relay e videofones para pessoas surdas e com deficiência auditiva.
+125|E|Biossólidos|Gestão de lodo e biossólidos: coleta, transporte, tratamento e comercialização.
+126|M|Interoperabilidade de telefonia móvel|Processamento de transações e interoperabilidade para operadoras de telefonia móvel.
+127|F|Consultoria em imóveis|Gestão e consultoria de investimentos em imóveis e ativos reais.
+128|S|Cuidados pós-agudos|Casas de repouso e serviços de cuidados pós-agudos.
+129|F|Processamento de pagamentos|Processamento de cartões de crédito e débito para mais de 150 mil lojistas.
+130|F|Rede de transações|Comunicação de dados para autorização de cartões e caixas eletrônicos.
+131|F|Maquininhas de pagamento|Soluções de pagamento eletrônico seguro no ponto de venda.
+132|M|Redes de cinema|Uma das maiores redes de cinema do país, com mais de 500 telas em 20 estados.
+133|T|Software para laboratórios|Software em nuvem e serviços para laboratórios de diagnóstico.
+134|M|Infraestrutura de fibra|Infraestrutura de fibra óptica, colocation e interconexão para operadoras e data centers.
+135|T|Tecnologia para seguros|Tecnologia de avaliação de danos e contenção de custos para seguradoras.

@@ -1,0 +1,1623 @@
+{
+ "versao": "2026-11-12",
+ "brokers": [
+  {
+   "id": "p-3capital",
+   "nome": "3Capital"
+  },
+  {
+   "id": "p-44-capital",
+   "nome": "44 Capital"
+  },
+  {
+   "id": "p-4u-capital-consultores",
+   "nome": "4U Capital Consultores"
+  },
+  {
+   "id": "p-a10-investimentos",
+   "nome": "A10 Investimentos"
+  },
+  {
+   "id": "p-acorn-advisory",
+   "nome": "Acorn Advisory"
+  },
+  {
+   "id": "p-acrc-opportunity",
+   "nome": "ACRC Opportunity"
+  },
+  {
+   "id": "p-adavel-global",
+   "nome": "Adavel Global"
+  },
+  {
+   "id": "p-advisia",
+   "nome": "Advisia"
+  },
+  {
+   "id": "p-aete-capital",
+   "nome": "Aeté Capital"
+  },
+  {
+   "id": "p-agr-consultores",
+   "nome": "AGR Consultores",
+   "linkedin": "https://www.linkedin.com/company/agrconsultores"
+  },
+  {
+   "id": "p-albatross",
+   "nome": "Albatross"
+  },
+  {
+   "id": "p-alianca-partners",
+   "nome": "Aliança Partners",
+   "site": "https://aliancapartners.com"
+  },
+  {
+   "id": "p-alianzo",
+   "nome": "Alianzo"
+  },
+  {
+   "id": "p-altum-capital",
+   "nome": "Altum Capital"
+  },
+  {
+   "id": "p-alya-ventures",
+   "nome": "Alya Ventures"
+  },
+  {
+   "id": "p-andrax",
+   "nome": "Andrax"
+  },
+  {
+   "id": "p-apeltrys",
+   "nome": "Apeltrys"
+  },
+  {
+   "id": "p-apex-partners",
+   "nome": "Apex Partners"
+  },
+  {
+   "id": "p-apsis",
+   "nome": "Apsis"
+  },
+  {
+   "id": "p-araujo-fontes",
+   "nome": "Araújo Fontes",
+   "site": "https://afs.com.br"
+  },
+  {
+   "id": "p-archx-capital",
+   "nome": "ArchX Capital"
+  },
+  {
+   "id": "p-area-leao",
+   "nome": "Arêa Leão"
+  },
+  {
+   "id": "p-aria-capital",
+   "nome": "Aria Capital"
+  },
+  {
+   "id": "p-arsenal-investimentos",
+   "nome": "Arsenal Investimentos"
+  },
+  {
+   "id": "p-artica",
+   "nome": "Artica"
+  },
+  {
+   "id": "p-asset-brazil",
+   "nome": "Asset Brazil"
+  },
+  {
+   "id": "p-astoria-capital-partners",
+   "nome": "Astoria Capital Partners"
+  },
+  {
+   "id": "p-athena",
+   "nome": "Athena"
+  },
+  {
+   "id": "p-atl-capital",
+   "nome": "ATL Capital"
+  },
+  {
+   "id": "p-atlantic",
+   "nome": "Atlantic"
+  },
+  {
+   "id": "p-atlantica-advisors",
+   "nome": "Atlântica Advisors",
+   "site": "https://atlanticaadvisors.com.br"
+  },
+  {
+   "id": "p-aucta-capital",
+   "nome": "Aucta Capital"
+  },
+  {
+   "id": "p-auddas",
+   "nome": "Auddas",
+   "site": "https://auddas.com"
+  },
+  {
+   "id": "p-avant-partners",
+   "nome": "Avant Partners"
+  },
+  {
+   "id": "p-axior-consultoria",
+   "nome": "Axior Consultoria"
+  },
+  {
+   "id": "p-b-am-a-corporate-finance",
+   "nome": "B.AM&A Corporate Finance"
+  },
+  {
+   "id": "p-b2r-capital",
+   "nome": "B2R Capital"
+  },
+  {
+   "id": "p-b8-partners",
+   "nome": "B8 Partners"
+  },
+  {
+   "id": "p-baker-tilly",
+   "nome": "Baker Tilly"
+  },
+  {
+   "id": "p-banco-abc",
+   "nome": "Banco ABC"
+  },
+  {
+   "id": "p-banco-bmg",
+   "nome": "Banco BMG"
+  },
+  {
+   "id": "p-banco-fator",
+   "nome": "Banco Fator"
+  },
+  {
+   "id": "p-banco-planner-ib",
+   "nome": "Banco Planner IB"
+  },
+  {
+   "id": "p-bank-of-america",
+   "nome": "Bank of America"
+  },
+  {
+   "id": "p-barclays-brasil",
+   "nome": "Barclays Brasil"
+  },
+  {
+   "id": "p-bateleur",
+   "nome": "Bateleur"
+  },
+  {
+   "id": "p-berners-consulting",
+   "nome": "Berners Consulting"
+  },
+  {
+   "id": "p-biancamano-capital",
+   "nome": "Biancamano Capital",
+   "site": "https://biancamano.com.br/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-bizup-strategy",
+   "nome": "Bizup Strategy",
+   "site": "https://www.bizupstrategy.com/",
+   "tipo": "consultoria"
+  },
+  {
+   "id": "p-blackwall-partners",
+   "nome": "Blackwall Partners"
+  },
+  {
+   "id": "p-blb",
+   "nome": "BLB"
+  },
+  {
+   "id": "p-blueorion",
+   "nome": "Blueorion"
+  },
+  {
+   "id": "p-bm-partners",
+   "nome": "BM Partners",
+   "site": "https://bmpartners.com.br"
+  },
+  {
+   "id": "p-bm4-capital-partners",
+   "nome": "BM4 Capital Partners"
+  },
+  {
+   "id": "p-bmd-fusoes-e-aquisicoes",
+   "nome": "BMD Fusões e Aquisições"
+  },
+  {
+   "id": "p-bmpi",
+   "nome": "BMPI"
+  },
+  {
+   "id": "p-bnp-paribas",
+   "nome": "BNP Paribas"
+  },
+  {
+   "id": "p-br-advice",
+   "nome": "BR Advice"
+  },
+  {
+   "id": "p-br-finance",
+   "nome": "BR Finance"
+  },
+  {
+   "id": "p-br-partners",
+   "nome": "BR Partners"
+  },
+  {
+   "id": "p-brasa-capital",
+   "nome": "Brasa Capital"
+  },
+  {
+   "id": "p-brasilpar",
+   "nome": "Brasilpar",
+   "site": "https://brasilpar.com.br"
+  },
+  {
+   "id": "p-brava-negocios",
+   "nome": "Brava Negócios",
+   "site": "https://brava.com.br/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-brg-capital",
+   "nome": "BRG Capital"
+  },
+  {
+   "id": "p-broadspan",
+   "nome": "Broadspan"
+  },
+  {
+   "id": "p-brs-partners",
+   "nome": "BRS Partners"
+  },
+  {
+   "id": "p-btg-pactual",
+   "nome": "BTG Pactual"
+  },
+  {
+   "id": "p-buyco",
+   "nome": "Buyco"
+  },
+  {
+   "id": "p-campagna-co",
+   "nome": "Campagna & Co"
+  },
+  {
+   "id": "p-canvi-capital",
+   "nome": "Canvi Capital"
+  },
+  {
+   "id": "p-capital-invest",
+   "nome": "Capital Invest"
+  },
+  {
+   "id": "p-caravel-corporate-finance",
+   "nome": "Caravel Corporate Finance"
+  },
+  {
+   "id": "p-centria-partners",
+   "nome": "Centria Partners",
+   "site": "https://centriapartners.com"
+  },
+  {
+   "id": "p-ceres-inteligencia-financeira",
+   "nome": "Ceres Inteligência Financeira"
+  },
+  {
+   "id": "p-cescon-barrieu-flesch-barreto-advogados",
+   "nome": "Cescon, Barrieu, Flesch & Barreto Advogados",
+   "tipo": "advocacia"
+  },
+  {
+   "id": "p-cfg-partners",
+   "nome": "CFG Partners"
+  },
+  {
+   "id": "p-cfi",
+   "nome": "CFI"
+  },
+  {
+   "id": "p-citi",
+   "nome": "Citi"
+  },
+  {
+   "id": "p-comatrix",
+   "nome": "Comatrix"
+  },
+  {
+   "id": "p-condere",
+   "nome": "Condere",
+   "site": "https://condere.com.br"
+  },
+  {
+   "id": "p-conext-partners",
+   "nome": "Conext Partners"
+  },
+  {
+   "id": "p-connect-partners",
+   "nome": "Connect Partners"
+  },
+  {
+   "id": "p-cornerstone-partners",
+   "nome": "Cornerstone Partners"
+  },
+  {
+   "id": "p-cosmos-advisors",
+   "nome": "Cosmos Advisors"
+  },
+  {
+   "id": "p-credit-agricole",
+   "nome": "Credit Agricole"
+  },
+  {
+   "id": "p-cremona-capital",
+   "nome": "Cremona Capital"
+  },
+  {
+   "id": "p-crg",
+   "nome": "CRG"
+  },
+  {
+   "id": "p-criteria",
+   "nome": "Criteria"
+  },
+  {
+   "id": "p-crowe-consult",
+   "nome": "Crowe Consult"
+  },
+  {
+   "id": "p-csa-inteligencia-financeira",
+   "nome": "CSA Inteligencia Financeira"
+  },
+  {
+   "id": "p-cvpar",
+   "nome": "CVPAR"
+  },
+  {
+   "id": "p-d-r-negocios",
+   "nome": "D&R Negócios"
+  },
+  {
+   "id": "p-daemon-investimentos",
+   "nome": "Daemon Investimentos"
+  },
+  {
+   "id": "p-darwin-capital",
+   "nome": "Darwin Capital"
+  },
+  {
+   "id": "p-davos-partners",
+   "nome": "Davos Partners",
+   "ids_antigos": [
+    "p-davos-co"
+   ],
+   "aliases": [
+    "Davos.co"
+   ]
+  },
+  {
+   "id": "p-dealmaker",
+   "nome": "Dealmaker"
+  },
+  {
+   "id": "p-deutsche-bank",
+   "nome": "Deutsche Bank"
+  },
+  {
+   "id": "p-deventures",
+   "nome": "Deventures"
+  },
+  {
+   "id": "p-dikaios",
+   "nome": "DIKAIOS"
+  },
+  {
+   "id": "p-douro-capital",
+   "nome": "Douro Capital"
+  },
+  {
+   "id": "p-dutra-gestao-empresarial",
+   "nome": "Dutra Gestão Empresarial"
+  },
+  {
+   "id": "p-dynavolt",
+   "nome": "Dynavolt"
+  },
+  {
+   "id": "p-elit-capital",
+   "nome": "Elit Capital"
+  },
+  {
+   "id": "p-emerenciano-e-baggio-m-a",
+   "nome": "Emerenciano e Baggio M&A"
+  },
+  {
+   "id": "p-emuna-capital",
+   "nome": "Emuna Capital"
+  },
+  {
+   "id": "p-ep-capital",
+   "nome": "EP Capital"
+  },
+  {
+   "id": "p-eqi-partners",
+   "nome": "EQI Partners"
+  },
+  {
+   "id": "p-equity",
+   "nome": "Equity"
+  },
+  {
+   "id": "p-equus-capital",
+   "nome": "Equus Capital"
+  },
+  {
+   "id": "p-essential-partners",
+   "nome": "Essential Partners"
+  },
+  {
+   "id": "p-estater",
+   "nome": "Estater"
+  },
+  {
+   "id": "p-eurovest",
+   "nome": "Eurovest"
+  },
+  {
+   "id": "p-excelia",
+   "nome": "Excelia"
+  },
+  {
+   "id": "p-exposolutions",
+   "nome": "ExpoSolutions"
+  },
+  {
+   "id": "p-fairplay-capital",
+   "nome": "Fairplay Capital"
+  },
+  {
+   "id": "p-fc-partners",
+   "nome": "FC PARTNERS",
+   "site": "https://fcpartners.com.br"
+  },
+  {
+   "id": "p-fercien-fusoes-e-aquisicoes",
+   "nome": "Fercien Fusões e Aquisições"
+  },
+  {
+   "id": "p-ffx",
+   "nome": "FFX"
+  },
+  {
+   "id": "p-fga",
+   "nome": "FGA"
+  },
+  {
+   "id": "p-fiduc",
+   "nome": "Fiduc"
+  },
+  {
+   "id": "p-fir-capital",
+   "nome": "FIR Capital"
+  },
+  {
+   "id": "p-fiv-af",
+   "nome": "FIV AF"
+  },
+  {
+   "id": "p-focal-capital",
+   "nome": "Focal Capital",
+   "site": "https://focalcp.com.br"
+  },
+  {
+   "id": "p-focus-corporate-finance",
+   "nome": "Focus Corporate Finance"
+  },
+  {
+   "id": "p-formia-estruturacao-e-investimentos",
+   "nome": "Fórmia Estruturação e Investimentos"
+  },
+  {
+   "id": "p-fortezza-partners",
+   "nome": "Fortezza Partners",
+   "site": "https://fortezzapartners.com.br"
+  },
+  {
+   "id": "p-frattini-consultores-associados",
+   "nome": "Frattini Consultores Associados"
+  },
+  {
+   "id": "p-ft-aquisicoes",
+   "nome": "FT Aquisições"
+  },
+  {
+   "id": "p-fzf-capital",
+   "nome": "FZF Capital",
+   "site": "https://www.fzfcapital.com/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-g5-partners",
+   "nome": "G5 Partners",
+   "site": "https://g5partners.com"
+  },
+  {
+   "id": "p-galapagos-capital",
+   "nome": "Galapagos Capital"
+  },
+  {
+   "id": "p-galapos",
+   "nome": "Galapos"
+  },
+  {
+   "id": "p-galeazzi",
+   "nome": "Galeazzi"
+  },
+  {
+   "id": "p-garza-inteligencia-financeira",
+   "nome": "Garza Inteligência Financeira"
+  },
+  {
+   "id": "p-genial-investimentos",
+   "nome": "Genial Investimentos"
+  },
+  {
+   "id": "p-gennesys",
+   "nome": "Gennesys"
+  },
+  {
+   "id": "p-german-business",
+   "nome": "German Business"
+  },
+  {
+   "id": "p-gf-capital-associates",
+   "nome": "GF Capital Associates"
+  },
+  {
+   "id": "p-ght4",
+   "nome": "GHT4"
+  },
+  {
+   "id": "p-globaltrevo-consulting",
+   "nome": "GlobalTrevo Consulting"
+  },
+  {
+   "id": "p-gmx-capital",
+   "nome": "GMX Capital",
+   "site": "https://www.gmxcapital.com/areas-de-atuacao#fusoes",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-go2capital",
+   "nome": "Go2Capital"
+  },
+  {
+   "id": "p-goldman-sachs",
+   "nome": "Goldman Sachs"
+  },
+  {
+   "id": "p-gra-partners",
+   "nome": "GRA Partners"
+  },
+  {
+   "id": "p-grafin-partners",
+   "nome": "Grafin Partners",
+   "site": "https://grafin.com.br"
+  },
+  {
+   "id": "p-grant-thornton",
+   "nome": "Grant Thornton"
+  },
+  {
+   "id": "p-graus-partners",
+   "nome": "Graus Partners"
+  },
+  {
+   "id": "p-grt-partners",
+   "nome": "GRT Partners"
+  },
+  {
+   "id": "p-grupo-voga",
+   "nome": "Grupo Voga"
+  },
+  {
+   "id": "p-guilder-capital",
+   "nome": "Guilder Capital",
+   "site": "https://guildercapital.com/",
+   "tipo": "consultoria"
+  },
+  {
+   "id": "p-haitong",
+   "nome": "Haitong"
+  },
+  {
+   "id": "p-hand",
+   "nome": "Hand"
+  },
+  {
+   "id": "p-hebling-fc",
+   "nome": "Hebling FC"
+  },
+  {
+   "id": "p-helping-hands",
+   "nome": "Helping Hands"
+  },
+  {
+   "id": "p-hlb-brasil",
+   "nome": "HLB Brasil"
+  },
+  {
+   "id": "p-hofa-capital",
+   "nome": "Hofa Capital"
+  },
+  {
+   "id": "p-houlihan-lokey",
+   "nome": "Houlihan Lokey"
+  },
+  {
+   "id": "p-hunter-capital",
+   "nome": "Hunter Capital",
+   "site": "https://huntercapital.com.br"
+  },
+  {
+   "id": "p-ic3",
+   "nome": "IC3"
+  },
+  {
+   "id": "p-igapo",
+   "nome": "Igapo"
+  },
+  {
+   "id": "p-igc-partners",
+   "nome": "IGC Partners",
+   "site": "https://igcp.com.br",
+   "ids_antigos": [
+    "p-igc-partners-cyber",
+    "p-igc-partners-fmg-hc-edu",
+    "p-igc-partners-tmt-fs"
+   ],
+   "aliases": [
+    "IGC PARTNERS - Cyber",
+    "IGC Partners - FMG/HC/Edu",
+    "IGC Partners - TMT/FS"
+   ]
+  },
+  {
+   "id": "p-igher",
+   "nome": "Igher",
+   "site": "https://igher.com.br"
+  },
+  {
+   "id": "p-ilha-capital",
+   "nome": "Ilha Capital"
+  },
+  {
+   "id": "p-imeri-capital",
+   "nome": "Imeri Capital",
+   "site": "https://imeri.com"
+  },
+  {
+   "id": "p-index-consulting",
+   "nome": "Index Consulting"
+  },
+  {
+   "id": "p-inspire-capital-partners",
+   "nome": "Inspire Capital Partners",
+   "site": "https://inspirecapital.com.br/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-integri-advisory",
+   "nome": "Integri Advisory"
+  },
+  {
+   "id": "p-invistia",
+   "nome": "Invistia"
+  },
+  {
+   "id": "p-ip",
+   "nome": "IP²"
+  },
+  {
+   "id": "p-iris-capital",
+   "nome": "Iris Capital"
+  },
+  {
+   "id": "p-it-investimentos",
+   "nome": "IT Investimentos",
+   "site": "https://itinvestimentos.com.br"
+  },
+  {
+   "id": "p-ita-capital",
+   "nome": "ITA Capital"
+  },
+  {
+   "id": "p-itatiaia-capital",
+   "nome": "Itatiaia Capital"
+  },
+  {
+   "id": "p-itau-bba",
+   "nome": "Itau BBA"
+  },
+  {
+   "id": "p-ivory-business",
+   "nome": "Ivory Business"
+  },
+  {
+   "id": "p-j-safra",
+   "nome": "J. Safra"
+  },
+  {
+   "id": "p-j2l-partners",
+   "nome": "J2L Partners"
+  },
+  {
+   "id": "p-jaqar",
+   "nome": "Jaqar"
+  },
+  {
+   "id": "p-jbf-capital",
+   "nome": "JBF Capital"
+  },
+  {
+   "id": "p-jbr-partners",
+   "nome": "JBR Partners"
+  },
+  {
+   "id": "p-jera-capital",
+   "nome": "Jera Capital"
+  },
+  {
+   "id": "p-jgp-financial-advisory",
+   "nome": "JGP Financial Advisory",
+   "site": "https://jgp.com.br"
+  },
+  {
+   "id": "p-jk-capital",
+   "nome": "JK Capital",
+   "site": "https://jkcapital.com.br"
+  },
+  {
+   "id": "p-jmb",
+   "nome": "JMB"
+  },
+  {
+   "id": "p-k-k-capital",
+   "nome": "K&K Capital"
+  },
+  {
+   "id": "p-kamea",
+   "nome": "Kamea"
+  },
+  {
+   "id": "p-kea-capital-markets",
+   "nome": "Kea Capital Markets"
+  },
+  {
+   "id": "p-kr-capital",
+   "nome": "KR Capital"
+  },
+  {
+   "id": "p-kroll",
+   "nome": "Kroll"
+  },
+  {
+   "id": "p-l-o-baptista",
+   "nome": "L.O Baptista"
+  },
+  {
+   "id": "p-lacan-investimentos",
+   "nome": "Lacan investimentos"
+  },
+  {
+   "id": "p-lakeshore-partners",
+   "nome": "Lakeshore Partners",
+   "site": "https://lakeshorepartners.com.br"
+  },
+  {
+   "id": "p-landmark-capital",
+   "nome": "Landmark Capital"
+  },
+  {
+   "id": "p-laplace",
+   "nome": "Laplace"
+  },
+  {
+   "id": "p-latitud-partners",
+   "nome": "Latitud Partners"
+  },
+  {
+   "id": "p-lazard",
+   "nome": "Lazard"
+  },
+  {
+   "id": "p-lefosse",
+   "nome": "Lefosse"
+  },
+  {
+   "id": "p-leme-partners",
+   "nome": "Leme Partners",
+   "site": "https://lemepartners.com.br",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-libercon",
+   "nome": "Libercon"
+  },
+  {
+   "id": "p-lince-partners",
+   "nome": "Lince Partners"
+  },
+  {
+   "id": "p-lincoln-international",
+   "nome": "Lincoln International"
+  },
+  {
+   "id": "p-lkc-capital",
+   "nome": "LKC Capital"
+  },
+  {
+   "id": "p-llegal-consultoria",
+   "nome": "Llegal Consultoria"
+  },
+  {
+   "id": "p-lucce-partners",
+   "nome": "Lucce Partners"
+  },
+  {
+   "id": "p-luzone",
+   "nome": "Luzone"
+  },
+  {
+   "id": "p-m-stortti-negocios-e-resultados",
+   "nome": "M.Stortti Negócios e Resultados"
+  },
+  {
+   "id": "p-m2b-consultoria",
+   "nome": "M2B Consultoria"
+  },
+  {
+   "id": "p-machado-meyer",
+   "nome": "Machado Meyer"
+  },
+  {
+   "id": "p-magma",
+   "nome": "Magma"
+  },
+  {
+   "id": "p-makalu",
+   "nome": "Makalu"
+  },
+  {
+   "id": "p-match-capital",
+   "nome": "Match Capital"
+  },
+  {
+   "id": "p-mattos-filho",
+   "nome": "Mattos Filho"
+  },
+  {
+   "id": "p-maxxima-solucoes-estrategicas-partners",
+   "nome": "Maxxima Soluções Estratégicas Partners"
+  },
+  {
+   "id": "p-mc-benner-consultoria",
+   "nome": "MC Benner Consultoria"
+  },
+  {
+   "id": "p-mds-group",
+   "nome": "MDS Group"
+  },
+  {
+   "id": "p-meden-consultoria",
+   "nome": "Meden Consultoria"
+  },
+  {
+   "id": "p-medina-lopes",
+   "nome": "Medina Lopes"
+  },
+  {
+   "id": "p-meritum-partners",
+   "nome": "Meritum Partners"
+  },
+  {
+   "id": "p-metis-advisors",
+   "nome": "Metis Advisors"
+  },
+  {
+   "id": "p-mmk",
+   "nome": "MMK"
+  },
+  {
+   "id": "p-moelis-company",
+   "nome": "Moelis & Company"
+  },
+  {
+   "id": "p-moneyminds-partners",
+   "nome": "MoneyMinds Partners"
+  },
+  {
+   "id": "p-morgan-stanley",
+   "nome": "Morgan Stanley"
+  },
+  {
+   "id": "p-naia-capital",
+   "nome": "Naia Capital"
+  },
+  {
+   "id": "p-natsu-capital",
+   "nome": "Natsu Capital"
+  },
+  {
+   "id": "p-nello-investimentos",
+   "nome": "Nello Investimentos"
+  },
+  {
+   "id": "p-neovolution",
+   "nome": "Neovolution"
+  },
+  {
+   "id": "p-nerias",
+   "nome": "Nerias",
+   "site": "https://nerias.com.br"
+  },
+  {
+   "id": "p-new-harbour",
+   "nome": "New Harbour"
+  },
+  {
+   "id": "p-nextstage-partners",
+   "nome": "Nextstage Partners"
+  },
+  {
+   "id": "p-nexus-advisory",
+   "nome": "Nexus Advisory"
+  },
+  {
+   "id": "p-nomica-partners",
+   "nome": "Nomica Partners"
+  },
+  {
+   "id": "p-nomos",
+   "nome": "Nomos"
+  },
+  {
+   "id": "p-nordeste-partners",
+   "nome": "Nordeste Partners"
+  },
+  {
+   "id": "p-nordex-consultoria",
+   "nome": "Nordex Consultoria"
+  },
+  {
+   "id": "p-norteus",
+   "nome": "Norteus",
+   "site": "https://norteus.com.br"
+  },
+  {
+   "id": "p-northstone",
+   "nome": "Northstone",
+   "site": "https://northstone.com.br"
+  },
+  {
+   "id": "p-nova-capital",
+   "nome": "Nova Capital"
+  },
+  {
+   "id": "p-novadm",
+   "nome": "NovAdm"
+  },
+  {
+   "id": "p-novara-advisory",
+   "nome": "Novara Advisory"
+  },
+  {
+   "id": "p-o2-inc",
+   "nome": "O2 Inc"
+  },
+  {
+   "id": "p-obb-capital",
+   "nome": "OBB Capital",
+   "site": "https://obbcapital.com.br"
+  },
+  {
+   "id": "p-octo-capital",
+   "nome": "Octo Capital"
+  },
+  {
+   "id": "p-okto-finance",
+   "nome": "Okto Finance",
+   "site": "https://oktofinance.net/home",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-olimpia-partners",
+   "nome": "Olimpia Partners",
+   "site": "https://olimpiapartners.com.br",
+   "ids_antigos": [
+    "p-olimpia"
+   ],
+   "aliases": [
+    "Olimpia"
+   ]
+  },
+  {
+   "id": "p-one-partners",
+   "nome": "One Partners"
+  },
+  {
+   "id": "p-onward-consultoria",
+   "nome": "Onward Consultoria",
+   "site": "https://www.onward.com.br/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-oporto-capital-partners",
+   "nome": "Oporto Capital Partners",
+   "site": "https://oportocapital.com.br"
+  },
+  {
+   "id": "p-orbiz-capital",
+   "nome": "Orbiz Capital"
+  },
+  {
+   "id": "p-oriz-partners",
+   "nome": "Oriz Partners",
+   "ids_antigos": [
+    "p-oriz-partners-ib"
+   ],
+   "aliases": [
+    "Oriz Partners - IB"
+   ]
+  },
+  {
+   "id": "p-otto-partners",
+   "nome": "Otto Partners"
+  },
+  {
+   "id": "p-outfield",
+   "nome": "Outfield"
+  },
+  {
+   "id": "p-outliers-partners",
+   "nome": "Outliers Partners"
+  },
+  {
+   "id": "p-overa-capital",
+   "nome": "OverA Capital"
+  },
+  {
+   "id": "p-pacta-partners",
+   "nome": "Pacta Partners",
+   "site": "https://www.pactapartners.com.br/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-pactor",
+   "nome": "Pactor"
+  },
+  {
+   "id": "p-pangea-partners",
+   "nome": "Pangea Partners",
+   "site": "https://pangeapartners.com.br/index2.php",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-patagon-partners",
+   "nome": "Patagon Partners"
+  },
+  {
+   "id": "p-paulo-weinberger",
+   "nome": "Paulo Weinberger"
+  },
+  {
+   "id": "p-pier",
+   "nome": "Pier"
+  },
+  {
+   "id": "p-pinus-capital",
+   "nome": "Pinus Capital"
+  },
+  {
+   "id": "p-pipeline",
+   "nome": "Pipeline"
+  },
+  {
+   "id": "p-plancorp",
+   "nome": "Plancorp"
+  },
+  {
+   "id": "p-point-break-advisors",
+   "nome": "Point Break Advisors"
+  },
+  {
+   "id": "p-pool-assesoria",
+   "nome": "Pool Assesoria"
+  },
+  {
+   "id": "p-portofino-multi-family-office",
+   "nome": "Portofino Multi Family Office"
+  },
+  {
+   "id": "p-prosper-capital",
+   "nome": "Prosper Capital"
+  },
+  {
+   "id": "p-providencia-capital",
+   "nome": "Providencia Capital"
+  },
+  {
+   "id": "p-pulsar",
+   "nome": "Pulsar"
+  },
+  {
+   "id": "p-quartzo-capital",
+   "nome": "Quartzo Capital"
+  },
+  {
+   "id": "p-quata-capital",
+   "nome": "Quata Capital"
+  },
+  {
+   "id": "p-quintes-capital",
+   "nome": "Quintes Capital"
+  },
+  {
+   "id": "p-rabobank",
+   "nome": "Rabobank"
+  },
+  {
+   "id": "p-radice-partners",
+   "nome": "Radice Partners"
+  },
+  {
+   "id": "p-raizz-capital",
+   "nome": "Raizz Capital"
+  },
+  {
+   "id": "p-real-corporate",
+   "nome": "Real Corporate"
+  },
+  {
+   "id": "p-redirection",
+   "nome": "Redirection",
+   "site": "https://redirection.com.br"
+  },
+  {
+   "id": "p-reinaux-partners",
+   "nome": "Reinaux & Partners"
+  },
+  {
+   "id": "p-reininghaus-associados",
+   "nome": "Reininghaus & Associados"
+  },
+  {
+   "id": "p-rg5-solutions",
+   "nome": "RG5 Solutions"
+  },
+  {
+   "id": "p-rgf-associados",
+   "nome": "RGF Associados"
+  },
+  {
+   "id": "p-rgs-partners",
+   "nome": "RGS Partners",
+   "site": "https://rgspartners.com.br"
+  },
+  {
+   "id": "p-ricardo-lei",
+   "nome": "Ricardo Lei"
+  },
+  {
+   "id": "p-righetti-e-cirino-advogados",
+   "nome": "Righetti e Cirino Advogados",
+   "tipo": "advocacia"
+  },
+  {
+   "id": "p-rio-novo",
+   "nome": "Rio Novo"
+  },
+  {
+   "id": "p-rosebud-investments",
+   "nome": "Rosebud Investments"
+  },
+  {
+   "id": "p-rotschild-and-co",
+   "nome": "Rotschild and Co"
+  },
+  {
+   "id": "p-rsa-capital",
+   "nome": "RSA Capital"
+  },
+  {
+   "id": "p-rubicon-capital",
+   "nome": "Rubicon Capital"
+  },
+  {
+   "id": "p-rumo",
+   "nome": "Rumo"
+  },
+  {
+   "id": "p-s-h-consultoria",
+   "nome": "S&H Consultoria"
+  },
+  {
+   "id": "p-safra",
+   "nome": "Safra"
+  },
+  {
+   "id": "p-salamandre-global-advisory",
+   "nome": "Salamandre Global Advisory"
+  },
+  {
+   "id": "p-santander",
+   "nome": "Santander"
+  },
+  {
+   "id": "p-santis",
+   "nome": "Santis"
+  },
+  {
+   "id": "p-scotiabank",
+   "nome": "Scotiabank"
+  },
+  {
+   "id": "p-scudieri",
+   "nome": "Scudieri"
+  },
+  {
+   "id": "p-seneca-evercore",
+   "nome": "Seneca Evercore",
+   "site": "https://senecaevercore.com"
+  },
+  {
+   "id": "p-sensa-partners",
+   "nome": "Sensa Partners"
+  },
+  {
+   "id": "p-sete-partners",
+   "nome": "Sete Partners"
+  },
+  {
+   "id": "p-setter",
+   "nome": "Setter"
+  },
+  {
+   "id": "p-sf-partners",
+   "nome": "SF Partners"
+  },
+  {
+   "id": "p-sinchro-partners",
+   "nome": "Sinchro Partners"
+  },
+  {
+   "id": "p-singular-partners",
+   "nome": "Singular Partners",
+   "site": "https://singularpartners.com"
+  },
+  {
+   "id": "p-sm",
+   "nome": "SM"
+  },
+  {
+   "id": "p-solfin",
+   "nome": "Solfin"
+  },
+  {
+   "id": "p-sp-partners",
+   "nome": "SP Partners"
+  },
+  {
+   "id": "p-srb-banco-de-negocios",
+   "nome": "SRB Banco de Negócios",
+   "site": "http://srbbancodenegocios.com.br/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-startuphero",
+   "nome": "StartupHero"
+  },
+  {
+   "id": "p-steamboat",
+   "nome": "Steamboat"
+  },
+  {
+   "id": "p-stoic-capital",
+   "nome": "Stoic Capital"
+  },
+  {
+   "id": "p-stone-capital",
+   "nome": "Stone Capital"
+  },
+  {
+   "id": "p-stratus",
+   "nome": "Stratus"
+  },
+  {
+   "id": "p-struecker-hungaro-advogados",
+   "nome": "Struecker Hungaro Advogados",
+   "tipo": "advocacia"
+  },
+  {
+   "id": "p-sts-gaea",
+   "nome": "STS GAEA"
+  },
+  {
+   "id": "p-svn",
+   "nome": "SVN"
+  },
+  {
+   "id": "p-syntagma",
+   "nome": "Syntagma"
+  },
+  {
+   "id": "p-target-advisor",
+   "nome": "TARGET ADVISOR",
+   "site": "https://targetadvisor.com.br"
+  },
+  {
+   "id": "p-taticca",
+   "nome": "Taticca"
+  },
+  {
+   "id": "p-taua-partners",
+   "nome": "Tauá Partners"
+  },
+  {
+   "id": "p-tcp-partners",
+   "nome": "TCP Partners",
+   "site": "https://site.tcp-partners.com/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-tendencias-consultoria-integrada",
+   "nome": "Tendências Consultoria Integrada",
+   "site": "https://tendencias.com.br"
+  },
+  {
+   "id": "p-tera-partners",
+   "nome": "Tera Partners"
+  },
+  {
+   "id": "p-tg-capital",
+   "nome": "TG Capital"
+  },
+  {
+   "id": "p-tradecon",
+   "nome": "Tradecon"
+  },
+  {
+   "id": "p-tradeport",
+   "nome": "Tradeport"
+  },
+  {
+   "id": "p-trinity-capital",
+   "nome": "Trinity Capital"
+  },
+  {
+   "id": "p-true-port-advisors",
+   "nome": "True Port Advisors"
+  },
+  {
+   "id": "p-trust-partners",
+   "nome": "Trust Partners"
+  },
+  {
+   "id": "p-tsa-capital",
+   "nome": "TSA Capital"
+  },
+  {
+   "id": "p-ubs",
+   "nome": "UBS"
+  },
+  {
+   "id": "p-ubs-bb",
+   "nome": "UBS BB"
+  },
+  {
+   "id": "p-una-partners",
+   "nome": "Una Partners"
+  },
+  {
+   "id": "p-unio",
+   "nome": "Unio"
+  },
+  {
+   "id": "p-upside-investment",
+   "nome": "Upside Investment",
+   "site": "https://upsideinvestment.com"
+  },
+  {
+   "id": "p-urca-capital-partners",
+   "nome": "Urca Capital Partners",
+   "site": "https://www.urcacp.com.br/o-que-fazemos-lfmfg",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-v2-finance",
+   "nome": "V2 Finance"
+  },
+  {
+   "id": "p-valore-brasil",
+   "nome": "Valore Brasil",
+   "site": "https://valorebrasil.com.br"
+  },
+  {
+   "id": "p-value-bridge",
+   "nome": "Value Bridge"
+  },
+  {
+   "id": "p-value-capital",
+   "nome": "Value Capital"
+  },
+  {
+   "id": "p-values2b",
+   "nome": "Values2B"
+  },
+  {
+   "id": "p-valuup",
+   "nome": "Valuup",
+   "linkedin": "https://www.linkedin.com/company/valuup-consultoria"
+  },
+  {
+   "id": "p-vante-investimentos",
+   "nome": "Vante Investimentos"
+  },
+  {
+   "id": "p-vcr-consulting",
+   "nome": "VCR Consulting"
+  },
+  {
+   "id": "p-veedha",
+   "nome": "Veedha"
+  },
+  {
+   "id": "p-vehuiah",
+   "nome": "Vehuiah"
+  },
+  {
+   "id": "p-ventiur-smart-capital",
+   "nome": "Ventiur Smart Capital"
+  },
+  {
+   "id": "p-vero-assessoria",
+   "nome": "VERO Assessoria"
+  },
+  {
+   "id": "p-versailles-group",
+   "nome": "Versailles Group"
+  },
+  {
+   "id": "p-vertente-invest",
+   "nome": "Vertente Invest"
+  },
+  {
+   "id": "p-verter-finance",
+   "nome": "Verter Finance"
+  },
+  {
+   "id": "p-vestea-capital",
+   "nome": "Vestea Capital",
+   "site": "https://vesteacapital.com.br/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-vetor-investimentos",
+   "nome": "Vetor Investimentos"
+  },
+  {
+   "id": "p-vgl-financas-corporativas",
+   "nome": "VGL Finanças Corporativas"
+  },
+  {
+   "id": "p-vgri",
+   "nome": "VGRI",
+   "site": "https://vgri.com.br/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-viability-finance",
+   "nome": "Viability & Finance"
+  },
+  {
+   "id": "p-vikn-partners",
+   "nome": "VIKN Partners"
+  },
+  {
+   "id": "p-vinci-partners",
+   "nome": "Vinci Partners"
+  },
+  {
+   "id": "p-vip-assessoria",
+   "nome": "Vip Assessoria"
+  },
+  {
+   "id": "p-virtus-br-partners",
+   "nome": "Virtus BR Partners",
+   "site": "https://virtusbr.com/",
+   "tipo": "boutique",
+   "ids_antigos": [
+    "p-virtus-br"
+   ],
+   "aliases": [
+    "Virtus BR"
+   ]
+  },
+  {
+   "id": "p-vispe-capital",
+   "nome": "Vispe Capital"
+  },
+  {
+   "id": "p-vm-partners",
+   "nome": "VM Partners"
+  },
+  {
+   "id": "p-volt-partners",
+   "nome": "Volt Partners"
+  },
+  {
+   "id": "p-vpx-company",
+   "nome": "VPX Company"
+  },
+  {
+   "id": "p-vsh-partners",
+   "nome": "VSH Partners",
+   "site": "https://vshpartners.com.br/valuation/",
+   "tipo": "boutique"
+  },
+  {
+   "id": "p-wave-corp",
+   "nome": "Wave Corp"
+  },
+  {
+   "id": "p-wgf-partners",
+   "nome": "WGF Partners",
+   "site": "https://wgfpartners.com.br"
+  },
+  {
+   "id": "p-wp-capital",
+   "nome": "WP Capital"
+  },
+  {
+   "id": "p-xherpa-investment-banking",
+   "nome": "Xherpa Investment Banking"
+  },
+  {
+   "id": "p-xingu-capital",
+   "nome": "Xingu Capital"
+  },
+  {
+   "id": "p-xp",
+   "nome": "XP"
+  },
+  {
+   "id": "p-xvi-finance",
+   "nome": "XVI Finance"
+  },
+  {
+   "id": "p-yalla",
+   "nome": "Yalla"
+  },
+  {
+   "id": "p-yards-capital",
+   "nome": "Yards Capital"
+  },
+  {
+   "id": "p-zahav-capital",
+   "nome": "Zahav Capital"
+  },
+  {
+   "id": "p-zaxo",
+   "nome": "Zaxo"
+  }
+ ],
+ "removidas": []
+}

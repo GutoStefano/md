@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<noscript><meta http-equiv="refresh" content="0;url=/ligar-javascript"></noscript>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar · MergeDesk</title>
+<link rel="icon" href="/static/favicon.png" type="image/png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/_web/static/entrar.css">
+</head>
+<body>
+<main class="box" data-site-key="__SITE_KEY__">
+  <svg viewBox="0 0 46 46" class="logo" aria-hidden="true">
+    <circle cx="23" cy="23" r="20.5" fill="#eef1ef" stroke="#7E939C" stroke-width="1.6"/>
+    <circle cx="23" cy="23" r="12.5" fill="none" stroke="#C4D0CE" stroke-width="1"/>
+    <line x1="2.5" y1="23" x2="43.5" y2="23" stroke="#C4D0CE" stroke-width="1"/>
+    <line x1="23" y1="2.5" x2="23" y2="43.5" stroke="#C4D0CE" stroke-width="1"/>
+    <path d="M23 23 L23 2.5 A20.5 20.5 0 0 1 41 13 Z" fill="#4C5F6B" opacity=".32"/>
+    <circle cx="33.5" cy="13.8" r="3.1" fill="#2E3A44"/>
+  </svg>
+  <h1>Entrar no MergeDesk</h1>
+  <noscript><p class="lead">O MergeDesk precisa do JavaScript ligado. <a href="/ligar-javascript">Veja como ligar</a>.</p></noscript>
+
+  <form id="fEmail" class="step">
+    <p class="lead">Enviaremos um código de acesso para o seu e-mail.</p>
+    <input id="email" type="email" autocomplete="email" placeholder="E-mail de trabalho" required>
+    <div id="ts" class="ts"></div>
+    <button id="bSend" type="submit">Enviar código</button>
+  </form>
+
+  <form id="fCode" class="step hidden">
+    <p class="lead" id="sentTo"></p>
+    <input id="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="Código recebido por e-mail" required>
+    <button id="bVerify" type="submit">Entrar</button>
+    <button id="bBack" type="button" class="link">Corrigir o e-mail ou pedir outro código</button>
+  </form>
+
+  <p id="err" class="err" role="alert"></p>
+  <p class="foot">No navegador, o teste grátis é só para e-mail corporativo. Com e-mail pessoal, <a href="https://mergedesk.com.br/#acesso" target="_blank" rel="noopener">baixe o app</a>.
+    Ao entrar, você concorda com a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
+</main>
+<script src="/_web/static/entrar.js"></script>
+</body>
+</html>

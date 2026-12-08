@@ -1,0 +1,60 @@
+# Publicação do servidor de licenças/pagamentos em api.mergedesk.com.br (e no endereço antigo, api.sfanalyser.com.br)
+# Segredos (NÃO ficam aqui): SIGNING_KEY, ADMIN_TOKEN, ASAAS_API_KEY, ASAAS_WEBHOOK_TOKEN, AI_PROVIDER_KEY (IA incluída), SEARCH_PROVIDER_KEY (busca), TRANSPARENCIA_KEY (Portal da Transparência), WEB_GATEWAY_SECRET (versão web)
+#   -> cadastrados com `wrangler secret put NOME` (ver COMO_PUBLICAR.md)
+name = "sf-analyser-licencas"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+
+routes = [
+  { pattern = "api.mergedesk.com.br", custom_domain = true },
+  { pattern = "api.sfanalyser.com.br", custom_domain = true },   # apps já instalados, instalador leve e webhook do Asaas: não remover
+]
+
+[[kv_namespaces]]
+binding = "LICENSES"
+id = "6fad2e11613d478a9f4ebb003380bcc5"
+
+[vars]
+SALES_URL = "https://mergedesk.com.br/assinar"
+SALES_EMAIL = "contato@mergedesk.com.br"
+NOTIFY_TO = "contato@mergedesk.com.br"
+NOTIFY_FROM = "avisos@mergedesk.com.br"
+
+# Rotina a cada 6 h: concilia pagamentos pendentes com o Asaas e cancela pedidos abandonados (>3 dias)
+[triggers]
+crons = ["17 */6 * * *"]
+
+# Limite de requisições por IP (proteção contra abuso)
+[[ratelimits]]
+name = "RL_PAY"
+namespace_id = "1001"
+simple = { limit = 6, period = 60 }
+
+[[ratelimits]]
+name = "RL_FORM"
+namespace_id = "1002"
+simple = { limit = 15, period = 60 }
+
+[[ratelimits]]
+name = "RL_ADMIN"
+namespace_id = "1003"
+simple = { limit = 60, period = 60 }
+
+# Portal da Transparência com a chave do servidor: por licença e no total (a CGU suspende a chave 8 h se passar do limite dela)
+[[ratelimits]]
+name = "RL_GOV"
+namespace_id = "1004"
+simple = { limit = 60, period = 60 }
+
+[[ratelimits]]
+name = "RL_GOVALL"
+namespace_id = "1005"
+simple = { limit = 150, period = 60 }
+
+# Avisos ao dono saem pelo Resend (notifyEmail); o binding NOTIFY do Cloudflare Email Routing foi retirado
+# em out/2026, quando o recebimento do domínio passou para o Google Workspace.
+
+# Base de empresas da Prospecção (publicada por scripts/publicar_base_rfb.py)
+[[r2_buckets]]
+binding = "DADOS"
+bucket_name = "sf-analyser-dados"

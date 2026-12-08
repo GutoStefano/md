@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8" />
+<style>
+  html, body { margin: 0; background: #000; }
+  .art { width: 400px; height: 400px; overflow: hidden; }
+  svg { display: block; }
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#1B2232"/><stop offset="1" stop-color="#05070B"/></radialGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6DFAE"/><stop offset="1" stop-color="#A97C42"/></linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2D39B" stop-opacity=".45"/><stop offset="1" stop-color="#D6B27C" stop-opacity="0"/></linearGradient>
+  <filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs></svg>
+
+<!-- 1 · M de merge: dois lados que se encontram no centro -->
+<div class="art" id="op1"><svg viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <path d="M200 200 L200 62 A138 138 0 0 1 319.5 131 Z" fill="url(#sweep)"/>
+  <circle cx="200" cy="200" r="138" fill="none" stroke="#D6B27C" stroke-opacity=".12" stroke-width="40"/>
+  <circle cx="200" cy="200" r="138" fill="none" stroke="url(#ring)" stroke-width="9"/>
+  <circle cx="319.5" cy="131" r="17" fill="#F2D39B" filter="url(#blur)"/>
+  <circle cx="319.5" cy="131" r="11" fill="#F6DFAE"/>
+  <g fill="none" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M124 272 V140 L200 232" stroke="#F2EFEA"/>
+    <path d="M276 272 V140 L200 232" stroke="#D6B27C"/>
+  </g>
+  <circle cx="200" cy="232" r="19" fill="#F2D39B" filter="url(#blur)"/>
+  <circle cx="200" cy="232" r="13" fill="#F6DFAE"/>
+</svg></div>
+
+<!-- 2 · Dois caminhos viram um e seguem até o alvo do radar -->
+<div class="art" id="op2"><svg viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <path d="M200 200 L200 62 A138 138 0 0 1 319.5 131 Z" fill="url(#sweep)"/>
+  <circle cx="200" cy="200" r="138" fill="none" stroke="#D6B27C" stroke-opacity=".12" stroke-width="40"/>
+  <circle cx="200" cy="200" r="138" fill="none" stroke="url(#ring)" stroke-width="9"/>
+  <g fill="none" stroke-width="16" stroke-linecap="round">
+    <path d="M112 136 C158 136 158 214 205 214" stroke="#F2EFEA"/>
+    <path d="M112 292 C158 292 158 214 205 214" stroke="#D6B27C"/>
+    <path d="M205 214 L319.5 131" stroke="url(#ring)"/>
+  </g>
+  <circle cx="112" cy="136" r="15" fill="#F2EFEA"/>
+  <circle cx="112" cy="292" r="15" fill="#D6B27C"/>
+  <circle cx="319.5" cy="131" r="19" fill="#F2D39B" filter="url(#blur)"/>
+  <circle cx="319.5" cy="131" r="13" fill="#F6DFAE"/>
+</svg></div>
+
+<!-- 3 · Só o radar: o mesmo símbolo do app, do site e do instalador -->
+<div class="art" id="op3"><svg viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="138" fill="none" stroke="#D6B27C" stroke-opacity=".12" stroke-width="40"/>
+  <g stroke="#D6B27C" fill="none">
+    <circle cx="200" cy="200" r="72" stroke-opacity=".55" stroke-width="6"/>
+    <line x1="74" y1="200" x2="326" y2="200" stroke-opacity=".42" stroke-width="4.5"/>
+    <line x1="200" y1="74" x2="200" y2="326" stroke-opacity=".42" stroke-width="4.5"/>
+  </g>
+  <path d="M200 200 L200 62 A138 138 0 0 1 319.5 131 Z" fill="url(#sweep)"/>
+  <circle cx="200" cy="200" r="138" fill="none" stroke="url(#ring)" stroke-width="12"/>
+  <line x1="200" y1="200" x2="287" y2="150" stroke="url(#ring)" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="287" cy="150" r="22" fill="#F2D39B" filter="url(#blur)"/>
+  <circle cx="287" cy="150" r="16" fill="#F6DFAE"/>
+  <circle cx="200" cy="200" r="12" fill="#E8C891"/>
+</svg></div>
+</body></html>

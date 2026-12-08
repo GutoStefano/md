@@ -1,0 +1,15 @@
+# Só o que a imagem da versão web precisa. Tudo o mais fica de fora, principalmente segredos, que nunca entram na imagem.
+*
+!app/
+!static/
+!templates/
+!assets/
+!web/
+web/tests/
+web/vps/
+web/emails/
+web/fly.toml
+web/COMO_PUBLICAR_WEB.md
+**/__pycache__/
+**/*.env
+**/*.pyc

@@ -1,0 +1,877 @@
+{
+ "fundo": "Crescera Capital",
+ "portfolio_url": "https://crescera.com/portfolio/",
+ "coletado_em": "2026-12-07",
+ "deals": [
+  {
+   "investida": "77Sol",
+   "descricao": "Hub de produtos, SaaS e marketplace para integradores de energia solar.",
+   "setor": "Energia e utilities",
+   "subsetor": "Plataforma para integradores de energia solar",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Abril Educação",
+   "descricao": "Hoje Somos Educação: escolas, sistemas de ensino, editoras e preparatórios.",
+   "setor": "Educação",
+   "subsetor": "Educação básica (K-12) e editoras",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Affero Lab",
+   "descricao": "Criada pela fusão de 3 empresas de treinamento corporativo; depois fundiu com a Lab SSJ.",
+   "setor": "Educação",
+   "subsetor": "Treinamento corporativo",
+   "pais": "Brasil",
+   "papel": "plataforma",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Afya",
+   "descricao": "Grupo de educação médica nascido da fusão de NRE Educacional, Medcel e Uniceplac.",
+   "setor": "Educação",
+   "subsetor": "Educação médica",
+   "pais": "Brasil",
+   "papel": "plataforma",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Altave",
+   "descricao": "Desenvolve aeróstatos cativos para monitoramento em defesa, segurança, agro e mineração.",
+   "setor": "Indústria",
+   "subsetor": "Aeróstatos para monitoramento",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Alun",
+   "descricao": "Ecossistema de educação em tecnologia com Alura, FIAP e PM3.",
+   "setor": "Educação",
+   "subsetor": "Educação em tecnologia",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Amor aos Pedaços",
+   "descricao": "Rede de lojas de bolos e doces com mais de 60 lojas no Brasil.",
+   "setor": "Consumo e varejo",
+   "subsetor": "Rede de confeitarias",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Anima",
+   "descricao": "Grupo de ensino superior (UNA, UniBH, Unimonte) e educação corporativa (HSM).",
+   "setor": "Educação",
+   "subsetor": "Ensino superior",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Auvo",
+   "descricao": "Software para gerir a produtividade de equipes que trabalham fora do escritório.",
+   "setor": "Tecnologia e software",
+   "subsetor": "SaaS de gestão de equipes externas",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Avantia",
+   "descricao": "Soluções B2B de inteligência artificial para segurança e monitoramento.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Segurança e monitoramento com IA",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Bling",
+   "descricao": "Sistema de gestão (ERP) para micro e pequenas empresas.",
+   "setor": "Tecnologia e software",
+   "subsetor": "ERP para pequenas empresas",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "bLive",
+   "descricao": "Ferramentas de captura e análise de dados de veículos e estoques com IoT e RFID.",
+   "setor": "Tecnologia e software",
+   "subsetor": "IoT e RFID para pátios e estoques",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Bom Consórcio",
+   "descricao": "Plataforma digital de compra e venda de cotas de consórcio.",
+   "setor": "Serviços financeiros",
+   "subsetor": "Mercado secundário de consórcio",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Brasil Ozônio",
+   "descricao": "Soluções com ozônio para tratamento, sanitização e esterilização.",
+   "setor": "Indústria",
+   "subsetor": "Tratamento de água e gases com ozônio",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Chipus",
+   "descricao": "Design house de dispositivos semicondutores para Internet das Coisas.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Design de semicondutores para IoT",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Cliever",
+   "descricao": "Soluções de prototipagem com impressão 3D.",
+   "setor": "Indústria",
+   "subsetor": "Impressão 3D para prototipagem",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Clínica Experts",
+   "descricao": "Software de gestão para clínicas e consultórios de saúde e estética.",
+   "setor": "Tecnologia e software",
+   "subsetor": "SaaS de gestão para clínicas",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Colmeia",
+   "descricao": "Plataforma de comunicação para empresas.",
+   "setor": "Tecnologia e software",
+   "subsetor": "SaaS de comunicação B2B",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Compass",
+   "descricao": "Soluções odontológicas com escaneamento e impressão 3D.",
+   "setor": "Saúde",
+   "subsetor": "Odontologia digital",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Confiance Medical",
+   "descricao": "Equipamentos para videocirurgia minimamente invasiva.",
+   "setor": "Saúde",
+   "subsetor": "Equipamentos para videocirurgia",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Convenia",
+   "descricao": "Plataforma em nuvem de gestão de RH para pequenas e médias empresas.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Software de RH para PMEs",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "DataRisk",
+   "descricao": "Plataforma de modelos preditivos para instituições financeiras.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Modelagem preditiva para o setor financeiro",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "DIO Inteligência Odontológica",
+   "descricao": "Transforma radiografias odontológicas em dados clínicos com inteligência artificial.",
+   "setor": "Tecnologia e software",
+   "subsetor": "IA para radiografia odontológica (healthtech)",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "DotLegend",
+   "descricao": "Experiência do consumidor e omnichannel para atrair clientes ao varejo.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Omnichannel para varejo",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "DS Marketing",
+   "descricao": "Automação de marketing para supermercados, hortifrútis e açougues.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Automação de marketing para pequenos varejistas",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Easy Crédito",
+   "descricao": "Conecta quem busca crédito a empresas que oferecem empréstimos e cartões.",
+   "setor": "Serviços financeiros",
+   "subsetor": "Marketplace de crédito digital",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Eduqo",
+   "descricao": "Plataforma de ensino adaptativo (antiga Qmágico).",
+   "setor": "Educação",
+   "subsetor": "Ensino adaptativo",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Elephan.IA",
+   "descricao": "Transforma conversas de vendas em dados para acelerar a receita.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Revenue intelligence (SaaS B2B)",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "ENESA",
+   "descricao": "Montagem e manutenção eletromecânica industrial.",
+   "setor": "Serviços B2B",
+   "subsetor": "Montagem e manutenção eletromecânica",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Epitrack",
+   "descricao": "Epidemiologia como serviço com crowdsourcing e aprendizado de máquina.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Epidemiologia como serviço (healthtech)",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Estapar",
+   "descricao": "Maior operadora de estacionamentos da América Latina.",
+   "setor": "Logística e transporte",
+   "subsetor": "Estacionamentos",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "EZ Commerce",
+   "descricao": "Plataforma completa para comércio eletrônico.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Plataforma de e-commerce",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Forno de Minas",
+   "descricao": "Fabricante de pão de queijo.",
+   "setor": "Agro e alimentos",
+   "subsetor": "Pão de queijo congelado",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Fumajet",
+   "descricao": "Produtos, sistemas e serviços tecnológicos para o agronegócio.",
+   "setor": "Agro e alimentos",
+   "subsetor": "Tecnologia para o agronegócio",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Gibb",
+   "descricao": "Acesso antecipado ao salário integrado à folha de pagamento.",
+   "setor": "Serviços financeiros",
+   "subsetor": "Salário sob demanda",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "HCO Logística",
+   "descricao": "Operador logístico de materiais e medicamentos para hospitais.",
+   "setor": "Logística e transporte",
+   "subsetor": "Logística hospitalar",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Hive",
+   "descricao": "Agência de marketing digital com plataformas próprias.",
+   "setor": "Serviços B2B",
+   "subsetor": "Agência de marketing digital",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Hortifruti",
+   "descricao": "Maior rede varejista de frutas, legumes e verduras do Brasil.",
+   "setor": "Consumo e varejo",
+   "subsetor": "Varejo de hortifrúti",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Hospital Care",
+   "descricao": "Holding para consolidar serviços de saúde com aquisição de hospitais.",
+   "setor": "Saúde",
+   "subsetor": "Consolidação de hospitais",
+   "pais": "Brasil",
+   "papel": "plataforma",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "HSM",
+   "descricao": "",
+   "setor": "Educação",
+   "subsetor": "Educação corporativa",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "HTP Solution",
+   "descricao": "Tecnologia para gestão do transporte de funcionários.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Gestão de transporte corporativo",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Infomarket",
+   "descricao": "Monitoramento de preços, encartes e gestão comercial para o varejo.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Preços e encartes para varejo (retailtech)",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "InForma",
+   "descricao": "Plataforma de gestão de ativos físicos, com uso em energia.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Gestão de ativos físicos",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "IOA",
+   "descricao": "Centro de aprendizado, pesquisa e aperfeiçoamento profissional (Balneário Camboriú).",
+   "setor": "Educação",
+   "subsetor": "Aperfeiçoamento profissional",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Joy Street",
+   "descricao": "Ambientes digitais de aprendizagem com jogos.",
+   "setor": "Educação",
+   "subsetor": "Aprendizagem com jogos digitais",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Konduto",
+   "descricao": "Plataforma antifraude para transações eletrônicas.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Antifraude para e-commerce",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Leads2b",
+   "descricao": "Big data e inteligência artificial para gerar leads B2B.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Geração de leads B2B",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Letrus",
+   "descricao": "Inteligência artificial no letramento de crianças e adolescentes.",
+   "setor": "Educação",
+   "subsetor": "IA para letramento",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Nanox",
+   "descricao": "Soluções antimicrobianas com nanopartículas para a indústria.",
+   "setor": "Indústria",
+   "subsetor": "Nanotecnologia antimicrobiana",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Nava",
+   "descricao": "Serviços de tecnologia para transformação digital.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Serviços de transformação digital",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Nelogica",
+   "descricao": "Plataformas de negociação para investidores pessoa física.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Plataformas de trading",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Nérus",
+   "descricao": "Integra vendas físicas e digitais e conecta lojas aos marketplaces.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Omnichannel para lojas físicas",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "No Alvo",
+   "descricao": "",
+   "setor": "",
+   "subsetor": "",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Oba Hortifruti",
+   "descricao": "Rede varejista de alimentos frescos e perecíveis, fundada em 1979.",
+   "setor": "Consumo e varejo",
+   "subsetor": "Varejo de alimentos frescos",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Oncase",
+   "descricao": "Business intelligence, analytics e big data.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Business analytics e BI",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "OnPoint",
+   "descricao": "Plataforma para subscrição e distribuição de seguros complexos.",
+   "setor": "Serviços financeiros",
+   "subsetor": "Insurtech B2B",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Pag Certo",
+   "descricao": "Pagamentos com maquininhas e ERP para o varejo.",
+   "setor": "Serviços financeiros",
+   "subsetor": "Pagamentos para varejo",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Passei Direto",
+   "descricao": "Rede de conteúdo acadêmico para estudantes universitários.",
+   "setor": "Educação",
+   "subsetor": "Rede acadêmica para universitários",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "PinMYyPet",
+   "descricao": "Monitoramento de atividade e localização de pets.",
+   "setor": "Tecnologia e software",
+   "subsetor": "IoT e wearables para pets",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Plural Care",
+   "descricao": "Holding criada pela Crescera para consolidar serviços de home care.",
+   "setor": "Saúde",
+   "subsetor": "Consolidação de home care",
+   "pais": "Brasil",
+   "papel": "plataforma",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Prepona",
+   "descricao": "Testes computadorizados e avaliação para empresas e associações profissionais.",
+   "setor": "Serviços B2B",
+   "subsetor": "Provas computadorizadas e assessment",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Proffer",
+   "descricao": "Gestão de preços com inteligência artificial para o varejo.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Precificação com IA para varejo",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Robbin",
+   "descricao": "Crédito e pagamentos B2B para pequenas e médias empresas.",
+   "setor": "Serviços financeiros",
+   "subsetor": "Crédito e pagamentos B2B",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Rock Content",
+   "descricao": "Software e rede de produtores para marketing de conteúdo.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Marketing de conteúdo (SaaS)",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "RS CRM",
+   "descricao": "CRM e automação de vendas para distribuidores, atacadistas e indústrias.",
+   "setor": "Tecnologia e software",
+   "subsetor": "CRM para distribuidores",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Salus",
+   "descricao": "Serviços acessíveis de saúde, beleza e bem-estar.",
+   "setor": "Saúde",
+   "subsetor": "Serviços acessíveis de saúde e bem-estar",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "São Vicente",
+   "descricao": "Laticínio mineiro de queijos finos.",
+   "setor": "Agro e alimentos",
+   "subsetor": "Laticínios (queijos finos)",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Semantix",
+   "descricao": "Big data, analytics, inteligência artificial e IoT.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Big data, IA e IoT",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Siteware",
+   "descricao": "Business intelligence e gestão de desempenho corporativo.",
+   "setor": "Tecnologia e software",
+   "subsetor": "BI e gestão de desempenho",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "SleepUp",
+   "descricao": "Monitoramento e tratamento digital de distúrbios do sono.",
+   "setor": "Saúde",
+   "subsetor": "Tratamento digital do sono",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "SolarZ",
+   "descricao": "Software para o mercado de energia solar (Rio Grande do Norte).",
+   "setor": "Energia e utilities",
+   "subsetor": "SaaS para energia solar",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Spume",
+   "descricao": "Analisa textos de milhares de fontes com inteligência artificial.",
+   "setor": "Tecnologia e software",
+   "subsetor": "Big data e IA para textos",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Tembici",
+   "descricao": "Tecnologia para micromobilidade urbana.",
+   "setor": "Logística e transporte",
+   "subsetor": "Micromobilidade",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Terra Zoo",
+   "descricao": "Rede de lojas pet no Maranhão.",
+   "setor": "Consumo e varejo",
+   "subsetor": "Varejo pet",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "UnblockPay",
+   "descricao": "Infraestrutura de pagamentos baseada em stablecoins.",
+   "setor": "Serviços financeiros",
+   "subsetor": "Pagamentos com stablecoins",
+   "pais": "",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Ventrix",
+   "descricao": "Desenvolve e fabrica dispositivos e sistemas eletromédicos.",
+   "setor": "Saúde",
+   "subsetor": "Dispositivos eletromédicos",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Villa Germania",
+   "descricao": "Líder em carnes de aves especiais, maior produtora de carne de pato da América Latina.",
+   "setor": "Agro e alimentos",
+   "subsetor": "Carnes de aves especiais",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Vindi",
+   "descricao": "Tecnologia de pagamentos, cobrança e assinaturas.",
+   "setor": "Serviços financeiros",
+   "subsetor": "Pagamentos recorrentes e cobrança",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Vísent",
+   "descricao": "Fornece soluções para as principais operadoras de telecom do Brasil.",
+   "setor": "Mídia e telecom",
+   "subsetor": "Soluções para operadoras de telecom",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Vita",
+   "descricao": "Holding criada pela Crescera para consolidar o setor de hemoterapia.",
+   "setor": "Saúde",
+   "subsetor": "Consolidação em hemoterapia",
+   "pais": "Brasil",
+   "papel": "plataforma",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Vitru",
+   "descricao": "Educação a distância em graduação e pós-graduação.",
+   "setor": "Educação",
+   "subsetor": "Educação a distância",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Vittude",
+   "descricao": "Psicologia online e educação emocional.",
+   "setor": "Saúde",
+   "subsetor": "Psicologia online",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "ViX",
+   "descricao": "Marca de resort wear de luxo fundada em San Diego (EUA).",
+   "setor": "Consumo e varejo",
+   "subsetor": "Moda praia de luxo",
+   "pais": "Estados Unidos",
+   "papel": "",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Wide",
+   "descricao": "Treinamentos e educação não regulada.",
+   "setor": "Educação",
+   "subsetor": "Educação não regulada",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Wide Digital",
+   "descricao": "TV corporativa e digital signage.",
+   "setor": "Mídia e telecom",
+   "subsetor": "TV corporativa e digital signage",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Yller Biomateriais",
+   "descricao": "Materiais e nanotecnologia para odontologia.",
+   "setor": "Saúde",
+   "subsetor": "Biomateriais odontológicos",
+   "pais": "Brasil",
+   "papel": "",
+   "status": "Exited",
+   "fonte": "https://crescera.com/portfolio/"
+  },
+  {
+   "investida": "Zelo",
+   "descricao": "Grupo funerário formado pela fusão de duas funerárias de Belo Horizonte.",
+   "setor": "Consumo e varejo",
+   "subsetor": "Serviços funerários",
+   "pais": "Brasil",
+   "papel": "plataforma",
+   "status": "Ativo no portfólio",
+   "fonte": "https://crescera.com/portfolio/"
+  }
+ ]
+}

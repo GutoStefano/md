@@ -1,0 +1,334 @@
+{
+ "gerado": "2026-12-03",
+ "periodos": {
+  "crise_2015_16": "média de 2016 contra a de 2014",
+  "crise_2020": "média de 2020 contra a de 2019"
+ },
+ "setores": {
+  "agro": {
+   "nome": "Agropecuária",
+   "crise_2015_16": -2.1,
+   "crise_2020": 4.2,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "extrativa": {
+   "nome": "Indústrias extrativas",
+   "crise_2015_16": 4.4,
+   "crise_2020": 0.9,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "transformacao": {
+   "nome": "Indústrias de transformação",
+   "crise_2015_16": -12.8,
+   "crise_2020": -4.7,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "utilidades": {
+   "nome": "Eletricidade, gás, água, esgoto e resíduos",
+   "crise_2015_16": 6.1,
+   "crise_2020": -1.0,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "construcao": {
+   "nome": "Construção",
+   "crise_2015_16": -18.1,
+   "crise_2020": -2.1,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "comercio": {
+   "nome": "Comércio",
+   "crise_2015_16": -13.4,
+   "crise_2020": -1.5,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "transporte": {
+   "nome": "Transporte, armazenagem e correio",
+   "crise_2015_16": -9.7,
+   "crise_2020": -12.7,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "informacao": {
+   "nome": "Informação e comunicação",
+   "crise_2015_16": -3.0,
+   "crise_2020": 2.1,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "financeiro": {
+   "nome": "Atividades financeiras e de seguros",
+   "crise_2015_16": -4.6,
+   "crise_2020": 3.3,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "imobiliario": {
+   "nome": "Atividades imobiliárias",
+   "crise_2015_16": -0.2,
+   "crise_2020": 1.7,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "outros_servicos": {
+   "nome": "Outras atividades de serviços",
+   "crise_2015_16": -5.0,
+   "crise_2020": -9.3,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "publico": {
+   "nome": "Administração, saúde e educação públicas",
+   "crise_2015_16": 0.5,
+   "crise_2020": -4.5,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  },
+  "pib": {
+   "nome": "PIB",
+   "crise_2015_16": -6.7,
+   "crise_2020": -3.3,
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 6612, volume)"
+  }
+ },
+ "industria_por_divisao": {
+  "10": {
+   "nome": "Fabricação de produtos alimentícios",
+   "crise_2015_16": -1.3,
+   "crise_2020": 4.2,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "11": {
+   "nome": "Fabricação de bebidas",
+   "crise_2015_16": -7.7,
+   "crise_2020": -0.2,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "12": {
+   "nome": "Fabricação de produtos do fumo",
+   "crise_2015_16": -29.0,
+   "crise_2020": 10.1,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "13": {
+   "nome": "Fabricação de produtos têxteis",
+   "crise_2015_16": -18.9,
+   "crise_2020": -6.9,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "14": {
+   "nome": "Confecção de artigos do vestuário e acessórios",
+   "crise_2015_16": -16.8,
+   "crise_2020": -23.7,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "15": {
+   "nome": "Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados",
+   "crise_2015_16": -8.9,
+   "crise_2020": -18.8,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "16": {
+   "nome": "Fabricação de produtos de madeira",
+   "crise_2015_16": -3.4,
+   "crise_2020": -0.4,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "17": {
+   "nome": "Fabricação de celulose, papel e produtos de papel",
+   "crise_2015_16": 1.7,
+   "crise_2020": 1.3,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "18": {
+   "nome": "Impressão e reprodução de gravações",
+   "crise_2015_16": -27.9,
+   "crise_2020": -38.8,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "19": {
+   "nome": "Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis",
+   "crise_2015_16": -13.9,
+   "crise_2020": 4.4,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "20": {
+   "nome": "Fabricação de produtos químicos",
+   "crise_2015_16": -6.7,
+   "crise_2020": 0.2,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "21": {
+   "nome": "Fabricação de produtos farmoquímicos e farmacêuticos",
+   "crise_2015_16": -13.9,
+   "crise_2020": 2.1,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "22": {
+   "nome": "Fabricação de produtos de borracha e de material plástico",
+   "crise_2015_16": -15.3,
+   "crise_2020": -2.4,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "23": {
+   "nome": "Fabricação de produtos de minerais não metálicos",
+   "crise_2015_16": -17.5,
+   "crise_2020": -2.6,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "24": {
+   "nome": "Metalurgia",
+   "crise_2015_16": -13.9,
+   "crise_2020": -7.2,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "25": {
+   "nome": "Fabricação de produtos de metal, exceto máquinas e equipamentos",
+   "crise_2015_16": -20.9,
+   "crise_2020": 0.1,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "26": {
+   "nome": "Fabricação de equipamentos de informática, produtos eletrônicos e ópticos",
+   "crise_2015_16": -39.9,
+   "crise_2020": -1.3,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "27": {
+   "nome": "Fabricação de máquinas, aparelhos e materiais elétricos",
+   "crise_2015_16": -18.5,
+   "crise_2020": -2.2,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "28": {
+   "nome": "Fabricação de máquinas e equipamentos",
+   "crise_2015_16": -24.5,
+   "crise_2020": -4.2,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "29": {
+   "nome": "Fabricação de veículos automotores, reboques e carrocerias",
+   "crise_2015_16": -34.8,
+   "crise_2020": -27.9,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "30": {
+   "nome": "Fabricação de outros equipamentos de transporte, exceto veículos automotores",
+   "crise_2015_16": -27.2,
+   "crise_2020": -29.1,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "31": {
+   "nome": "Fabricação de móveis",
+   "crise_2015_16": -22.5,
+   "crise_2020": -3.8,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "32": {
+   "nome": "Fabricação de produtos diversos",
+   "crise_2015_16": -12.7,
+   "crise_2020": -16.1,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  },
+  "33": {
+   "nome": "Manutenção, reparação e instalação de máquinas e equipamentos",
+   "crise_2015_16": -14.7,
+   "crise_2020": -16.1,
+   "fonte": "IBGE, Pesquisa Industrial Mensal (PIM-PF, tabela 8888, volume)"
+  }
+ },
+ "divisao_para_setor": {
+  "01": "agro",
+  "02": "agro",
+  "03": "agro",
+  "04": "extrativa",
+  "05": "extrativa",
+  "06": "extrativa",
+  "07": "extrativa",
+  "08": "extrativa",
+  "09": "extrativa",
+  "10": "transformacao",
+  "11": "transformacao",
+  "12": "transformacao",
+  "13": "transformacao",
+  "14": "transformacao",
+  "15": "transformacao",
+  "16": "transformacao",
+  "17": "transformacao",
+  "18": "transformacao",
+  "19": "transformacao",
+  "20": "transformacao",
+  "21": "transformacao",
+  "22": "transformacao",
+  "23": "transformacao",
+  "24": "transformacao",
+  "25": "transformacao",
+  "26": "transformacao",
+  "27": "transformacao",
+  "28": "transformacao",
+  "29": "transformacao",
+  "30": "transformacao",
+  "31": "transformacao",
+  "32": "transformacao",
+  "33": "transformacao",
+  "34": "utilidades",
+  "35": "utilidades",
+  "36": "utilidades",
+  "37": "utilidades",
+  "38": "utilidades",
+  "39": "utilidades",
+  "40": "construcao",
+  "41": "construcao",
+  "42": "construcao",
+  "43": "construcao",
+  "44": "comercio",
+  "45": "comercio",
+  "46": "comercio",
+  "47": "comercio",
+  "48": "transporte",
+  "49": "transporte",
+  "50": "transporte",
+  "51": "transporte",
+  "52": "transporte",
+  "53": "transporte",
+  "54": "outros_servicos",
+  "55": "outros_servicos",
+  "56": "outros_servicos",
+  "57": "informacao",
+  "58": "informacao",
+  "59": "informacao",
+  "60": "informacao",
+  "61": "informacao",
+  "62": "informacao",
+  "63": "informacao",
+  "64": "financeiro",
+  "65": "financeiro",
+  "66": "financeiro",
+  "67": "outros_servicos",
+  "68": "imobiliario",
+  "69": "outros_servicos",
+  "70": "outros_servicos",
+  "71": "outros_servicos",
+  "72": "outros_servicos",
+  "73": "outros_servicos",
+  "74": "outros_servicos",
+  "75": "outros_servicos",
+  "76": "outros_servicos",
+  "77": "outros_servicos",
+  "78": "outros_servicos",
+  "79": "outros_servicos",
+  "80": "outros_servicos",
+  "81": "outros_servicos",
+  "82": "outros_servicos",
+  "83": "outros_servicos",
+  "84": "publico",
+  "85": "outros_servicos",
+  "86": "outros_servicos",
+  "87": "outros_servicos",
+  "88": "outros_servicos",
+  "89": "outros_servicos",
+  "90": "outros_servicos",
+  "91": "outros_servicos",
+  "92": "outros_servicos",
+  "93": "outros_servicos",
+  "94": "outros_servicos",
+  "95": "outros_servicos",
+  "96": "outros_servicos",
+  "97": "outros_servicos",
+  "98": "outros_servicos",
+  "99": "outros_servicos"
+ }
+}

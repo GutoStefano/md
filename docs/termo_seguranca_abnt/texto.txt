@@ -1,0 +1,209 @@
+H1|1 PREÂMBULO
+P|Pelo presente instrumento, **MERGEDESK**, inscrita no CNPJ sob o nº 67.715.244/0001-21, com sede no Município de São Carlos, Estado de São Paulo, doravante denominada simplesmente **MERGEDESK**, declara e se obriga, perante os usuários de seu ~software~, doravante denominados **CLIENTE**, às medidas técnicas e administrativas de segurança descritas nas seções seguintes.
+P|Este Termo é firmado em observância às seguintes normas:
+A|a)|Lei nº 13.709, de 14 de agosto de 2018, Lei Geral de Proteção de Dados Pessoais – LGPD (Brasil, 2018), em especial os arts. 6º, 7º, 33, 37, 39, 46, 47, 48 e 49;
+A|b)|Lei nº 12.965, de 23 de abril de 2014, Marco Civil da Internet (Brasil, 2014), arts. 10 e 15;
+A|c)|Resolução CD/ANPD nº 2, de 27 de janeiro de 2022, que trata dos agentes de tratamento de pequeno porte (Brasil, 2022);
+A|d)|Resolução CD/ANPD nº 15, de 24 de abril de 2024, que trata da comunicação de incidente de segurança (Brasil, 2024a);
+A|e)|Resolução CD/ANPD nº 19, de 23 de agosto de 2024, que trata da transferência internacional de dados (Brasil, 2024b).
+P|Este Termo complementa os Termos de Uso e as Políticas de Privacidade do APLICATIVO e da VERSÃO WEB. Havendo divergência quanto à especificação técnica de segurança, prevalece o disposto neste Termo.
+P|As medidas deste Termo estão resumidas no Quadro 2 (Apêndice A), e o fluxo dos dados está representado na Figura 1 (Apêndice B).
+H1|2 DAS DEFINIÇÕES
+N|2.1|Para os fins deste Termo, adotam-se as definições do art. 5º da LGPD e, ainda, as seguintes:
+A|a)|**APLICATIVO:** o ~software~ MergeDesk instalado no computador do CLIENTE, em sistema operacional Windows;
+A|b)|**VERSÃO WEB:** o MergeDesk acessado por navegador, no endereço app.mergedesk.com.br;
+A|c)|**SERVIDOR CENTRAL:** o serviço da MERGEDESK no endereço api.mergedesk.com.br, que valida licenças e repassa os pedidos de análise ao provedor de inteligência artificial;
+A|d)|**DOCUMENTOS DO CLIENTE:** os arquivos que o CLIENTE submete a análise, tais como memorando de informações confidenciais (CIM), ~teaser~, modelo financeiro e planilhas;
+A|e)|**RELATÓRIOS:** os arquivos gerados pelo ~software~ a partir dos DOCUMENTOS DO CLIENTE, como Scorecard, PDF, PowerPoint e Excel;
+A|f)|**METADADOS TÉCNICOS:** dados de controle que não revelam o conteúdo dos DOCUMENTOS DO CLIENTE, como tipo de análise, data, quantidade de ~tokens~ processados, custo e identificador da licença;
+A|g)|**SUBOPERADOR:** fornecedor contratado pela MERGEDESK que trata dados em nome do CLIENTE, estritamente para executar o serviço;
+A|h)|**CRIPTOGRAFIA DE PONTA A PONTA:** cifragem feita no computador de origem com chave que o SERVIDOR CENTRAL não possui, de modo que somente os computadores autorizados pelo CLIENTE conseguem decifrar o conteúdo;
+A|i)|**ELIMINAÇÃO:** exclusão do dado do sistema de arquivos ou do banco de dados em que estava armazenado, nos termos do art. 5º, XIV, da LGPD.
+H1|3 DOS PAPÉIS DAS PARTES E DAS BASES LEGAIS
+N|3.1|Quanto aos DOCUMENTOS DO CLIENTE e aos RELATÓRIOS, inclusive os dados pessoais de terceiros neles contidos (sócios, administradores e empregados da empresa analisada), o CLIENTE é o **controlador** e a MERGEDESK atua como **operadora**, nos termos do art. 5º, VI e VII, e do art. 39 da LGPD.
+N|3.2|A MERGEDESK trata esses dados exclusivamente para executar a análise solicitada pelo CLIENTE. É vedado à MERGEDESK utilizá-los para finalidade própria, comercializá-los, cedê-los ou empregá-los no treinamento de modelos de inteligência artificial.
+N|3.3|A MERGEDESK é **controladora** apenas dos dados de cadastro, licença e cobrança do CLIENTE (nome, e-mail, fundo ou empresa, CPF ou CNPJ e identificador do computador), tratados com fundamento no art. 7º, II, V e IX, da LGPD.
+N|3.4|A MERGEDESK enquadra-se como agente de tratamento de pequeno porte, nos termos da Resolução CD/ANPD nº 2/2022 (Brasil, 2022). Ainda assim, adota as medidas deste Termo sem se valer das flexibilizações daquela norma, salvo menção expressa.
+N|3.5|O encarregado pelo tratamento de dados pessoais é Antonio Augusto Rigoni Stefano, com contato pelo e-mail contato@mergedesk.com.br, nos termos do art. 41 da LGPD.
+H1|4 DA ARQUITETURA E DOS LOCAIS DE TRATAMENTO
+N|4.1|O serviço é prestado em ambientes distintos, cada qual com regime próprio de armazenamento:
+A|a)|**APLICATIVO:** DOCUMENTOS DO CLIENTE e RELATÓRIOS são gravados exclusivamente no computador do CLIENTE, na pasta "%LOCALAPPDATA%\MergeDesk\data", protegida pelas permissões do perfil de usuário do Windows (NTFS). A MERGEDESK não mantém cópia desses arquivos e não dispõe de mecanismo de acesso remoto ao computador do CLIENTE;
+A|b)|**SERVIDOR CENTRAL:** executado na plataforma Cloudflare Workers. Armazena licenças, cadastros e METADADOS TÉCNICOS em banco chave-valor (Cloudflare KV). O conteúdo dos DOCUMENTOS DO CLIENTE transita por ele apenas em memória volátil, durante o repasse ao provedor de inteligência artificial, e não é gravado;
+A|c)|**VERSÃO WEB:** servidor virtual dedicado da Hetzner Online GmbH, em Nuremberg, Alemanha (União Europeia), com sistema Ubuntu 24.04 e serviços isolados em contêineres Docker. Cada conta possui pasta e processo próprios (seção 7);
+A|d)|**equipe na nuvem (plano Fundo / Equipe, somente no APLICATIVO):** apenas RELATÓRIOS são sincronizados, cifrados de ponta a ponta (seção 6). CIM, ~teaser~ e modelo financeiro nunca deixam o computador do CLIENTE por essa via.
+N|4.2|Uma análise no APLICATIVO segue, obrigatoriamente, o seguinte fluxo, representado na Figura 1 (Apêndice B):
+A|a)|o APLICATIVO lê os DOCUMENTOS DO CLIENTE no próprio computador;
+A|b)|o SERVIDOR CENTRAL valida a licença e emite credencial de sessão de análise, válida por no máximo 4 (quatro) horas e encerrada ao fim da análise;
+A|c)|o APLICATIVO envia o conteúdo ao SERVIDOR CENTRAL por canal TLS, com essa credencial;
+A|d)|o SERVIDOR CENTRAL repassa o pedido ao provedor de inteligência artificial, também por TLS, com a chave de acesso da MERGEDESK, que fica só no servidor e nunca é entregue ao APLICATIVO;
+A|e)|a resposta retorna pelo mesmo caminho e é gravada como RELATÓRIO somente no computador do CLIENTE;
+A|f)|o SERVIDOR CENTRAL registra apenas METADADOS TÉCNICOS da operação.
+H1|5 DA CRIPTOGRAFIA EM TRÂNSITO
+N|5.1|Toda comunicação que transporta DOCUMENTOS DO CLIENTE, RELATÓRIOS ou credenciais é cifrada pelo protocolo TLS (Transport Layer Security), versão 1.2, RFC 5246 (Dierks; Rescorla, 2008), ou versão 1.3, RFC 8446 (Rescorla, 2018). Em todos os casos há validação da cadeia de certificados e do nome do servidor.
+N|5.2|A proteção aplica-se a cada trecho da seguinte forma:
+A|a)|**APLICATIVO → SERVIDOR CENTRAL:** HTTPS para api.mergedesk.com.br. O ambiente de execução do APLICATIVO (Python 3.12 com OpenSSL) recusa protocolo inferior ao TLS 1.2 e só aceita conjuntos de cifras com troca de chaves efêmera (ECDHE ou DHE), o que assegura sigilo futuro (~forward secrecy~): a eventual obtenção posterior de uma chave do servidor não permite decifrar tráfego já capturado;
+A|b)|**SERVIDOR CENTRAL → provedor de inteligência artificial:** conexão de saída em HTTPS (TLS), autenticada por chave de acesso exclusiva da MERGEDESK;
+A|c)|**navegador → VERSÃO WEB:** o servidor web (Caddy 2) aceita exclusivamente TLS 1.2 e TLS 1.3, com certificado emitido pela autoridade certificadora Let's Encrypt e renovado automaticamente. Tentativas em TLS 1.0 e 1.1 são recusadas. Pedidos em HTTP simples são redirecionados para HTTPS;
+A|d)|**HSTS:** a VERSÃO WEB envia o cabeçalho "Strict-Transport-Security: max-age=31536000; includeSubDomains", previsto na RFC 6797 (Hodges; Jackson; Barth, 2012), que obriga o navegador a usar somente HTTPS no domínio pelo prazo de 1 (um) ano;
+A|e)|**~cookie~ de sessão:** o ~cookie~ "sfa_sessao" é marcado como "Secure" (só trafega em HTTPS), "HttpOnly" (inacessível a scripts da página) e "SameSite=Lax" (não acompanha pedidos originados em outros sites);
+A|f)|**equipe na nuvem:** os RELATÓRIOS chegam ao canal TLS já cifrados de ponta a ponta (seção 6). Há, portanto, duas camadas independentes de cifragem;
+A|g)|**~backup~ da VERSÃO WEB:** as cópias são cifradas no servidor antes do envio (seção 6) e transmitidas ao destino por TLS.
+N|5.3|A relação de protocolos e cifras em uso pode ser atualizada pela MERGEDESK para padrões mais fortes, sem necessidade de aditamento, vedada a adoção de padrão inferior ao aqui descrito.
+H1|6 DA CRIPTOGRAFIA EM REPOUSO
+N|6.1|Os RELATÓRIOS compartilhados pela equipe do CLIENTE na equipe na nuvem são protegidos por criptografia de ponta a ponta, na seguinte forma:
+A|a)|cada arquivo é cifrado no computador de origem, antes de sair, com o algoritmo **AES-256-GCM**, descrito na publicação NIST SP 800-38D (Dworkin, 2007): chave de 256 bits, vetor de inicialização aleatório de 96 bits por arquivo e etiqueta de autenticação que impede qualquer alteração não detectada;
+A|b)|o identificador de cada arquivo é gerado por **HMAC-SHA-256**, RFC 2104 (Krawczyk; Bellare; Canetti, 1997), com a chave da equipe e vai vinculado à cifra como dado autenticado. Assim, o servidor não deduz nomes de empresas ou de arquivos, e um bloco cifrado não pode ser trocado por outro;
+A|c)|a chave da equipe existe somente nos computadores aprovados. Ela é entregue a cada computador cifrada para a chave pública dele, por acordo de chaves **X25519**, RFC 7748 (Langley; Hamburg; Turner, 2016), derivação **HKDF-SHA-256**, RFC 5869 (Krawczyk; Eronen, 2010), e AES-256-GCM;
+A|d)|a chave privada de cada computador é guardada protegida pela **DPAPI** do Windows, vinculada à conta do usuário. A simples cópia da pasta para outro computador não a abre;
+A|e)|um computador novo só entra na equipe com aprovação de um colega, que confere nos dois equipamentos um código de segurança derivado por SHA-256, conforme a publicação FIPS 180-4 (National Institute of Standards and Technology, 2015), ou com o código de recuperação da equipe;
+A|f)|o código de recuperação tem cerca de 120 bits de entropia e protege a chave da equipe por derivação **scrypt**, RFC 7914 (Percival; Josefsson, 2016), com os parâmetros N = 2^15^, r = 8 e p = 1, e AES-256-GCM.
+N|6.2|Em decorrência da seção 6.1, a MERGEDESK não possui a chave da equipe e está tecnicamente impossibilitada de ler o conteúdo, os nomes de empresas e os nomes dos arquivos sincronizados. O servidor conhece apenas tamanho, data de envio e qual computador da equipe enviou cada bloco.
+N|6.3|As cópias de segurança da VERSÃO WEB, quando realizadas, são cifradas no próprio servidor antes de sair, por cifragem híbrida: chave efêmera **X25519** por cópia, derivação **HKDF-SHA-256** e **AES-256-GCM** em blocos. O servidor guarda apenas a chave pública. A chave privada fica fora do servidor, sob guarda exclusiva da MERGEDESK. Quem obtiver acesso ao servidor ou ao local de destino não consegue ler as cópias.
+N|6.4|O código de sessão da VERSÃO WEB tem 256 bits gerados por fonte criptograficamente segura. O banco de dados guarda somente o resumo SHA-256 desse código, nunca o código em si. O arquivo do banco tem permissão 0600, legível apenas pelo serviço principal.
+N|6.5|No SERVIDOR CENTRAL, licenças, cadastros e METADADOS TÉCNICOS ficam no Cloudflare KV, que cifra os valores em repouso com AES-256, segundo a documentação do fornecedor.
+N|6.6|Para plena transparência, a MERGEDESK declara os seguintes limites:
+A|a)|no APLICATIVO, os DOCUMENTOS DO CLIENTE e os RELATÓRIOS ficam no disco do computador do CLIENTE sem cifragem própria do ~software~. A cifragem do disco cabe ao CLIENTE, e a MERGEDESK recomenda ativar o BitLocker ou a Criptografia de Dispositivo do Windows (XTS-AES);
+A|b)|na VERSÃO WEB, os arquivos da conta são protegidos pelos controles de acesso da seção 7, mas não pela criptografia de ponta a ponta, porque o servidor precisa lê-los para gerar e exibir os RELATÓRIOS. Se o acordo de confidencialidade (NDA) exigir que o material permaneça apenas na máquina do CLIENTE, deve ser utilizado o APLICATIVO.
+H1|7 DAS CAMADAS DE PROTEÇÃO
+N|7.1|A MERGEDESK adota o princípio da defesa em profundidade: cada camada descrita nesta seção opera de forma independente, de modo que a falha de uma não expõe, por si só, os dados do CLIENTE.
+H2|7.2 CAMADA DE REDE E BORDA
+P|Na camada de rede e borda, aplicam-se as seguintes medidas:
+A|a)|o SERVIDOR CENTRAL opera atrás da rede de borda da Cloudflare, com mitigação de ataques de negação de serviço e limites de requisições por rota, por exemplo, 6 por minuto em pagamentos e 15 por minuto em formulários;
+A|b)|a VERSÃO WEB expõe à internet somente as portas 22 (administração), 80 (redirecionamento para HTTPS) e 443 (HTTPS). Os processos das contas escutam apenas no endereço interno 127.0.0.1 e não são alcançáveis de fora;
+A|c)|cada envio à VERSÃO WEB é limitado a 200 MB, e arquivos compactados (Excel, PowerPoint) são recusados se ultrapassarem 400 MB descompactados, o que impede ataques por arquivo-bomba.
+H2|7.3 CAMADA DO SERVIDOR
+P|Na camada do servidor, aplicam-se as seguintes medidas:
+A|a)|o acesso administrativo ao servidor da VERSÃO WEB é feito exclusivamente por SSH com chave criptográfica Ed25519. A autenticação por senha está desativada;
+A|b)|as atualizações de segurança do sistema operacional são instaladas automaticamente, todos os dias;
+A|c)|segredos (chaves de API, chave mestra e segredo do SERVIDOR CENTRAL) ficam apenas em variáveis de ambiente do servidor, em arquivo com permissão 0600. Nunca constam do código-fonte nem da imagem do contêiner, o que é verificado de forma automática na montagem.
+H2|7.4 CAMADA DE ISOLAMENTO ENTRE CONTAS (VERSÃO WEB)
+P|Na VERSÃO WEB, as contas são isoladas entre si pelas seguintes medidas:
+A|a)|cada conta roda em processo próprio, com usuário próprio do sistema operacional e pasta com permissão 0700. Um processo não lê, não grava e não lista arquivos de outra conta;
+A|b)|o processo de cada conta só atende pedidos que tragam um segredo de 192 bits exclusivo daquela conta, conferido em tempo constante para impedir ataques por medição de tempo;
+A|c)|o processo da conta não recebe nenhum segredo do servidor: o ambiente dele é montado por lista fechada de variáveis permitidas;
+A|d)|os PDFs são gerados por navegador isolado, executado com o usuário da própria conta e sem acesso à rede, salvo o ~download~ de fontes tipográficas públicas. A leitura de arquivos locais por esse navegador é bloqueada fora da pasta das contas;
+A|e)|há cota de 2 GB de envios por conta a cada 24 horas e uma tarefa pesada por conta de cada vez.
+H2|7.5 CAMADA DE APLICAÇÃO (VERSÃO WEB)
+P|Na camada de aplicação da VERSÃO WEB, aplicam-se as seguintes medidas:
+A|a)|~acesso sem senha:~ o ~login~ usa código de uso único enviado ao e-mail do CLIENTE pelo provedor de autenticação. Não existe senha a ser vazada ou reaproveitada;
+A|b)|~limite de tentativas:~ até 4 pedidos de código por e-mail a cada 15 minutos e até 10 tentativas de verificação por e-mail no mesmo período, além de limites por endereço IP;
+A|c)|~Política de Segurança de Conteúdo (CSP):~ os scripts só podem vir do próprio domínio, e são proibidos objetos embutidos, envio de formulários a terceiros e exibição da página dentro de outro site (diretivas "frame-ancestors 'none'" e "X-Frame-Options: DENY");
+A|d)|~proteção contra falsificação de requisição (CSRF):~ todo pedido que altera dados precisa ter origem na própria página, conferida pelos cabeçalhos "Origin" e "Sec-Fetch-Site";
+A|e)|~sessão:~ vale por até 14 dias e é revogada no servidor quando o CLIENTE sai.
+H2|7.6 CAMADA DE INTEGRIDADE DO SOFTWARE E DA LICENÇA
+P|A integridade do ~software~ e da licença é assegurada pelas seguintes medidas:
+A|a)|as licenças são assinadas digitalmente com **Ed25519**, RFC 8032 (Josefsson; Liusvaara, 2017). O APLICATIVO só as aceita após conferir a assinatura com a chave pública embutida;
+A|b)|cada análise exige credencial de sessão própria, com limite de etapas, de processamento e de uma análise simultânea por computador. Isso impede o uso abusivo do canal de inteligência artificial;
+A|c)|o instalador e o executável são assinados digitalmente com certificado de assinatura de código e carimbo de tempo, examinados por antivírus antes de cada publicação. O resumo SHA-256 do instalador fica publicado para conferência;
+A|d)|o código do APLICATIVO é compilado para código nativo e a interface é ofuscada, o que dificulta engenharia reversa e adulteração;
+A|e)|todo arquivo gerado leva marca d'água invisível com o identificador da licença e do computador de origem (formato "SFA1", derivado por SHA-256, sem conter a chave). Ela permite rastrear a origem de um eventual vazamento.
+H2|7.7 VERIFICAÇÃO
+P|A MERGEDESK mantém bateria automatizada de testes de segurança e de intrusão da VERSÃO WEB, com 283 verificações, executada a cada atualização relevante. Essa bateria não substitui auditoria por empresa especializada.
+H1|8 DO SIGILO E DO CONTROLE DE ACESSO
+H2|8.1 APLICATIVO
+P|Nenhuma pessoa da MERGEDESK tem acesso aos DOCUMENTOS DO CLIENTE ou aos RELATÓRIOS guardados no computador do CLIENTE. O ~software~ não possui função de acesso remoto nem de envio automático de conteúdo. O conteúdo só sai do computador nas duas hipóteses deste Termo: o pedido de análise à inteligência artificial (seção 4.2) e a equipe na nuvem, sempre cifrada de ponta a ponta (seção 6.1).
+H2|8.2 EQUIPE NA NUVEM
+P|A MERGEDESK não tem meios técnicos de ler os RELATÓRIOS sincronizados, nos termos da seção 6.2.
+H2|8.3 VERSÃO WEB
+P|O conteúdo de cada conta é acessível, pela interface, somente ao titular da conta autenticado. O acesso administrativo ao servidor é privativo do titular da MERGEDESK, Antonio Augusto Rigoni Stefano, mediante chave criptográfica pessoal. A MERGEDESK não possui empregados, sócios operacionais ou prestadores de serviço com credencial de acesso ao servidor.
+N|8.4|O titular da MERGEDESK não abre DOCUMENTOS DO CLIENTE nem RELATÓRIOS na operação rotineira. O acesso ao conteúdo de uma conta somente ocorrerá em uma das seguintes hipóteses:
+A|a)|a pedido expresso do CLIENTE, para suporte, e nos limites desse pedido;
+A|b)|para restabelecer o serviço, como na restauração de cópia de segurança;
+A|c)|por determinação legal, judicial ou de autoridade competente.
+P|Na hipótese da alínea c, a MERGEDESK comunicará o CLIENTE, salvo vedação legal ou judicial.
+H2|8.5 SERVIDOR CENTRAL
+P|O painel administrativo exige credencial de administrador, de posse exclusiva do titular da MERGEDESK. Ele exibe apenas licenças, cadastros e METADADOS TÉCNICOS, porque o conteúdo das análises não é gravado.
+H2|8.6 REGISTROS DE ACESSO
+P|O servidor da VERSÃO WEB registra endereço IP, data, hora e endereço requisitado, sem o conteúdo dos arquivos. Os registros são mantidos por 6 (seis) meses, em cumprimento ao art. 15 do Marco Civil da Internet (Brasil, 2014), e descartados automaticamente em seguida.
+H2|8.7 EXCEÇÃO ÚNICA
+P|A exclusividade prevista nesta seção não alcança os SUBOPERADORES da seção 9, que tratam dados apenas na medida necessária à execução do serviço, sob contrato e sem direito de uso próprio.
+N|8.8|O dever de sigilo previsto nesta seção sobrevive ao término da relação contratual por prazo indeterminado. A MERGEDESK não vende, não aluga e não cede dados do CLIENTE.
+H1|9 DA INTELIGÊNCIA ARTIFICIAL E DOS SUBOPERADORES
+N|9.1|A MERGEDESK utiliza exclusivamente os SUBOPERADORES relacionados no Quadro 1, cada um restrito à função nele indicada.
+QUADRO1
+N|9.2|O provedor de inteligência artificial é contratado na modalidade comercial, por interface de programação (API). Os termos comerciais desse provedor:
+A|a)|vedam o uso do conteúdo enviado para treinar modelos de inteligência artificial;
+A|b)|preveem a exclusão automática das entradas e saídas em até 30 (trinta) dias do recebimento ou da geração;
+A|c)|admitem retenção por até 2 (dois) anos apenas do conteúdo sinalizado por seus sistemas automáticos como violação da política de uso do provedor.
+N|9.3|A MERGEDESK não utiliza recursos do provedor que guardem arquivos de forma persistente, como armazenamento de arquivos ou processamento em lote. Cada pedido é enviado e respondido na mesma conexão.
+N|9.4|Somente o conteúdo dos DOCUMENTOS DO CLIENTE escolhidos pelo próprio CLIENTE para a análise é enviado ao provedor. Cabe ao CLIENTE verificar, antes do envio, se o acordo de confidencialidade (NDA) firmado com o vendedor ou o assessor permite o uso de serviços em nuvem e de ferramentas de inteligência artificial.
+H2|9.5 TRANSFERÊNCIA INTERNACIONAL
+P|As transferências a SUBOPERADORES no exterior fundamentam-se no art. 33, IX, combinado com o art. 7º, V, da LGPD, por serem necessárias à execução do contrato a pedido do CLIENTE. Apoiam-se ainda nas garantias contratuais e de segurança desses fornecedores, observada a Resolução CD/ANPD nº 19/2024 (Brasil, 2024b).
+N|9.6|A inclusão ou substituição de SUBOPERADOR será refletida na atualização deste Termo, com a data da nova versão.
+H1|10 DA RETENÇÃO E DA ELIMINAÇÃO DOS DADOS
+H2|10.1 SERVIDOR CENTRAL
+P|O conteúdo dos DOCUMENTOS DO CLIENTE e dos RELATÓRIOS não é gravado e, portanto, não há o que eliminar. A credencial de cada sessão de análise expira em até 4 (quatro) horas. Os METADADOS TÉCNICOS de uso da inteligência artificial são eliminados automaticamente em 400 (quatrocentos) dias.
+H2|10.2 VERSÃO WEB
+P|Na VERSÃO WEB, observam-se os seguintes prazos:
+A|a)|~DOCUMENTOS DO CLIENTE enviados~ (CIM, ~teaser~, planilhas): eliminados automaticamente 24 (vinte e quatro) horas após o envio, por rotina que roda a cada 60 (sessenta) segundos. Esses documentos não entram nas cópias de segurança;
+A|b)|~RELATÓRIOS e dados da conta:~ mantidos até que o CLIENTE os apague ou peça a exclusão da conta. Conta sem assinatura e sem teste ativo é eliminada em até 12 (doze) meses após o último acesso;
+A|c)|~exclusão da conta:~ o processo da conta é encerrado e, em seguida, são eliminados a pasta da conta, o cadastro de acesso e todas as sessões. As cópias de segurança que contenham a conta deixam de existir em até 30 (trinta) dias;
+A|d)|~cópias de segurança:~ quando realizadas, são diárias nos últimos 7 (sete) dias e semanais até 30 (trinta) dias. Nenhuma cópia passa de 30 dias;
+A|e)|~sessões:~ expiram em 14 (quatorze) dias ou na saída do CLIENTE;
+A|f)|~registros de acesso:~ 6 (seis) meses.
+H2|10.3 APLICATIVO
+P|DOCUMENTOS DO CLIENTE e RELATÓRIOS permanecem sob controle exclusivo do CLIENTE, no computador dele. As cópias que o APLICATIVO faz dos documentos para a análise ficam na subpasta "uploads" da pasta de dados (seção 4.1) até que o CLIENTE as apague. A MERGEDESK não possui cópia desses arquivos.
+H2|10.4 EQUIPE NA NUVEM
+P|O autor de um RELATÓRIO pode retirá-lo da equipe a qualquer tempo. Os blocos cifrados são mantidos enquanto durar a assinatura do plano Fundo / Equipe.
+H2|10.5 DADOS DE CADASTRO E COBRANÇA
+P|Os dados de cadastro e cobrança são mantidos enquanto durar a assinatura e por até 5 (cinco) anos após o seu término, para cumprimento de obrigações fiscais, nos termos do art. 16, I, da LGPD. Dados de teste grátis que não se converta em assinatura são mantidos por até 2 (dois) anos.
+H2|10.6 FORMA DA ELIMINAÇÃO
+P|A eliminação consiste na exclusão dos arquivos do sistema de arquivos do servidor e dos registros do banco de dados, por rotina automática ou a pedido. Ao término do contrato, aplica-se o art. 16 da LGPD.
+H1|11 DOS INCIDENTES DE SEGURANÇA
+N|11.1|Constatado incidente de segurança que envolva dados do CLIENTE, a MERGEDESK adotará de imediato medidas de contenção, tais como revogação de sessões e credenciais, substituição de chaves e segredos, bloqueio de licenças e isolamento da conta afetada.
+N|11.2|A MERGEDESK comunicará o CLIENTE, na qualidade de controlador, em até 48 (quarenta e oito) horas da ciência do incidente, para que este possa cumprir as obrigações que lhe cabem.
+N|11.3|Quando o incidente puder acarretar risco ou dano relevante aos titulares, a MERGEDESK comunicará a Autoridade Nacional de Proteção de Dados (ANPD) e os titulares, quanto aos dados de que for controladora, em até 3 (três) dias úteis, nos termos do art. 48 da LGPD e da Resolução CD/ANPD nº 15/2024 (Brasil, 2024a). A MERGEDESK renuncia ao prazo em dobro facultado aos agentes de pequeno porte.
+N|11.4|A comunicação conterá, no mínimo, os elementos do art. 48, § 1º, da LGPD:
+A|a)|a natureza dos dados afetados;
+A|b)|as informações sobre os titulares envolvidos;
+A|c)|as medidas técnicas e de segurança utilizadas para a proteção dos dados;
+A|d)|os riscos relacionados ao incidente;
+A|e)|os motivos da demora, se a comunicação não tiver sido imediata;
+A|f)|as medidas adotadas para reverter ou mitigar os efeitos do prejuízo.
+N|11.5|A MERGEDESK manterá registro de todo incidente, ainda que não comunicado, pelo prazo mínimo de 5 (cinco) anos, conforme a Resolução CD/ANPD nº 15/2024 (Brasil, 2024a).
+H1|12 DOS DIREITOS DOS TITULARES
+N|12.1|O titular pode exercer, a qualquer tempo e sem custo, os direitos do art. 18 da LGPD, entre eles:
+A|a)|confirmação da existência de tratamento e acesso aos dados;
+A|b)|correção de dados incompletos, inexatos ou desatualizados;
+A|c)|anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos;
+A|d)|portabilidade dos dados;
+A|e)|eliminação dos dados tratados com base no consentimento;
+A|f)|informação sobre as entidades com as quais os dados foram compartilhados.
+N|12.2|Os pedidos devem ser enviados ao encarregado pelo e-mail contato@mergedesk.com.br. A MERGEDESK responderá em até 15 (quinze) dias, contados do pedido, nos termos do art. 19, II, da LGPD.
+N|12.3|Quanto aos dados de terceiros contidos nos DOCUMENTOS DO CLIENTE, o pedido do titular será encaminhado ao CLIENTE, como controlador, e a MERGEDESK prestará o apoio técnico necessário ao seu atendimento.
+H1|13 DAS DISPOSIÇÕES FINAIS
+H2|13.1 DEVERES DO CLIENTE
+P|Para a eficácia das medidas deste Termo, incumbe ao CLIENTE:
+A|a)|manter o sistema operacional e o antivírus do computador atualizados e proteger a conta do Windows com senha ou biometria;
+A|b)|ativar a cifragem do disco do computador em que usa o APLICATIVO (seção 6.6);
+A|c)|guardar a chave de licença e proteger a conta de e-mail usada no acesso à VERSÃO WEB;
+A|d)|guardar em local seguro o código de recuperação da equipe na nuvem, que a MERGEDESK não tem como reemitir;
+A|e)|verificar, antes de cada análise, se o acordo de confidencialidade permite o tratamento pretendido (seção 9.4).
+H2|13.2 RESPONSABILIDADE
+P|A MERGEDESK adota medidas compatíveis com o estado da técnica, nos termos do art. 46 da LGPD, e responde na forma dos arts. 42 a 45 da mesma lei.
+H2|13.3 ATUALIZAÇÃO
+P|Este Termo poderá ser atualizado para refletir evolução técnica ou normativa. Cada versão indicará sua data. Alterações que reduzam a proteção aqui descrita serão comunicadas ao CLIENTE com antecedência mínima de 30 (trinta) dias.
+H2|13.4 LEI E FORO
+P|Este Termo rege-se pelas leis da República Federativa do Brasil. Fica eleito o foro da Comarca de São Carlos, Estado de São Paulo, ressalvadas as hipóteses de competência legal diversa.
+ASSINATURA
+HP|REFERÊNCIAS
+R|BRASIL. Autoridade Nacional de Proteção de Dados. Resolução CD/ANPD nº 2, de 27 de janeiro de 2022. Aprova o Regulamento de aplicação da Lei nº 13.709, de 14 de agosto de 2018, Lei Geral de Proteção de Dados Pessoais (LGPD), para agentes de tratamento de pequeno porte. Brasília, DF: ANPD, 2022.
+R|BRASIL. Autoridade Nacional de Proteção de Dados. Resolução CD/ANPD nº 15, de 24 de abril de 2024. Aprova o Regulamento de Comunicação de Incidente de Segurança. Brasília, DF: ANPD, 2024a.
+R|BRASIL. Autoridade Nacional de Proteção de Dados. Resolução CD/ANPD nº 19, de 23 de agosto de 2024. Aprova o Regulamento de Transferência Internacional de Dados e o conteúdo das cláusulas-padrão contratuais. Brasília, DF: ANPD, 2024b.
+R|BRASIL. Lei nº 12.965, de 23 de abril de 2014. Estabelece princípios, garantias, direitos e deveres para o uso da Internet no Brasil. Brasília, DF: Presidência da República, 2014. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm. Acesso em: 7 dez. 2026.
+R|BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm. Acesso em: 7 dez. 2026.
+R|DIERKS, T.; RESCORLA, E. **The Transport Layer Security (TLS) Protocol Version 1.2**. [S. l.]: Internet Engineering Task Force, 2008. (Request for Comments, 5246). Disponível em: https://www.rfc-editor.org/rfc/rfc5246. Acesso em: 7 dez. 2026.
+R|DWORKIN, M. **Recommendation for Block Cipher Modes of Operation**: Galois/Counter Mode (GCM) and GMAC. Gaithersburg: National Institute of Standards and Technology, 2007. (NIST Special Publication, 800-38D). DOI: https://doi.org/10.6028/NIST.SP.800-38D.
+R|HODGES, J.; JACKSON, C.; BARTH, A. **HTTP Strict Transport Security (HSTS)**. [S. l.]: Internet Engineering Task Force, 2012. (Request for Comments, 6797). Disponível em: https://www.rfc-editor.org/rfc/rfc6797. Acesso em: 7 dez. 2026.
+R|JOSEFSSON, S.; LIUSVAARA, I. **Edwards-Curve Digital Signature Algorithm (EdDSA)**. [S. l.]: Internet Engineering Task Force, 2017. (Request for Comments, 8032). Disponível em: https://www.rfc-editor.org/rfc/rfc8032. Acesso em: 7 dez. 2026.
+R|KRAWCZYK, H.; BELLARE, M.; CANETTI, R. **HMAC**: Keyed-Hashing for Message Authentication. [S. l.]: Internet Engineering Task Force, 1997. (Request for Comments, 2104). Disponível em: https://www.rfc-editor.org/rfc/rfc2104. Acesso em: 7 dez. 2026.
+R|KRAWCZYK, H.; ERONEN, P. **HMAC-based Extract-and-Expand Key Derivation Function (HKDF)**. [S. l.]: Internet Engineering Task Force, 2010. (Request for Comments, 5869). Disponível em: https://www.rfc-editor.org/rfc/rfc5869. Acesso em: 7 dez. 2026.
+R|LANGLEY, A.; HAMBURG, M.; TURNER, S. **Elliptic Curves for Security**. [S. l.]: Internet Engineering Task Force, 2016. (Request for Comments, 7748). Disponível em: https://www.rfc-editor.org/rfc/rfc7748. Acesso em: 7 dez. 2026.
+R|NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (Estados Unidos). **Secure Hash Standard (SHS)**. Gaithersburg: NIST, 2015. (Federal Information Processing Standards Publication, 180-4). DOI: https://doi.org/10.6028/NIST.FIPS.180-4.
+R|PERCIVAL, C.; JOSEFSSON, S. **The scrypt Password-Based Key Derivation Function**. [S. l.]: Internet Engineering Task Force, 2016. (Request for Comments, 7914). Disponível em: https://www.rfc-editor.org/rfc/rfc7914. Acesso em: 7 dez. 2026.
+R|RESCORLA, E. **The Transport Layer Security (TLS) Protocol Version 1.3**. [S. l.]: Internet Engineering Task Force, 2018. (Request for Comments, 8446). Disponível em: https://www.rfc-editor.org/rfc/rfc8446. Acesso em: 7 dez. 2026.
+HP|APÊNDICE A – QUADRO TÉCNICO RESUMIDO
+QUADRO2
+HP|APÊNDICE B – FLUXO DOS DADOS
+FIGURA1
+P|No APLICATIVO, o conteúdo só sai do computador do CLIENTE para a análise e volta pelo mesmo caminho. Na VERSÃO WEB, os documentos enviados são eliminados em 24 horas e as cópias de segurança saem do servidor já cifradas.

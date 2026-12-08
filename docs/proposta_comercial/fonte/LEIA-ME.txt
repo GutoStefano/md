@@ -1,0 +1,22 @@
+Proposta comercial do MergeDesk (PDF) - como regerar
+
+  PW_LIB=<pasta com playwright instalado por pip --target>  python gerar_proposta.py proposta_raw.pdf "--fundo=Rely Capital Partners" "--por-usuario=690" "--desconto-anual=30"
+  python rodape.py proposta_raw.pdf "../MergeDesk - Proposta comercial - Rely Capital Partners.pdf"   (precisa de pymupdf)
+
+Versão enxuta (pedido dele em 07/12/2026): capa + "Plano e proposta" + "Condições e próximos passos" = 3 páginas.
+Sem tabela comparativa, sem contagem de análises por tarefa, sem notas de rodapé.
+
+Opções:
+  --fundo=Nome          nome do fundo no quadro da capa (discreto)
+  --usuarios=3          número de usuários (uma chave e um computador cada)
+  --por-usuario=690     preço por usuário no Fundo / Equipe (mensal, sem fidelidade); sem comparação com os planos de tabela
+                        sem a opção: preço de tabela do Fundo / Equipe
+  --desconto-anual=30   economia do plano anual em % (só o percentual, sem valor nominal)
+  --validade=dd/mm/aaaa validade da proposta (capa e condições); sem a opção, não aparece
+  --sem-avaliacao       tira a avaliação gratuita (até 10/01/2027)
+
+Preço de tabela: TABELA_EQUIPE no início do gerar_proposta.py (igual ao DEFAULT_OFFER do worker). Se mudar lá, mude aqui.
+
+O que vem incluído (EMPRESAS, APIS, TREINO no início do gerador): base RFB 11/2026 publicada aos clientes (9,2 mi empresas ativas),
+"25+ APIs de mercado" (frase do site) e modelo de faturamento treinado com 143 mil empresas de receita conhecida (05/12).
+Atualize esses números quando a base ou o modelo mudarem.

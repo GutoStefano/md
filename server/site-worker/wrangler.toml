@@ -1,0 +1,14 @@
+# Site institucional (arquivos estáticos) em mergedesk.com.br e www.mergedesk.com.br
+# Antes de publicar: python scripts/publicar_site.py  (monta a pasta MergeDesk Site/_publicar)
+name = "mergedesk-site"
+compatibility_date = "2026-10-01"
+workers_dev = false
+
+routes = [
+  { pattern = "mergedesk.com.br", custom_domain = true },
+  { pattern = "www.mergedesk.com.br", custom_domain = true },
+]
+
+[assets]
+directory = "../../../MergeDesk Site/_publicar"
+not_found_handling = "404-page"

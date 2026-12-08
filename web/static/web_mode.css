@@ -1,0 +1,49 @@
+/* MergeDesk na web: esconde o que só existe no PC (atualizar o .exe, pasta da equipe, pasta dos dados, motor local). */
+.sfa-web #updCard,
+.sfa-web #tmPasta,
+.sfa-web #pickTeamDir,
+.sfa-web #privFolder,
+.sfa-web [data-reveal],
+.sfa-web #licTransfer { display: none !important; }
+
+.sfa-web .sfw-out { margin-left: 10px; height: 38px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--card-bd);
+  background: var(--card); color: var(--ink2); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.sfa-web .sfw-out:hover { border-color: var(--ink2); color: var(--ink); }
+.sfa-web .brandrow { display: flex; align-items: center; }
+/* A linha do logo distribui os itens nas pontas: com o Sair, o botão do modo escuro ia para o meio. Ele vai para a direita, junto do Sair. */
+.sfa-web .brandrow { column-gap: 10px; }
+.sfa-web .brandrow .theme-tg { margin-left: auto; }
+.sfa-web .brandrow .sfw-out { flex: 0 0 auto; margin-left: 0; }
+/* celular: o subtítulo da marca não cabe ao lado dos dois botões */
+@media (max-width: 520px) { .sfa-web .brand-sub { display: none; } }
+
+/* Prospecções e Lista de compradores: só no app */
+.sfa-web .sfw-bloq > *:not(.sfw-soapp) { display: none !important; }
+/* com a etiqueta, o nome não cabe na largura do menu: ele cresce até o texto caber numa linha (sem passar da tela) */
+.sfa-web .tab-menu { width: max-content; max-width: calc(100vw - 24px); }
+.sfa-web .tab-mi b { white-space: nowrap; }
+/* celular: o menu abre centrado na aba e saía da tela (e criava rolagem para o lado); aqui ele ocupa a largura da tela,
+   logo abaixo da aba (a altura vem do web_mode.js, em --sfw-menu-top) */
+@media (max-width: 600px) {
+  .sfa-web .tab-menu { position: fixed; top: var(--sfw-menu-top, 120px); left: 12px; right: 12px; width: auto; max-width: none; transform: translateY(6px); }
+  .sfa-web .tab-grp:hover .tab-menu, .sfa-web .tab-grp:focus-within .tab-menu { transform: none; }
+  .sfa-web .tab-grp.shut .tab-menu { transform: translateY(6px); }
+}
+.sfa-web .tab-mi:is([data-tab="screening"], [data-tab="investors"], [data-tab="buyers"]) b::after { content: "Só no app"; margin-left: 8px; padding: 1px 7px; border-radius: 999px; background: var(--surface, #EEF1EF);
+  color: var(--ink2); font-size: 11px; font-weight: 600; white-space: nowrap; }
+.sfw-soapp { width: min(620px, 100%); margin: 32px auto; padding: 32px 28px; box-sizing: border-box; text-align: center; background: var(--card); border: 1px solid var(--card-bd); border-radius: 18px; }
+.sfw-soapp-ic { width: 52px; height: 52px; margin: 0 auto 14px; display: grid; place-items: center; border-radius: 14px; background: var(--surface, #EEF1EF); color: var(--ink2); }
+.sfw-soapp h2 { margin: 0 0 10px; font-size: 21px; line-height: 1.25; color: var(--ink); }
+.sfw-soapp p { margin: 0 auto 18px; max-width: 500px; font-size: 14.5px; line-height: 1.55; color: var(--ink2); }
+.sfw-soapp .sfw-baixar { display: inline-flex; text-decoration: none; }
+
+.sfw-dlg { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background: rgba(20, 28, 34, .45); padding: 16px; }
+.sfw-box { width: min(440px, 100%); background: var(--card, #FDFCF9); color: var(--ink, #2E3A44); border: 1px solid var(--card-bd, #DDE4E1);
+  border-radius: 16px; padding: 22px; box-shadow: 0 20px 60px rgba(0, 0, 0, .25); }
+.sfw-box h3 { margin: 0 0 8px; font-size: 17px; }
+.sfw-box p { margin: 0 0 12px; font-size: 13.5px; line-height: 1.5; color: var(--muted, #7E939C); }
+.sfw-box textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 14px; padding: 10px 12px; border-radius: 11px;
+  border: 1px solid var(--card-bd, #DDE4E1); background: #fff; color: var(--ink, #2E3A44); resize: vertical; }
+.sfw-row { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; }
+.sfw-err { color: #A8473B; margin: 8px 0 0 !important; }
+html[data-theme="dark"] .sfw-box textarea { background: #1B1B1B; }

@@ -1,0 +1,4 @@
+{
+  "URLBlocklist": ["file://*"],
+  "URLAllowlist": ["file:///data/contas/", "file:///tmp/"]
+}

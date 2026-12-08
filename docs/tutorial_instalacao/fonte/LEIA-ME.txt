@@ -1,0 +1,16 @@
+Guia de instalação do MergeDesk (PDF) - como regerar
+
+Textos e layout: gerar_pdf.py (HTML -> PDF pelo Edge, via Playwright).
+  PW_LIB=<pasta com playwright instalado por pip --target>  python gerar_pdf.py guia_raw.pdf [--sem-periodo]
+  python rodape.py guia_raw.pdf "MergeDesk - Guia de instalação.pdf"   (precisa de pymupdf; rodapé e metadados)
+  Padrão (pedido dele em 07/12): só capa + passos 1 a 4 (baixar, aviso do Windows, instalar, ativar a chave) = 5 páginas.
+  --fundo="Rely Capital Partners" põe o nome do fundo no quadro 2x2 da capa (discreto).
+  --completo volta à versão de 12 páginas (licença, tour, Config, primeira análise, assinatura digital, FAQ).
+  --sem-periodo tira as datas da avaliação (10/12/2026 a 10/01/2027) da capa.
+
+Telas (img/):
+  app_*  : app rodando do código-fonte com licença simulada e dados fictícios (tut_server.py + capturar_app.py/capturar_app2.py).
+           tut_server.py exige BATIS_DATA_DIR, LOCALAPPDATA, OneDrive e TEMP apontando para uma pasta de teste. Nunca usar a porta 8765 (é a do app real).
+  win_01/02, win_06/07/08 : janelas reais do Windows (capturar_windows.ps1: instalador leve até a tela de tarefas e Propriedades > Assinaturas Digitais).
+  win_09 : última tela do instalador montada a partir da tela real de boas-vindas (montar_final.py), com os textos do MergeDesk_Instalador.iss.
+  O aviso azul do SmartScreen é ilustração em HTML: no PC de desenvolvimento ele não apareceu (07/12/2026).

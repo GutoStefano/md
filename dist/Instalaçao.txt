@@ -1,0 +1,40 @@
+==============================================================
+ BatisAnalyser - Instalação (Batis Capital)
+==============================================================
+
+PRÉ-REQUISITO (obrigatório)
+---------------------------------------------------------------
+1) Instale o aplicativo "Claude" (Claude Desktop) no computador:
+      https://claude.ai/download
+2) Abra o Claude e faça login com sua conta (Pro ou Max).
+   -> É esse aplicativo que o BatisAnalyser usa "por baixo" para
+      analisar. Sem ele, o programa não funciona.
+
+INSTALAR O BATISANALYSER
+---------------------------------------------------------------
+3) Dê DOIS CLIQUES no arquivo "BatisAnalyser.exe".
+   - Ele se instala sozinho e cria um atalho "BatisAnalyser" na
+     sua Área de Trabalho (com a logo).
+   - Se o Windows mostrar "O Windows protegeu o seu computador"
+     (SmartScreen): clique em "Mais informações" e depois em
+     "Executar assim mesmo". (É só porque o app não é assinado.)
+
+CONECTAR SUA CONTA (uma única vez)
+---------------------------------------------------------------
+4) No BatisAnalyser, vá na aba "Config".
+5) Clique em "Conectar conta Claude" -> abre uma janela e o
+   navegador. Faça login e autorize.
+6) Volte ao app e clique "Verificar conexão". A bolinha no topo
+   fica VERDE = pronto.
+
+USAR
+---------------------------------------------------------------
+- Aba "Análise": dê um nome de projeto, arraste o CIM/planilha,
+  clique "Analisar empresa". No fim, "Salvar .pptx" (vai para a
+  pasta Downloads).
+- Aba "Estudo Setorial": digite um setor e gere o relatório PDF.
+- Aba "Histórico": baixe de novo qualquer arquivo já gerado.
+
+OBSERVAÇÕES
+---------------------------------------------------------------
+- Tudo roda localmente, usando a SUA assinatura do Claude.

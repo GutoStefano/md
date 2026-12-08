@@ -1,0 +1,19 @@
+.ajuda { width: min(620px, 100%); text-align: left; margin: 16px 0; }
+.ajuda .logo { display: block; margin: 0 auto; }
+.ajuda h1 { text-align: center; }
+.ajuda .lead { text-align: center; color: var(--ink2); }
+.ajuda h2 { font-size: 15px; font-weight: 700; margin: 20px 0 8px; }
+.ajuda details { border: 1px solid var(--bd); border-radius: 12px; margin-bottom: 8px; }
+.ajuda details[open] { background: var(--bg); }
+.ajuda summary { cursor: pointer; font-weight: 600; padding: 11px 14px; }
+.ajuda ol { margin: 0; padding: 0 16px 4px 34px; }
+.ajuda ol li, .ajuda ul li { margin-bottom: 7px; }
+.ajuda ul { margin: 0; padding-left: 20px; }
+.ajuda code { font: 600 13px Consolas, "Courier New", monospace; background: var(--card); border: 1px solid var(--bd);
+  border-radius: 6px; padding: 1px 5px; overflow-wrap: anywhere; }
+@media (max-width: 440px) { .ajuda code { font-size: 11px; } }
+.ajuda a { color: var(--ink2); }
+.ajuda .nota { font-size: 13px; color: var(--muted); margin: 0; padding: 0 14px 12px; }
+.ajuda .nota.centro { text-align: center; padding: 8px 0 0; }
+.ajuda .voltar { display: block; margin-top: 14px; padding: 12px; border-radius: 12px; background: var(--ink); color: var(--card);
+  font-weight: 700; text-align: center; text-decoration: none; }

@@ -1,0 +1,38 @@
+# MergeDesk web num VPS comum (Hetzner, Oracle, Magalu...). Na pasta do projeto, no servidor:
+#   docker compose -f web/vps/docker-compose.yml up -d --build
+# O Caddy cuida do HTTPS sozinho (certificado grátis) para o domínio em SFA_DOMINIO.
+# Backup (todo dia, pelo cron do servidor; veja COMO_PUBLICAR_WEB.md):
+#   docker compose -f web/vps/docker-compose.yml run --rm backup
+services:
+  web:
+    build: { context: ../.., dockerfile: web/Dockerfile }
+    image: mergedesk-web:atual
+    restart: unless-stopped
+    env_file: segredos.env            # SFA_MASTER_KEY, WEB_GATEWAY_SECRET, SUPABASE_URL, SUPABASE_ANON_KEY, TURNSTILE_*
+    environment:
+      SFA_CLIENT_IP_HEADER: x-real-ip
+      # Por tamanho de servidor, num arquivo .env ao lado deste: 4 GB (CX23) -> SFA_MAX_RUNNING=2, SFA_MAX_HEAVY=2, SFA_MEM_LIMIT=3g
+      SFA_MAX_RUNNING: ${SFA_MAX_RUNNING:-6}
+      SFA_MAX_HEAVY: ${SFA_MAX_HEAVY:-4}
+    logging: { driver: json-file, options: { max-size: "50m", max-file: "3" } }
+    mem_limit: ${SFA_MEM_LIMIT:-7g}   # 8 GB: 7g. Sobra memória para o sistema e o Caddy; sem memória, o sistema derruba uma conta, não o servidor
+    volumes: [ "dados:/data" ]
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: [ "80:80", "443:443" ]
+    environment:
+      SFA_DOMINIO: ${SFA_DOMINIO:-app.mergedesk.com.br}
+    volumes: [ "./Caddyfile:/etc/caddy/Caddyfile:ro", "caddy:/data" ]
+    depends_on: [ web ]
+  backup:
+    image: mergedesk-web:atual
+    profiles: [ backup ]              # não sobe com o "up": só roda quando chamado
+    env_file: backup.env              # chaves do destino ficam só aqui, longe do servidor da web e das contas
+    environment:
+      SFA_DATA_ROOT: /data
+    command: [ "python", "web/backup.py", "criar" ]
+    volumes: [ "dados:/data" ]
+volumes:
+  dados: {}
+  caddy: {}

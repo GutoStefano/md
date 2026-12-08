@@ -1,0 +1,18 @@
+{
+ "fundo": "2bCapital",
+ "portfolio_url": "https://venturecapital.bradesco/private-equity",
+ "coletado_em": "2026-12-08",
+ "deals": [
+  {"investida": "CPFL Renováveis", "descricao": "Geração de energia renovável. Investimento do Bradesco Private Equity (sócio minoritário); desinvestimento em 2018.", "setor": "Energia e utilities", "subsetor": "Geração de energia renovável", "pais": "Brasil", "papel": "minoritário", "status": "Exited", "data_exit": "2018", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "LOG Commercial Properties", "descricao": "Desenvolvedora de condomínios e galpões logísticos.", "setor": "Imobiliário e construção", "subsetor": "Galpões logísticos", "pais": "Brasil", "papel": "minoritário", "data_aquisicao": "2013", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "BR Towers", "descricao": "Infraestrutura de telecomunicações (torres); desinvestimento em 2014.", "setor": "Mídia e telecom", "subsetor": "Torres de telecomunicações", "pais": "Brasil", "papel": "minoritário", "data_aquisicao": "2013", "status": "Exited", "data_exit": "2014", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "Brennand Cimentos", "descricao": "Produção e venda de cimento; desinvestimento em 2018.", "setor": "Indústria", "subsetor": "Cimento", "pais": "Brasil", "papel": "minoritário", "data_aquisicao": "2013", "status": "Exited", "data_exit": "2018", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "Aramis", "descricao": "Varejo de moda masculina.", "setor": "Consumo e varejo", "subsetor": "Moda masculina", "pais": "Brasil", "papel": "minoritário", "data_aquisicao": "2014", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "Corpflex", "descricao": "Cloud computing, nuvem privada e outsourcing de TI; desinvestimento em 2020.", "setor": "Tecnologia e software", "subsetor": "Cloud e outsourcing de TI", "pais": "Brasil", "papel": "minoritário", "data_aquisicao": "2015", "status": "Exited", "data_exit": "2020", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "Leveros", "descricao": "Varejista de climatização e refrigeração; desinvestimento em 2025.", "setor": "Consumo e varejo", "subsetor": "Varejo de ar-condicionado e refrigeração", "pais": "Brasil", "papel": "minoritário", "data_aquisicao": "2016", "status": "Exited", "data_exit": "2025", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "WDC Networks", "descricao": "Distribuição de equipamentos de TI e infraestrutura de redes e telecomunicações.", "setor": "Tecnologia e software", "subsetor": "Distribuição de equipamentos de TI e redes", "pais": "Brasil", "papel": "minoritário", "data_aquisicao": "2017", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "Grupo Pulsa", "descricao": "Holding de bancos de sangue.", "setor": "Saúde", "subsetor": "Bancos de sangue", "pais": "Brasil", "papel": "minoritário", "data_aquisicao": "2018", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "Eve Air Mobility", "descricao": "Mobilidade aérea urbana (eVTOL); companhia listada na NYSE.", "setor": "Logística e transporte", "subsetor": "Mobilidade aérea urbana (eVTOL)", "pais": "", "papel": "minoritário", "data_aquisicao": "2022", "fonte": "https://venturecapital.bradesco/private-equity"},
+  {"investida": "Scanntech", "descricao": "Retailtech: inteligência de dados para o varejo.", "setor": "Tecnologia e software", "subsetor": "Dados para varejo (retailtech)", "pais": "", "papel": "minoritário", "fonte": "https://venturecapital.bradesco/private-equity"}
+ ]
+}

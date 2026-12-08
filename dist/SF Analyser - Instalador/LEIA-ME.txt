@@ -1,0 +1,26 @@
+SF Analyser — como instalar
+============================
+
+1) Descompacte esta pasta (se veio em .zip).
+
+2) De um duplo-clique em:  "Instalar SF Analyser.bat"
+   - Se o Windows mostrar "Windows protegeu o seu PC" (SmartScreen),
+     clique em "Mais informacoes" > "Executar assim mesmo".
+   - O app sera instalado e o atalho "SF Analyser" aparece na Area de Trabalho.
+
+3) Pronto. Abra pelo atalho "SF Analyser".
+
+
+Para ATUALIZAR para uma versao nova:
+------------------------------------
+1) Desinstale a versao antiga:
+   Configuracoes do Windows > Aplicativos > "SF Analyser" > Desinstalar.
+   (ou rode "Desinstalar SF Analyser.bat" que fica na pasta de instalacao)
+2) Rode o "Instalar SF Analyser.bat" da versao nova.
+
+Seus dados e historico (pasta ...\BatisAnalyser\data) sao SEMPRE preservados
+na desinstalacao — so o programa e removido.
+
+
+Observacao: o SF Analyser precisa do app Claude Desktop instalado e conectado
+(conta Pro ou API) para rodar as analises.

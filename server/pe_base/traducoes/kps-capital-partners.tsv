@@ -1,0 +1,62 @@
+# KPS Capital Partners: índice|setor|subsetor|descrição. País = LOCATION da página de cada empresa. O site não informa o ano.
+# Sem descrição no site (24, 32, 39, 48, 49, 51, 52): subsetor só quando o próprio nome diz o ramo; senão "Outros".
+0|I|Produtos para mineração e construção|Produtos e serviços críticos de segurança para mineração, infraestrutura civil, energia solar e construção; 4 mil funcionários e 59 fábricas, sede em Pittsburgh.
+1|I|Filmes de proteção de superfícies|Fabricante global de soluções de proteção de superfícies para construção, eletrodomésticos, indústria e transporte.
+2|R|Pré-moldados de concreto|Soluções de concreto pré-moldado para edificações em todo o país.
+3|I|Catalisadores para refino|Catalisadores para refinarias e petroquímicas, de craqueamento catalítico a combustíveis limpos e hidroprocessamento.
+4|I|Compósitos de fibra de vidro|Projeto e fabricação de compósitos de plástico reforçado com fibra de vidro (antiga Crane Composites).
+5|I|Soluções acústicas|Projeto e fabricação de soluções acústicas, sísmicas e antivibração; sede em Agawam, Massachusetts.
+6|I|Iates de luxo|Fabricante de iates de luxo a motor, com alta integração vertical; sede em Plymouth, Inglaterra.
+7|I|Esmaltes e revestimentos de vidro|Fabricante global de esmaltes de porcelana e revestimentos e corantes de vidro para eletrodomésticos e aquecedores.
+8|I|Forjados e laminados|Fabricante verticalizada de peças laminadas e forjadas de grande diâmetro.
+9|I|Perfis de alumínio|Fabricante verticalizada de perfis extrudados de alumínio, com pintura, usinagem e montagem; 850 funcionários em cinco fábricas.
+10|I|Interfaces homem-máquina|Projeto e fabricação de interfaces homem-máquina (HMI) para fabricantes de equipamentos médicos, comerciais, industriais e de jogos (antiga AIS Global).
+11|I|Resinas para compósitos|Fabricante global de resinas de poliéster insaturado, éster vinílico e gelcoats para compósitos plásticos.
+12|I|Motores elétricos|Fornecedor global de motores elétricos e grandes sistemas de acionamento de baixa e alta tensão.
+13|I|Grama sintética e pisos esportivos|Projeto, fabricação e instalação de superfícies sintéticas para esportes, lazer e paisagismo em mais de 70 países; sede em Burgheim.
+14|R|Vidros e esquadrias arquitetônicas|Fabricante, processador e distribuidor de ferragens, vidros e sistemas de fachada arquitetônica; sede em Dallas.
+15|A|Adoçantes e amidos de milho|Adoçantes nutritivos, amidos industriais, acidulantes e outros derivados de milho para bebidas, doces e embalagens.
+16|I|Laminados de alumínio|Fabricante de produtos laminados de alumínio, com cerca de 1 milhão de toneladas por ano e sete fábricas.
+17|I|Veículos militares|Projeto, engenharia e fabricação de veículos táticos leves, fabricante exclusivo do HUMVEE; sede em South Bend, Indiana.
+18|I|Motores a gasolina|Maior fabricante mundial de motores a gasolina para equipamentos de jardinagem e soluções de energia; sede em Milwaukee.
+19|E|Equipamentos para petróleo e gás|Bombeio mecânico (rod lift) com automação e software para a produção de petróleo e gás; sede em Missouri City, Texas.
+20|C|Equipamentos de academia|Equipamentos de academia para uso comercial e mesas de jogos (bilhar), com várias marcas.
+21|I|Autopeças estampadas|Plataforma de fornecedores automotivos de estamparia a quente e a frio (Tier 1), criada pela KPS.
+22|I|Autopeças (sincronismo de motor)|Sistemas e componentes de sincronismo para motores, com marcas Cloyes e Dynagear no mercado de reposição.
+23|I|Forjados automotivos|Fabricante de peças forjadas e usinadas simétricas de alta engenharia (Jernberg, Impact Forge, FormTech, Kyklos e Cloyes).
+24|O|Outros|Investida da KPS sem descrição no site.
+25|I|Ventiladores e compressores industriais|Produtos e serviços de movimentação de ar e gás para indústria, energia, petróleo e gás e mineração; sede em Glasgow.
+26|I|Produtos de cobre|Processamento e fabricação de produtos de cobre, maior fabricante de barramentos de cobre da América do Norte.
+27|I|Grades metálicas|Fabricante de grades de piso de aço e alumínio e cercas para uso industrial e de segurança.
+28|I|Equipamentos fora de estrada|Fabricante de equipamentos de engenharia para máquinas fora de estrada (Paladin, Genesis, Pengo, Crenlo, Emcor).
+29|I|Ônibus rodoviários|Maior fabricante de ônibus rodoviários dos EUA e do Canadá, para turismo, fretamento e linhas.
+30|I|Ônibus urbanos|Maior fabricante de ônibus urbanos da América do Norte, com sede em Winnipeg e fábricas em Minnesota.
+31|A|Cervejaria|Uma das maiores cervejarias independentes do país, com marcas próprias e importadas.
+32|O|Outros|Investida da KPS sem descrição no site.
+33|I|Equipamentos para montagem de placas eletrônicas|Equipamentos para montagem de placas de circuito impresso e encapsulamento de semicondutores.
+34|C|Equipamentos de golfe|Projeto e fabricação de tacos e bolas de golfe de alto desempenho; sede em Carlsbad, Califórnia.
+35|I|Fios e cabos elétricos|Fabricação e distribuição de fios e cabos para construção industrial, residencial e comercial nos EUA e no Canadá.
+36|L|Transporte de veículos e guincho|Transporte de veículos, guincho e recuperação, com 29 divisões em 20 estados.
+37|I|Fundição de ferro|Maior fundição de ferro do mundo, com peças de ferro nodular e cinzento para automóveis e veículos comerciais.
+38|I|Cabos de aço|Maior fabricante de cabos de aço e cabos eletromecânicos do hemisfério ocidental; sede em St. Joseph, Missouri.
+39|O|Outros|Investida da KPS sem descrição no site.
+40|C|Cristais e porcelanas de luxo|Produtos de luxo para casa (Waterford, Wedgwood, Royal Doulton, Royal Albert).
+41|I|Cobre e latão|Conversão, fabricação e distribuição de produtos especiais de cobre e latão; sede em Schaumburg, Illinois.
+42|I|Linhas de costura|Maior fabricante de linhas de costura e bordado e têxteis técnicos dos EUA e segunda do mundo.
+43|I|Embalagens de vidro|Fabricante de embalagens de vidro premium para cerveja, destilados, alimentos e bebidas.
+44|I|Instrumentos de pressão|Manômetros, transdutores, transmissores e pressostatos (Ashcroft, Ebro, Heise, Weksler).
+45|S|Produtos para incontinência|Fabricação e distribuição de produtos para incontinência adulta, com a marca Attends.
+46|I|Papel jornal reciclado|Papel jornal e papéis especiais a partir de fibra reciclada; funcionários com participação minoritária.
+47|I|Papel cartão para embalagens|Fabricante integrado de embalagens para líquidos, papel para envelopes e papel cartão para food service; sede em Canton, Carolina do Norte.
+48|I|Autopeças|Investida da KPS sem descrição no site (sistemas automotivos, pelo nome).
+49|I|Compressores|Investida da KPS sem descrição no site (compressores, pelo nome).
+50|I|Freios automotivos|Um dos três maiores fabricantes mundiais de freios e componentes de freio automotivos; sede em Eindhoven.
+51|I|Papel|Investida da KPS sem descrição no site (papel, pelo nome).
+52|O|Outros|Investida da KPS sem descrição no site.
+53|I|Componentes para reboques|Eixos, chassis e componentes para reboques e trailers; sede em Novi, Michigan.
+54|I|Chicotes elétricos|Maior fabricante mundial de chicotes elétricos e caixas de controle para eletrodomésticos e indústria.
+55|I|Embalagens metálicas|Latas para alimentos, aerossóis, tampas metálicas e embalagens promocionais, com a maior rede de fábricas da região EMEA.
+56|I|Papéis especiais|Papéis especiais para fitas adesivas, liners, indústria e embalagens de alimentos.
+57|I|Equipamentos para bobinas de aço|Equipamentos de processamento de bobinas metálicas e recondicionamento de cilindros de laminação.
+58|I|Fundição de aço e ferro|Peças fundidas em areia de aço e ferro, usinadas e montadas, de grande porte e alta complexidade.
+59|E|Baterias industriais|Sistemas de conversão e armazenamento de energia elétrica, como baterias industriais (inclui a Trojan Battery); fundida com a Stryten Energy em 2026 para formar a Edison, com 33% da KPS.

@@ -1,0 +1,1874 @@
+{
+"ano": 2024,
+"itens": {
+"05": {
+"rpo": 634756,
+"desc": "Extração de carvão mineral",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 3278,
+"receita_mil": 2080731
+},
+"050": {
+"rpo": 634756,
+"desc": "Extração de carvão mineral",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 3278,
+"receita_mil": 2080731
+},
+"06": {
+"rpo": 21701809,
+"desc": "Extração de petróleo e gás natural",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 9820,
+"receita_mil": 213111762
+},
+"060": {
+"rpo": 21701809,
+"desc": "Extração de petróleo e gás natural",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 9820,
+"receita_mil": 213111762
+},
+"07": {
+"rpo": 2542075,
+"desc": "Extração de minerais metálicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 104549,
+"receita_mil": 265771405
+},
+"071": {
+"rpo": 2810122,
+"desc": "Extração de minério de ferro",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 82124,
+"receita_mil": 230778438
+},
+"072": {
+"rpo": 1560444,
+"desc": "Extração de minerais metálicos não-ferrosos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 22425,
+"receita_mil": 34992967
+},
+"08": {
+"rpo": 476562,
+"desc": "Extração de minerais não-metálicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 82979,
+"receita_mil": 39544605
+},
+"081": {
+"rpo": 463674,
+"desc": "Extração de pedra, areia e argila",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 66738,
+"receita_mil": 30944678
+},
+"089": {
+"rpo": 529520,
+"desc": "Extração de outros minerais não-metálicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 16241,
+"receita_mil": 8599927
+},
+"09": {
+"rpo": 1040154,
+"desc": "Atividades de apoio à extração de minerais",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 43364,
+"receita_mil": 45105240
+},
+"091": {
+"rpo": 1110986,
+"desc": "Atividades de apoio à extração de petróleo e gás natural",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 39620,
+"receita_mil": 44017276
+},
+"099": {
+"rpo": 290589,
+"desc": "Atividades de apoio à extração de minerais, exceto petróleo e gás natural",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 3744,
+"receita_mil": 1087964
+},
+"10": {
+"rpo": 843962,
+"desc": "Fabricação de produtos alimentícios",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 2012388,
+"receita_mil": 1698379758
+},
+"101": {
+"rpo": 789349,
+"desc": "Abate e fabricação de produtos de carne",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 709950,
+"receita_mil": 560398315
+},
+"102": {
+"rpo": 468169,
+"desc": "Preservação do pescado e fabricação de produtos do pescado",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 23911,
+"receita_mil": 11194389
+},
+"103": {
+"rpo": 689823,
+"desc": "Fabricação de conservas de frutas, legumes e outros vegetais",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 98809,
+"receita_mil": 68160678
+},
+"104": {
+"rpo": 5339507,
+"desc": "Fabricação de óleos e gorduras vegetais e animais",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 57059,
+"receita_mil": 304666934
+},
+"105": {
+"rpo": 1056781,
+"desc": "Laticínios",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 171133,
+"receita_mil": 180850174
+},
+"106": {
+"rpo": 1028791,
+"desc": "Moagem, fabricação de produtos amiláceos e de alimentos para animais",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 162238,
+"receita_mil": 166909067
+},
+"107": {
+"rpo": 587221,
+"desc": "Fabricação e refino de açúcar",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 316111,
+"receita_mil": 185626874
+},
+"108": {
+"rpo": 1555265,
+"desc": "Torrefação e moagem de café",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 21648,
+"receita_mil": 33668381
+},
+"109": {
+"rpo": 413938,
+"desc": "Fabricação de outros produtos alimentícios",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 451529,
+"receita_mil": 186904946
+},
+"11": {
+"rpo": 1104539,
+"desc": "Fabricação de bebidas",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 194174,
+"receita_mil": 214472767
+},
+"111": {
+"rpo": 1547372,
+"desc": "Fabricação de bebidas alcoólicas",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 84073,
+"receita_mil": 130092248
+},
+"112": {
+"rpo": 766392,
+"desc": "Fabricação de bebidas não-alcoólicas",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 110101,
+"receita_mil": 84380519
+},
+"12": {
+"rpo": 1714588,
+"desc": "Fabricação de produtos do fumo",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 17503,
+"receita_mil": 30010426
+},
+"13": {
+"rpo": 337260,
+"desc": "Fabricação de produtos têxteis",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 252009,
+"receita_mil": 84992522
+},
+"131": {
+"rpo": 407644,
+"desc": "Preparação e fiação de fibras têxteis",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 30207,
+"receita_mil": 12313688
+},
+"132": {
+"rpo": 346674,
+"desc": "Tecelagem, exceto malha",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 74970,
+"receita_mil": 25990131
+},
+"133": {
+"rpo": 510912,
+"desc": "Fabricação de tecidos de malha",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 23711,
+"receita_mil": 12114246
+},
+"134": {
+"rpo": 195216,
+"desc": "Acabamentos em fios, tecidos e artefatos têxteis",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 29514,
+"receita_mil": 5761591
+},
+"135": {
+"rpo": 307807,
+"desc": "Fabricação de artefatos têxteis, exceto vestuário",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 93607,
+"receita_mil": 28812866
+},
+"14": {
+"rpo": 173486,
+"desc": "Confecção de artigos do vestuário e acessórios",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 503238,
+"receita_mil": 87304511
+},
+"141": {
+"rpo": 173963,
+"desc": "Confecção de artigos do vestuário e acessórios",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 490277,
+"receita_mil": 85290155
+},
+"142": {
+"rpo": 155417,
+"desc": "Fabricação de artigos de malharia e tricotagem",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 12961,
+"receita_mil": 2014356
+},
+"15": {
+"rpo": 186469,
+"desc": "Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 318842,
+"receita_mil": 59454217
+},
+"151": {
+"rpo": 390081,
+"desc": "Curtimento e outras preparações de couro",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 24476,
+"receita_mil": 9547633
+},
+"152": {
+"rpo": 152126,
+"desc": "Fabricação de artigos para viagem e de artefatos diversos de couro",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 18175,
+"receita_mil": 2764895
+},
+"153": {
+"rpo": 172061,
+"desc": "Fabricação de calçados",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 250736,
+"receita_mil": 43141799
+},
+"154": {
+"rpo": 157136,
+"desc": "Fabricação de partes para calçados, de qualquer material",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 25455,
+"receita_mil": 3999890
+},
+"16": {
+"rpo": 378025,
+"desc": "Fabricação de produtos de madeira",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 172311,
+"receita_mil": 65137794
+},
+"161": {
+"rpo": 283175,
+"desc": "Desdobramento de madeira",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 63440,
+"receita_mil": 17964609
+},
+"162": {
+"rpo": 433294,
+"desc": "Fabricação de produtos de madeira, cortiça e material trançado, exceto móveis",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 108871,
+"receita_mil": 47173185
+},
+"17": {
+"rpo": 1032877,
+"desc": "Fabricação de celulose, papel e produtos de papel",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 216252,
+"receita_mil": 223361618
+},
+"171": {
+"rpo": 1819273,
+"desc": "Fabricação de celulose e outras pastas para a fabricação de papel",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 58236,
+"receita_mil": 105947176
+},
+"172": {
+"rpo": 1095839,
+"desc": "Fabricação de papel, cartolina e papel-cartão",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 27460,
+"receita_mil": 30091729
+},
+"173": {
+"rpo": 651221,
+"desc": "Fabricação de embalagens de papel, cartolina, papel-cartão e papelão ondulado",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 75119,
+"receita_mil": 48919107
+},
+"174": {
+"rpo": 692743,
+"desc": "Fabricação de produtos diversos de papel, cartolina, papel-cartão e papelão ondulado",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 55437,
+"receita_mil": 38403606
+},
+"18": {
+"rpo": 337362,
+"desc": "Impressão e reprodução de gravações",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 88703,
+"receita_mil": 29925044
+},
+"181": {
+"rpo": 359839,
+"desc": "Atividade de impressão",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 72648,
+"receita_mil": 26141581
+},
+"182": {
+"rpo": 194212,
+"desc": "Serviços de pré-impressão e acabamentos gráficos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 15491,
+"receita_mil": 3008545
+},
+"183": {
+"rpo": 1373968,
+"desc": "Reprodução de materiais gravados em qualquer suporte",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 564,
+"receita_mil": 774918
+},
+"19": {
+"rpo": 4660703,
+"desc": "Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 166128,
+"receita_mil": 774273277
+},
+"193": {
+"rpo": 1133450,
+"desc": "Fabricação de biocombustíveis",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 108585,
+"receita_mil": 123075666
+},
+"20": {
+"rpo": 1839912,
+"desc": "Fabricação de produtos químicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 366071,
+"receita_mil": 673538477
+},
+"201": {
+"rpo": 2542737,
+"desc": "Fabricação de produtos químicos inorgânicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 80462,
+"receita_mil": 204593698
+},
+"202": {
+"rpo": 2497167,
+"desc": "Fabricação de produtos químicos orgânicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 24844,
+"receita_mil": 62039606
+},
+"203": {
+"rpo": 3672040,
+"desc": "Fabricação de resinas e elastômeros",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 28105,
+"receita_mil": 103202688
+},
+"204": {
+"rpo": 1246229,
+"desc": "Fabricação de fibras artificiais e sintéticas",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 3868,
+"receita_mil": 4820413
+},
+"205": {
+"rpo": 3861793,
+"desc": "Fabricação de defensivos agrícolas e desinfestantes domissanitários",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 28080,
+"receita_mil": 108439141
+},
+"206": {
+"rpo": 836598,
+"desc": "Fabricação de sabões, detergentes, produtos de limpeza, cosméticos, produtos de perfumaria e de higiene pessoal",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 116579,
+"receita_mil": 97529783
+},
+"207": {
+"rpo": 1035345,
+"desc": "Fabricação de tintas, vernizes, esmaltes, lacas e produtos afins",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 38100,
+"receita_mil": 39446660
+},
+"209": {
+"rpo": 1161482,
+"desc": "Fabricação de produtos e preparados químicos diversos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 46033,
+"receita_mil": 53466488
+},
+"21": {
+"rpo": 1004689,
+"desc": "Fabricação de produtos farmoquímicos e farmacêuticos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 124512,
+"receita_mil": 125095775
+},
+"211": {
+"rpo": 1403919,
+"desc": "Fabricação de produtos farmoquímicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 2136,
+"receita_mil": 2998771
+},
+"212": {
+"rpo": 997720,
+"desc": "Fabricação de produtos farmacêuticos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 122376,
+"receita_mil": 122097004
+},
+"22": {
+"rpo": 552642,
+"desc": "Fabricação de produtos de borracha e de material plástico",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 434465,
+"receita_mil": 240103583
+},
+"221": {
+"rpo": 807107,
+"desc": "Fabricação de produtos de borracha",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 89112,
+"receita_mil": 71922901
+},
+"222": {
+"rpo": 486982,
+"desc": "Fabricação de produtos de material plástico",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 345353,
+"receita_mil": 168180682
+},
+"23": {
+"rpo": 486116,
+"desc": "Fabricação de produtos de minerais não-metálicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 410217,
+"receita_mil": 199413009
+},
+"231": {
+"rpo": 582327,
+"desc": "Fabricação de vidro e de produtos do vidro",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 44392,
+"receita_mil": 25850644
+},
+"232": {
+"rpo": 1808376,
+"desc": "Fabricação de cimento",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 22866,
+"receita_mil": 41350334
+},
+"233": {
+"rpo": 427192,
+"desc": "Fabricação de artefatos de concreto, cimento, fibrocimento, gesso e materiais semelhantes",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 127697,
+"receita_mil": 54551180
+},
+"234": {
+"rpo": 259204,
+"desc": "Fabricação de produtos cerâmicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 128803,
+"receita_mil": 33386255
+},
+"239": {
+"rpo": 512088,
+"desc": "Aparelhamento de pedras e fabricação de outros produtos de minerais não-metálicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 86459,
+"receita_mil": 44274596
+},
+"24": {
+"rpo": 1893152,
+"desc": "Metalurgia",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 255437,
+"receita_mil": 483581156
+},
+"241": {
+"rpo": 1546849,
+"desc": "Produção de ferro-gusa e de ferroligas",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 26767,
+"receita_mil": 41404514
+},
+"242": {
+"rpo": 2262764,
+"desc": "Siderurgia",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 105824,
+"receita_mil": 239454761
+},
+"243": {
+"rpo": 1213461,
+"desc": "Produção de tubos de aço, exceto tubos sem costura",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 21017,
+"receita_mil": 25503313
+},
+"244": {
+"rpo": 2284950,
+"desc": "Metalurgia dos metais não-ferrosos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 72117,
+"receita_mil": 164783734
+},
+"245": {
+"rpo": 418512,
+"desc": "Fundição",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 29712,
+"receita_mil": 12434834
+},
+"25": {
+"rpo": 406549,
+"desc": "Fabricação de produtos de metal, exceto máquinas e equipamentos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 479305,
+"receita_mil": 194860731
+},
+"251": {
+"rpo": 270371,
+"desc": "Fabricação de estruturas metálicas e obras de caldeiraria pesada",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 142551,
+"receita_mil": 38541672
+},
+"252": {
+"rpo": 482255,
+"desc": "Fabricação de tanques, reservatórios metálicos e caldeiras",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 12102,
+"receita_mil": 5836245
+},
+"253": {
+"rpo": 288213,
+"desc": "Forjaria, estamparia, metalurgia do pó e serviços de tratamento de metais",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 108752,
+"receita_mil": 31343733
+},
+"254": {
+"rpo": 332993,
+"desc": "Fabricação de artigos de cutelaria, de serralheria e ferramentas",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 63001,
+"receita_mil": 20978892
+},
+"255": {
+"rpo": 625146,
+"desc": "Fabricação de equipamento bélico pesado, armas de fogo e munições",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 8442,
+"receita_mil": 5277485
+},
+"259": {
+"rpo": 642978,
+"desc": "Fabricação de produtos de metal não especificados anteriormente",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 144457,
+"receita_mil": 92882704
+},
+"26": {
+"rpo": 1395614,
+"desc": "Fabricação de equipamentos de informática, produtos eletrônicos e ópticos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 123454,
+"receita_mil": 172294108
+},
+"261": {
+"rpo": 977994,
+"desc": "Fabricação de componentes eletrônicos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 16565,
+"receita_mil": 16200469
+},
+"262": {
+"rpo": 1606970,
+"desc": "Fabricação de equipamentos de informática e periféricos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 26188,
+"receita_mil": 42083320
+},
+"263": {
+"rpo": 2122681,
+"desc": "Fabricação de equipamentos de comunicação",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 32474,
+"receita_mil": 68931932
+},
+"264": {
+"rpo": 1702599,
+"desc": "Fabricação de aparelhos de recepção, reprodução, gravação e amplificação de áudio e vídeo",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 16373,
+"receita_mil": 27876657
+},
+"265": {
+"rpo": 556639,
+"desc": "Fabricação de aparelhos e instrumentos de medida, teste e controle; cronômetros e relógios",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 26583,
+"receita_mil": 14797126
+},
+"266": {
+"rpo": 483607,
+"desc": "Fabricação de aparelhos eletromédicos e eletroterapêuticos e equipamentos de irradiação",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 4525,
+"receita_mil": 2188322
+},
+"267": {
+"rpo": 289922,
+"desc": "Fabricação de equipamentos e instrumentos ópticos, fotográficos e cinematográficos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 746,
+"receita_mil": 216282
+},
+"27": {
+"rpo": 777339,
+"desc": "Fabricação de máquinas, aparelhos e materiais elétricos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 251751,
+"receita_mil": 195695833
+},
+"271": {
+"rpo": 895046,
+"desc": "Fabricação de geradores, transformadores e motores elétricos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 71034,
+"receita_mil": 63578670
+},
+"272": {
+"rpo": 576253,
+"desc": "Fabricação de pilhas, baterias e acumuladores elétricos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 14122,
+"receita_mil": 8137846
+},
+"273": {
+"rpo": 843540,
+"desc": "Fabricação de equipamentos para distribuição e controle de energia elétrica",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 75649,
+"receita_mil": 63812985
+},
+"274": {
+"rpo": 430139,
+"desc": "Fabricação de lâmpadas e outros equipamentos de iluminação",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 10167,
+"receita_mil": 4373219
+},
+"275": {
+"rpo": 745046,
+"desc": "Fabricação de eletrodomésticos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 63687,
+"receita_mil": 47449730
+},
+"279": {
+"rpo": 488146,
+"desc": "Fabricação de equipamentos e aparelhos elétricos não especificados anteriormente",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 17092,
+"receita_mil": 8343383
+},
+"28": {
+"rpo": 758683,
+"desc": "Fabricação de máquinas e equipamentos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 424305,
+"receita_mil": 321912856
+},
+"281": {
+"rpo": 674669,
+"desc": "Fabricação de motores, bombas, compressores e equipamentos de transmissão",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 66780,
+"receita_mil": 45054421
+},
+"282": {
+"rpo": 673212,
+"desc": "Fabricação de máquinas e equipamentos de uso geral",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 126888,
+"receita_mil": 85422561
+},
+"283": {
+"rpo": 918818,
+"desc": "Fabricação de tratores e de máquinas e equipamentos para a agricultura e pecuária",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 91208,
+"receita_mil": 83803581
+},
+"284": {
+"rpo": 638981,
+"desc": "Fabricação de máquinas-ferramenta",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 22722,
+"receita_mil": 14518916
+},
+"285": {
+"rpo": 1317969,
+"desc": "Fabricação de máquinas e equipamentos de uso na extração mineral e na construção",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 40582,
+"receita_mil": 53485800
+},
+"286": {
+"rpo": 520559,
+"desc": "Fabricação de máquinas e equipamentos de uso industrial específico",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 76125,
+"receita_mil": 39627577
+},
+"29": {
+"rpo": 1337279,
+"desc": "Fabricação de veículos automotores, reboques e carrocerias",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 485788,
+"receita_mil": 649633858
+},
+"291": {
+"rpo": 3479295,
+"desc": "Fabricação de automóveis, camionetas e utilitários",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 84057,
+"receita_mil": 292459124
+},
+"292": {
+"rpo": 3967224,
+"desc": "Fabricação de caminhões e ônibus",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 29365,
+"receita_mil": 116497535
+},
+"293": {
+"rpo": 550118,
+"desc": "Fabricação de cabines, carrocerias e reboques para veículos automotores",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 67301,
+"receita_mil": 37023508
+},
+"294": {
+"rpo": 688608,
+"desc": "Fabricação de peças e acessórios para veículos automotores",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 293864,
+"receita_mil": 202357206
+},
+"295": {
+"rpo": 115747,
+"desc": "Recondicionamento e recuperação de motores para veículos automotores",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 11201,
+"receita_mil": 1296485
+},
+"30": {
+"rpo": 1001468,
+"desc": "Fabricação de outros equipamentos de transporte, exceto veículos automotores",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 96211,
+"receita_mil": 96352195
+},
+"301": {
+"rpo": 455993,
+"desc": "Construção de embarcações",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 26267,
+"receita_mil": 11977561
+},
+"303": {
+"rpo": 1412246,
+"desc": "Fabricação de veículos ferroviários",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 7437,
+"receita_mil": 10502871
+},
+"309": {
+"rpo": 1135055,
+"desc": "Fabricação de equipamentos de transporte não especificados anteriormente",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 37196,
+"receita_mil": 42219506
+},
+"31": {
+"rpo": 241450,
+"desc": "Fabricação de móveis",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 251511,
+"receita_mil": 60727234
+},
+"310": {
+"rpo": 241450,
+"desc": "Fabricação de móveis",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 251511,
+"receita_mil": 60727234
+},
+"32": {
+"rpo": 332794,
+"desc": "Fabricação de produtos diversos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 175854,
+"receita_mil": 58523180
+},
+"321": {
+"rpo": 292846,
+"desc": "Fabricação de artigos de joalheria, bijuteria e semelhantes",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 19096,
+"receita_mil": 5592187
+},
+"322": {
+"rpo": 213358,
+"desc": "Fabricação de instrumentos musicais",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 1189,
+"receita_mil": 253683
+},
+"323": {
+"rpo": 273142,
+"desc": "Fabricação de artefatos para pesca e esporte",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 5726,
+"receita_mil": 1564012
+},
+"324": {
+"rpo": 245287,
+"desc": "Fabricação de brinquedos e jogos recreativos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 15442,
+"receita_mil": 3787721
+},
+"325": {
+"rpo": 384297,
+"desc": "Fabricação de instrumentos e materiais para uso médico e odontológico e de artigos ópticos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 71376,
+"receita_mil": 27429614
+},
+"329": {
+"rpo": 315684,
+"desc": "Fabricação de produtos diversos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 63025,
+"receita_mil": 19895963
+},
+"33": {
+"rpo": 250226,
+"desc": "Manutenção, reparação e instalação de máquinas e equipamentos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 277986,
+"receita_mil": 69559426
+},
+"331": {
+"rpo": 276885,
+"desc": "Manutenção e reparação de máquinas e equipamentos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 220995,
+"receita_mil": 61190301
+},
+"332": {
+"rpo": 146850,
+"desc": "Instalação de máquinas e equipamentos",
+"fonte": "IBGE · PIA-Empresa (tabela 10474, empresas com 5+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 56991,
+"receita_mil": 8369125
+},
+"45": {
+"rpo": 800860,
+"desc": "Comércio de veículos automotores e motocicletas",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 950662,
+"receita_mil": 761347220
+},
+"451": {
+"rpo": 1694997,
+"desc": "Comércio de veículos automotores",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 276936,
+"receita_mil": 469405656
+},
+"453": {
+"rpo": 408818,
+"desc": "Comércio de peças e acessórios para veículos",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 568790,
+"receita_mil": 232531527
+},
+"454": {
+"rpo": 566155,
+"desc": "Comércio de motocicletas, peças e acessórios",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 104936,
+"receita_mil": 59410037
+},
+"46": {
+"rpo": 1863859,
+"desc": "Comércio por atacado",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 2014081,
+"receita_mil": 3753962262
+},
+"461": {
+"rpo": 191868,
+"desc": "Representantes e agentes do comércio (exceto de veículos e motocicletas)",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 154196,
+"receita_mil": 29585295
+},
+"462": {
+"rpo": 3840570,
+"desc": "Comércio de matérias-primas agrícolas e animais vivos",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 124628,
+"receita_mil": 478642617
+},
+"463": {
+"rpo": 1349197,
+"desc": "Comércio especializado em produtos alimentícios, bebidas e fumo",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 471417,
+"receita_mil": 636034612
+},
+"464": {
+"rpo": 1262195,
+"desc": "Comércio de produtos de consumo não alimentar",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 426135,
+"receita_mil": 537865577
+},
+"4641": {
+"rpo": 810515,
+"desc": "Comércio de tecidos, artefatos de tecidos e de armarinho",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 29079,
+"receita_mil": 23568972
+},
+"4642": {
+"rpo": 526916,
+"desc": "Comércio de artigos do vestuário e acessórios",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 36096,
+"receita_mil": 19019561
+},
+"4643": {
+"rpo": 1277649,
+"desc": "Comércio de calçados e artigos de viagem",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 14994,
+"receita_mil": 19157062
+},
+"4644": {
+"rpo": 1672081,
+"desc": "Comércio de produtos farmacêuticos, perfumaria, cosméticos, médicos, ortopédicos, odontológicos e veterinários",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 227723,
+"receita_mil": 380771368
+},
+"4645": {
+"rpo": 1672081,
+"desc": "Comércio de produtos farmacêuticos, perfumaria, cosméticos, médicos, ortopédicos, odontológicos e veterinários",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 227723,
+"receita_mil": 380771368
+},
+"4646": {
+"rpo": 1672081,
+"desc": "Comércio de produtos farmacêuticos, perfumaria, cosméticos, médicos, ortopédicos, odontológicos e veterinários",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 227723,
+"receita_mil": 380771368
+},
+"4647": {
+"rpo": 768649,
+"desc": "Comércio de artigos de escritório e de papelaria; papel, papelão e seus artefatos; livros, jornais e outras publicações",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 19386,
+"receita_mil": 14901022
+},
+"4649": {
+"rpo": 813777,
+"desc": "Comércio de outros equipamentos e artigos de uso pessoal e doméstico",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 98857,
+"receita_mil": 80447592
+},
+"465": {
+"rpo": 2488414,
+"desc": "Comércio de equipamentos e produtos de tecnologia de informação e comunicação",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 34198,
+"receita_mil": 85098778
+},
+"466": {
+"rpo": 1227502,
+"desc": "Comércio de máquinas, aparelhos e equipamentos",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 196324,
+"receita_mil": 240988095
+},
+"467": {
+"rpo": 831279,
+"desc": "Comércio de madeira, ferragens, ferramentas, material elétrico e material de construção",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 146780,
+"receita_mil": 122015136
+},
+"468": {
+"rpo": 4765047,
+"desc": "Comércio especializado em outros produtos",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 265601,
+"receita_mil": 1265601125
+},
+"4681": {
+"rpo": 15413073,
+"desc": "Comércio de combustíveis e lubrificantes",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 57312,
+"receita_mil": 883354020
+},
+"4682": {
+"rpo": 15413073,
+"desc": "Comércio de combustíveis e lubrificantes",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 57312,
+"receita_mil": 883354020
+},
+"4683": {
+"rpo": 3620207,
+"desc": "Comércio de produtos químicos, adubos e fertilizantes",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 67431,
+"receita_mil": 244114176
+},
+"4684": {
+"rpo": 3620207,
+"desc": "Comércio de produtos químicos, adubos e fertilizantes",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 67431,
+"receita_mil": 244114176
+},
+"4685": {
+"rpo": 1809079,
+"desc": "Comércio de produtos siderúrgicos e metalúrgicos",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 19358,
+"receita_mil": 35020144
+},
+"4686": {
+"rpo": 649342,
+"desc": "Comércio de papel e papelão em bruto e de embalagens e de resíduos e sucatas",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 87384,
+"receita_mil": 56742137
+},
+"4687": {
+"rpo": 649342,
+"desc": "Comércio de papel e papelão em bruto e de embalagens e de resíduos e sucatas",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 87384,
+"receita_mil": 56742137
+},
+"4689": {
+"rpo": 1359205,
+"desc": "Comércio de outros produtos",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 34116,
+"receita_mil": 46370648
+},
+"469": {
+"rpo": 1838436,
+"desc": "Comércio atacadista não especializado",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 194802,
+"receita_mil": 358131027
+},
+"47": {
+"rpo": 417957,
+"desc": "Comércio varejista",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 7647251,
+"receita_mil": 3196219376
+},
+"471": {
+"rpo": 515408,
+"desc": "Comércio varejista não especializado",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 2357285,
+"receita_mil": 1214962775
+},
+"4711": {
+"rpo": 574556,
+"desc": "Comércio em hipermercados e supermercados",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 1609883,
+"receita_mil": 924967521
+},
+"4712": {
+"rpo": 282550,
+"desc": "Comércio em minimercados, mercearias e armazéns",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 526752,
+"receita_mil": 148833942
+},
+"4713": {
+"rpo": 639752,
+"desc": "Comércio em lojas de departamento e não especializado via Internet",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 220650,
+"receita_mil": 141161312
+},
+"472": {
+"rpo": 212329,
+"desc": "Comércio de produtos alimentícios, bebidas e fumo",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 736302,
+"receita_mil": 156338185
+},
+"473": {
+"rpo": 1339537,
+"desc": "Comércio de combustíveis e lubrificantes",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 424940,
+"receita_mil": 569223037
+},
+"474": {
+"rpo": 335757,
+"desc": "Comércio de material de construção",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 858513,
+"receita_mil": 288251891
+},
+"475": {
+"rpo": 320534,
+"desc": "Comércio de equipamentos de informática e comunicação e equipamentos e artigos de uso doméstico",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 791319,
+"receita_mil": 253644252
+},
+"4751": {
+"rpo": 264808,
+"desc": "Comércio de equipamentos de informática e comunicação",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 162032,
+"receita_mil": 42907443
+},
+"4752": {
+"rpo": 264808,
+"desc": "Comércio de equipamentos de informática e comunicação",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 162032,
+"receita_mil": 42907443
+},
+"4753": {
+"rpo": 606712,
+"desc": "Comércio de eletrodomésticos, equipamentos de áudio e vídeo, instrumentos musicais e acessórios",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 139352,
+"receita_mil": 84546506
+},
+"4756": {
+"rpo": 606712,
+"desc": "Comércio de eletrodomésticos, equipamentos de áudio e vídeo, instrumentos musicais e acessórios",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 139352,
+"receita_mil": 84546506
+},
+"4754": {
+"rpo": 281006,
+"desc": "Comércio de móveis, artigos de iluminação, peças e acessórios e outros artigos de uso doméstico",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 362219,
+"receita_mil": 101785615
+},
+"4757": {
+"rpo": 281006,
+"desc": "Comércio de móveis, artigos de iluminação, peças e acessórios e outros artigos de uso doméstico",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 362219,
+"receita_mil": 101785615
+},
+"4759": {
+"rpo": 281006,
+"desc": "Comércio de móveis, artigos de iluminação, peças e acessórios e outros artigos de uso doméstico",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 362219,
+"receita_mil": 101785615
+},
+"4755": {
+"rpo": 191086,
+"desc": "Comércio de tecidos e artigos de armarinho",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 127716,
+"receita_mil": 24404688
+},
+"476": {
+"rpo": 303428,
+"desc": "Comércio de artigos culturais, recreativos e esportivos",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 207344,
+"receita_mil": 62914009
+},
+"477": {
+"rpo": 354637,
+"desc": "Comércio de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ortopédicos e de óptica",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 887305,
+"receita_mil": 314671039
+},
+"478": {
+"rpo": 242887,
+"desc": "Comércio de produtos novos não especificados anteriormente e de produtos usados",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 1384243,
+"receita_mil": 336214188
+},
+"4781": {
+"rpo": 195349,
+"desc": "Comércio de artigos do vestuário e complementos",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 653824,
+"receita_mil": 127724083
+},
+"4782": {
+"rpo": 215926,
+"desc": "Comércio de calçados, artigos de couro e viagem",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 190949,
+"receita_mil": 41230762
+},
+"4784": {
+"rpo": 453320,
+"desc": "Comércio de gás liquefeito de petróleo (GLP)",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 84663,
+"receita_mil": 38379397
+},
+"4783": {
+"rpo": 283373,
+"desc": "Comércio de outros produtos novos e usados",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 454807,
+"receita_mil": 128879946
+},
+"4785": {
+"rpo": 283373,
+"desc": "Comércio de outros produtos novos e usados",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 454807,
+"receita_mil": 128879946
+},
+"4789": {
+"rpo": 283373,
+"desc": "Comércio de outros produtos novos e usados",
+"fonte": "IBGE · Pesquisa Anual de Comércio (tabela 10645), 2024",
+"pessoal_ocupado": 454807,
+"receita_mil": 128879946
+},
+"55": {
+"rpo": 153087,
+"desc": "Serviços de alojamento",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 386535,
+"receita_mil": 59173475
+},
+"56": {
+"rpo": 138805,
+"desc": "Serviços de alimentação",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1856632,
+"receita_mil": 257709554
+},
+"90": {
+"rpo": 132846,
+"desc": "Atividades culturais, recreativas e esportivas",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 253500,
+"receita_mil": 33676457
+},
+"93": {
+"rpo": 132846,
+"desc": "Atividades culturais, recreativas e esportivas",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 253500,
+"receita_mil": 33676457
+},
+"96": {
+"rpo": 111403,
+"desc": "Serviços pessoais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 254839,
+"receita_mil": 28389907
+},
+"859": {
+"rpo": 93294,
+"desc": "Atividades de ensino continuado",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 348550,
+"receita_mil": 32517587
+},
+"61": {
+"rpo": 700843,
+"desc": "Telecomunicações",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 278830,
+"receita_mil": 195416081
+},
+"62": {
+"rpo": 447277,
+"desc": "Tecnologia da informação",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 888225,
+"receita_mil": 397283053
+},
+"631": {
+"rpo": 447277,
+"desc": "Tecnologia da informação",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 888225,
+"receita_mil": 397283053
+},
+"59": {
+"rpo": 407302,
+"desc": "Serviços audiovisuais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 129679,
+"receita_mil": 52818481
+},
+"60": {
+"rpo": 407302,
+"desc": "Serviços audiovisuais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 129679,
+"receita_mil": 52818481
+},
+"58": {
+"rpo": 358483,
+"desc": "Edição e edição integrada à impressão",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 57366,
+"receita_mil": 20564719
+},
+"639": {
+"rpo": 213792,
+"desc": "Agências de notícias e outros serviços de informação",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 18029,
+"receita_mil": 3854456
+},
+"69": {
+"rpo": 252179,
+"desc": "Serviços técnico-profissionais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1768914,
+"receita_mil": 446082202
+},
+"70": {
+"rpo": 252179,
+"desc": "Serviços técnico-profissionais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1768914,
+"receita_mil": 446082202
+},
+"71": {
+"rpo": 252179,
+"desc": "Serviços técnico-profissionais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1768914,
+"receita_mil": 446082202
+},
+"72": {
+"rpo": 252179,
+"desc": "Serviços técnico-profissionais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1768914,
+"receita_mil": 446082202
+},
+"73": {
+"rpo": 252179,
+"desc": "Serviços técnico-profissionais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1768914,
+"receita_mil": 446082202
+},
+"74": {
+"rpo": 252179,
+"desc": "Serviços técnico-profissionais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1768914,
+"receita_mil": 446082202
+},
+"75": {
+"rpo": 252179,
+"desc": "Serviços técnico-profissionais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1768914,
+"receita_mil": 446082202
+},
+"77": {
+"rpo": 365474,
+"desc": "Aluguéis não imobiliários e gestão de ativos intangíveis não financeiros",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 383229,
+"receita_mil": 140060273
+},
+"78": {
+"rpo": 57695,
+"desc": "Seleção, agenciamento e locação de mão-de-obra",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1005767,
+"receita_mil": 58028047
+},
+"79": {
+"rpo": 261985,
+"desc": "Agências de viagens, operadores turísticos e outros serviços de turismo",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 76859,
+"receita_mil": 20135883
+},
+"80": {
+"rpo": 97280,
+"desc": "Serviços de investigação, vigilância, segurança e transporte de valores",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 699952,
+"receita_mil": 68091495
+},
+"81": {
+"rpo": 69820,
+"desc": "Serviços para edifícios e atividades paisagisticas",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1251112,
+"receita_mil": 87352375
+},
+"82": {
+"rpo": 102717,
+"desc": "Serviços de escritório e apoio administrativo",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1317782,
+"receita_mil": 135359231
+},
+"491": {
+"rpo": 828711,
+"desc": "Transporte ferroviário e metroferroviário",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 55158,
+"receita_mil": 45710035
+},
+"492": {
+"rpo": 172018,
+"desc": "Transporte rodoviário de passageiros",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 587512,
+"receita_mil": 101062930
+},
+"493": {
+"rpo": 335252,
+"desc": "Transporte rodoviário de cargas",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 1286209,
+"receita_mil": 431203673
+},
+"494": {
+"rpo": 4613250,
+"desc": "Transporte dutoviário",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 6531,
+"receita_mil": 30129138
+},
+"50": {
+"rpo": 1097407,
+"desc": "Transporte aquaviário",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 49062,
+"receita_mil": 53840970
+},
+"51": {
+"rpo": 1253213,
+"desc": "Transporte aéreo",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 61207,
+"receita_mil": 76705429
+},
+"52": {
+"rpo": 406461,
+"desc": "Armazenamento e atividades auxiliares aos transportes",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 544627,
+"receita_mil": 221369759
+},
+"53": {
+"rpo": 207641,
+"desc": "Correio e outras atividades de entrega",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 179831,
+"receita_mil": 37340309
+},
+"681": {
+"rpo": 370672,
+"desc": "Compra, venda e aluguel de imóveis próprios",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 171303,
+"receita_mil": 63497290
+},
+"682": {
+"rpo": 113905,
+"desc": "Intermediação na compra, venda e aluguel de imoveis",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 245300,
+"receita_mil": 27940901
+},
+"452": {
+"rpo": 102963,
+"desc": "Manutenção e reparação de veículos automotores",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 338492,
+"receita_mil": 34852163
+},
+"951": {
+"rpo": 163632,
+"desc": "Manutenção e reparação de equipamentos de informática e comunicação",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 65003,
+"receita_mil": 10636573
+},
+"952": {
+"rpo": 98538,
+"desc": "Manutenção e reparação de objetos pessoais e domésticos",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 53944,
+"receita_mil": 5315556
+},
+"016": {
+"rpo": 197715,
+"desc": "Serviços auxiliares da agricultura, pecuária e produção florestal",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 117760,
+"receita_mil": 23282949
+},
+"023": {
+"rpo": 197715,
+"desc": "Serviços auxiliares da agricultura, pecuária e produção florestal",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 117760,
+"receita_mil": 23282949
+},
+"66": {
+"rpo": 654447,
+"desc": "Serviços auxiliares financeiros, dos seguros e da previdência complementar",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 286638,
+"receita_mil": 187589522
+},
+"37": {
+"rpo": 177286,
+"desc": "Esgoto, coleta, tratamento e disposição de resíduos e recuperação de materiais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 330845,
+"receita_mil": 58654102
+},
+"38": {
+"rpo": 177286,
+"desc": "Esgoto, coleta, tratamento e disposição de resíduos e recuperação de materiais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 330845,
+"receita_mil": 58654102
+},
+"39": {
+"rpo": 177286,
+"desc": "Esgoto, coleta, tratamento e disposição de resíduos e recuperação de materiais",
+"fonte": "IBGE · Pesquisa Anual de Serviços (tabela 10758), 2024",
+"pessoal_ocupado": 330845,
+"receita_mil": 58654102
+},
+"41": {
+"rpo": 273355,
+"desc": "construção de edifícios - total",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 463527,
+"receita_mil": 126707314
+},
+"411": {
+"rpo": 332361,
+"desc": "incorporação e empreendimentos imobiliários - total",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 19221,
+"receita_mil": 6388304
+},
+"4110": {
+"rpo": 332361,
+"desc": "incorporação e empreendimentos imobiliários",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 19221,
+"receita_mil": 6388304
+},
+"412": {
+"rpo": 270802,
+"desc": "construção de edifícios - subtotal",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 444306,
+"receita_mil": 120319010
+},
+"4120": {
+"rpo": 270802,
+"desc": "construção de edifícios",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 444306,
+"receita_mil": 120319010
+},
+"42": {
+"rpo": 271489,
+"desc": "obras de infraestrutura",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 638378,
+"receita_mil": 173312766
+},
+"421": {
+"rpo": 377902,
+"desc": "construção de rodovias, ferrovias, obras urbanas e obras-de-arte especiais",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 229646,
+"receita_mil": 86783726
+},
+"4211": {
+"rpo": 394046,
+"desc": "construção de rodovias e ferrovias",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 176299,
+"receita_mil": 69469938
+},
+"4212": {
+"rpo": 395856,
+"desc": "construção de obras de arte especiais",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 8371,
+"receita_mil": 3313709
+},
+"4213": {
+"rpo": 311279,
+"desc": "obras de urbanização - ruas, praças e calçadas",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 44976,
+"receita_mil": 14000079
+},
+"422": {
+"rpo": 198430,
+"desc": "obras de infraestrutura para energia elétrica, telecomunicações, água, esgoto e transporte por dutos",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 242485,
+"receita_mil": 48116341
+},
+"4221": {
+"rpo": 171933,
+"desc": "obras para geração e distribuição de energia elétrica e para telecomunicações",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 189571,
+"receita_mil": 32593419
+},
+"4222": {
+"rpo": 297933,
+"desc": "construção de redes de abastecimento de água, coleta de esgoto e construções correlatas",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 46955,
+"receita_mil": 13989436
+},
+"4223": {
+"rpo": 257339,
+"desc": "construção de redes de transportes por dutos, exceto para água e esgoto",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 5959,
+"receita_mil": 1533486
+},
+"429": {
+"rpo": 231058,
+"desc": "construção de outras obras de infraestrutura",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 166247,
+"receita_mil": 38412699
+},
+"4291": {
+"rpo": 439099,
+"desc": "obras portuárias, marítimas e fluviais",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 6740,
+"receita_mil": 2959528
+},
+"4292": {
+"rpo": 187529,
+"desc": "montagem de instalações industriais e de estruturas metálicas",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 86048,
+"receita_mil": 16136505
+},
+"4299": {
+"rpo": 262958,
+"desc": "obras de engenharia civil não especificadas anteriormente",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 73459,
+"receita_mil": 19316666
+},
+"43": {
+"rpo": 171222,
+"desc": "serviços especializados para construção",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 394639,
+"receita_mil": 67570890
+},
+"431": {
+"rpo": 289349,
+"desc": "demolição e preparação do terreno",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 52914,
+"receita_mil": 15310599
+},
+"4311": {
+"rpo": 204760,
+"desc": "demolição e preparação de canteiros de obras",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 4421,
+"receita_mil": 905244
+},
+"4312": {
+"rpo": 279934,
+"desc": "perfurações e sondagens",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 8669,
+"receita_mil": 2426744
+},
+"4313": {
+"rpo": 303987,
+"desc": "obras de terraplenagem",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 37906,
+"receita_mil": 11522916
+},
+"4319": {
+"rpo": 237589,
+"desc": "serviços de preparação do terreno não especificados anteriormente",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 1918,
+"receita_mil": 455695
+},
+"432": {
+"rpo": 140635,
+"desc": "instalações elétricas , hidráulicas e outras instalações em construções",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 190030,
+"receita_mil": 26724923
+},
+"4321": {
+"rpo": 134200,
+"desc": "instalações elétricas",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 102637,
+"receita_mil": 13773917
+},
+"4322": {
+"rpo": 115447,
+"desc": "instalações hidráulicas, de sistemas de ventilação e refrigeração",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 62519,
+"receita_mil": 7217620
+},
+"4329": {
+"rpo": 230497,
+"desc": "obras de instalações em construções não especificadas anteriormente",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 24874,
+"receita_mil": 5733386
+},
+"433": {
+"rpo": 119051,
+"desc": "obras de acabamento",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 44855,
+"receita_mil": 5340047
+},
+"4330": {
+"rpo": 119051,
+"desc": "obras de acabamento",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 44855,
+"receita_mil": 5340047
+},
+"439": {
+"rpo": 189024,
+"desc": "outros serviços especializados para construção",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 106840,
+"receita_mil": 20195321
+},
+"4391": {
+"rpo": 223027,
+"desc": "obras de fundações",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 15517,
+"receita_mil": 3460711
+},
+"4399": {
+"rpo": 183246,
+"desc": "serviços especializados para construção não especificados anteriormente",
+"fonte": "IBGE · PAIC (tabela 10463, empresas com 30+ pessoas ocupadas), 2024",
+"pessoal_ocupado": 91323,
+"receita_mil": 16734610
+}
+}
+}

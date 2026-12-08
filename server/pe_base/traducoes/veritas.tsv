@@ -1,0 +1,52 @@
+# Veritas Capital: índice|setor|subsetor|descrição|país. O site não informa ano nem sede; país só quando o texto diz
+# que a empresa atua nos EUA (governo americano, estados, escolas). "Vantage" é o fundo de middle market da Veritas.
+0|I|Computação embarcada para defesa|Computação e sistemas eletrônicos de arquitetura aberta e robustos (COTS) para aeroespacial, defesa e indústria, feitos para ambientes extremos.
+1|I|Circuitos e componentes de RF e micro-ondas|Circuitos integrados, componentes e sistemas de radiofrequência e micro-ondas para comunicações sem fio, aeroespacial e defesa, além de equipamentos de teste.
+2|B|Engenharia e TI para defesa|Engenharia avançada, TI, arquitetura naval e soluções operacionais para o governo federal dos EUA, clientes comerciais e governos estaduais e estrangeiros.
+3|I|Componentes de RF|Projeto e fabricação de componentes, conjuntos e subsistemas de radiofrequência para aeroespacial, defesa, infraestrutura sem fio, medicina e indústria.
+4|D|Software para ensino superior|Software em nuvem para mais de 2.100 instituições de ensino superior em 30 países: gestão acadêmica, CRM, ERP e engajamento de alunos e ex-alunos.
+5|S|Software de gestão de pessoal em saúde|Software integrado de gestão da força de trabalho para hospitais, com dados em tempo real para equilibrar demanda de pacientes e custos.
+6|B|Engenharia ambiental e manutenção|Manutenção integrada, engenharia e remediação ambiental, obras de infraestrutura (EPC), gestão de programas e resposta a desastres para empresas e governo.
+7|B|Engenharia de sistemas para defesa|Engenharia e integração de sistemas para a comunidade de inteligência, o Departamento de Defesa e outras agências dos EUA, inclusive espaço e mísseis.|Estados Unidos
+8|B|Serviços de inteligência e contrainteligência|Treinamento, apoio analítico e operacional, planejamento e investigações para a comunidade de segurança nacional, com foco em contrainteligência e contraterrorismo.
+9|S|Software de prontuário e faturamento médico|Prontuário eletrônico em rede, gestão do ciclo de receita, gestão de pacientes e saúde populacional para prestadores de saúde.
+10|L|Estaleiro de reparos navais|Reparo, conversão e modernização de navios comerciais, cruzeiros e navios militares dos EUA em estaleiro de 215 acres no porto de Baltimore.|Estados Unidos
+11|T|Software de cibersegurança|Software de gestão de ameaças de segurança cibernética, com visibilidade e inteligência para reduzir riscos de TI e simplificar o compliance.
+12|D|Educação digital|Soluções digitais de educação para redes escolares, professores, alunos e pais (alfabetização, ciências, matemática), em cerca de 75% dos distritos escolares dos EUA e mais de 170 países.|Estados Unidos
+13|F|Software de banco digital|Software de banco digital para bancos e cooperativas de crédito, com mais de 1.300 instituições e mais de 20 milhões de usuários ativos.
+14|I|Manutenção de motores aeronáuticos|Soluções independentes de pós-venda para motores da aviação comercial e militar e de geração de energia: engenharia, fabricação e reparo, com fábricas na América do Norte, Europa e Ásia.
+15|S|Ciclo de receita em saúde|Plataforma de gestão do ciclo de receita com tecnologia para prestadores de saúde em todo o país.|Estados Unidos
+16|I|Produtos de micro-ondas e RF|Produtos de micro-ondas, radiofrequência, potência e controle para defesa, comunicações, medicina e ciência.
+17|T|Tecnologia para transporte público|Tecnologia para sistemas de transporte público no mundo todo, além de soluções de treinamento, comunicações e inteligência para defesa.
+18|B|Serviços técnicos para governo|Serviços técnicos terceirizados críticos para empresas e órgãos de governo, como o Departamento de Defesa e o Departamento de Estado dos EUA.|Estados Unidos
+19|I|Transmissores e radares meteorológicos|Formada pela união da Continental Electronics e da Enterprise Electronics (ex-DRS): transmissores de radiofrequência de alta potência e radares meteorológicos.
+20|I|Ferramentas de radiofrequência|Ferramentas de RF para consciência situacional, com hardware e software prontos de arquitetura aberta para governos e empresas.
+21|I|Optoeletrônica|Optoeletrônica global: óptica, sensores, iluminação, componentes energéticos e fontes de energia para defesa e fabricantes comerciais.
+22|D|Software para escolas|SaaS de gestão de conteúdo, comunicação e marketing digital para mais de 7 mil escolas e redes em 115 países.
+23|I|Componentes para satélites e defesa|Componentes de alta confiabilidade e resistentes à radiação, processamento de sinais e energia para satélites e plataformas de defesa.
+24|S|Tecnologia para programas públicos de saúde|Soluções de tecnologia essenciais para a administração e a operação de programas de saúde em todo o país.|Estados Unidos
+25|S|Software de cadeia de suprimentos hospitalar|Plataforma de cadeia de suprimentos em saúde que conecta hospitais e fornecedores, com automação por IA e apoio à decisão.
+26|T|Telecom para presídios|Telecomunicações, software e tecnologia para detentos, investigadores e administradores do sistema prisional, com monitoramento de chamadas.
+27|B|Consultoria de gestão|Consultoria global de gestão, tecnologia e risco para os mercados público e comercial.
+28|D|Conteúdo educacional e aprendizagem adaptativa|Plataforma de aprendizagem adaptativa que integra avaliação, currículo e formação de professores.
+29|I|Eletrônica para defesa|Eletrônicos e tecnologia avançados para defesa e inteligência, usados em ampla gama de plataformas militares.
+30|B|Investigações de segurança|Investigações para habilitação de segurança, checagem de antecedentes, monitoramento e prevenção de fraudes para governos federal, estaduais e locais.|Estados Unidos
+31|B|Idiomas e inteligência para governo|Tradução, idiomas, inteligência, segurança e outros serviços profissionais críticos para órgãos do governo dos EUA.|Estados Unidos
+32|T|Transformação digital para defesa|Transformação digital com IA para as comunidades de defesa e segurança nacional dos EUA.|Estados Unidos
+33|T|Software de gestão de crises|SaaS de gestão de eventos críticos para empresas, PMEs e governos, com alertas e informações durante crises.
+34|B|Serviços de tecnologia para governo|Serviços e soluções de tecnologia para agências federais de espaço, inteligência, defesa, civis e de saúde, incluindo operação completa de missões.
+35|B|TI e análise de dados para governo|Cibersegurança, big data, nuvem, TI corporativa, engenharia de sistemas e investigações para o governo dos EUA.|Estados Unidos
+36|E|Engenharia elétrica|Serviços técnicos de engenharia elétrica em todo o ciclo de vida dos ativos de infraestrutura de energia.
+37|T|TI para governo|Desenvolvimento ágil, big data, inteligência geoespacial, integração e cibersegurança para órgãos do governo dos EUA.|Estados Unidos
+38|I|Células solares para satélites|Células e painéis solares de alta eficiência e estruturas compostas para satélites e aplicações aeroespaciais.
+39|L|Manutenção de motores aeronáuticos|Uma das maiores empresas independentes de manutenção, reparo e revisão (MRO) de motores e aeronaves do mundo.
+40|S|Infraestrutura de dados de saúde|Conecta dados, inteligência e fluxos de trabalho do ecossistema de saúde para melhores decisões e menos desperdício.
+41|S|Pesquisa clínica e comercialização|Pesquisa clínica terceirizada (CRO) e serviços de comercialização para farmacêuticas e biotechs.
+42|I|Componentes de micro-ondas|Projeto e fabricação de componentes e subsistemas de micro-ondas para radares, guerra eletrônica, vigilância e telecomunicações.
+43|B|Consultoria ambiental e engenharia|Engenharia especializada e consultoria ambiental (qualidade do ar, licenciamento, ecologia, água) para indústria, comércio e ciências da vida.
+44|S|Dados e análises em saúde|Dados e análises de saúde para governo, empregadores, planos de saúde, hospitais, médicos e farmacêuticas.
+45|B|Terceirização de processos para governo|Gestão de informação e terceirização de processos para órgãos como os Departamentos de Saúde, Educação e Trabalho dos EUA e grandes empresas.|Estados Unidos
+46|B|Análise de dados e engenharia para governo|Análise de dados, engenharia e integração de sistemas e cibersegurança para o governo dos EUA e clientes comerciais.|Estados Unidos
+47|L|Manutenção de aeronaves militares|Formada pela compra da Raytheon Aerospace e da Flight International: apoio aeronáutico, principalmente às Forças Armadas e órgãos do governo dos EUA.|Estados Unidos
+48|E|Dados e pesquisa em energia|Dados, análises, pesquisa e consultoria globais em energia, renováveis e recursos naturais.
+49|A|Refeições de longa duração|Produção, embalagem e distribuição de alimentos de longa validade e congelados, com refeições para militares e consumidores.

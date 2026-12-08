@@ -1,0 +1,456 @@
+# índice | setor (I B S T C F M E L D A R O; x = pular) | subsetor | descrição em português | país (opcional) | papel (opcional)
+0|S|Plano de saúde Medicare Advantage|Operadora de Medicare Advantage nativa em IA.
+1|T|Laboratório de IA|Um dos principais laboratórios de inteligência artificial.
+2|T|Software de engenharia de hardware com IA|Plataforma computacional com IA para engenharia de hardware.
+3|S|Atenção domiciliar|Serviços de cuidado domiciliar.
+4|I|Propulsão espacial e de defesa|Líder em propulsão para espaço e defesa.
+5|I|Drones e sistemas aéreos autônomos|Líder em sistemas aéreos autônomos.
+6|T|Inteligência artificial|Empresa de inteligência artificial.
+7|I|Drones e sistemas aéreos autônomos|Líder em sistemas aéreos autônomos.
+8|A|Batata congelada (exportação)|Uma das principais exportadoras de produtos de batata congelada.
+9|C|Cosméticos e cuidados pessoais|Uma das principais empresas de beleza e cuidados pessoais.
+10|T|Implantação de IA em empresas|Ajuda organizações a construir e implantar sistemas de IA.
+11|B|Engenharia e construção|Engenharia, consultoria e serviços de construção.
+12|F|Crédito imobiliário|Financeira de crédito habitacional na Índia.
+13|C|Cuidados corporais premium|Marca premium de cuidados com o corpo.
+14|I|Embarcações autônomas|Líder em sistemas marítimos autônomos.
+15|I|Sistemas autônomos com IA (defesa)|Sistemas autônomos movidos a IA.
+16|F|Banco digital de crédito ao consumo|Banco desafiante de crédito ao consumo no Sudeste Europeu.
+17|x
+18|C|Produtos de limpeza doméstica|Portfólio global de marcas líderes de limpeza doméstica.
+19|F|Fintech|Grupo italiano de fintech listado em bolsa.
+20|T|Software para seguradoras|Software em nuvem para a indústria de seguros.
+21|B|Recrutamento de executivos|Serviços profissionais globais de recrutamento de executivos (headhunting).
+22|T|Cloud, dados e IA|Empresa brasileira de software de nuvem, dados e inteligência artificial.
+23|F|Administração de investidores|Administração e serviços para investidores com tecnologia.
+24|T|Posicionamento e comunicação sem fio|Tecnologias de posicionamento e comunicação sem fio.
+25|F|Corretora de seguros|Líder europeia em corretagem de seguros multicanal.
+26|S|Mídia no ponto de atendimento|Rede de educação e comunicação no ponto de atendimento de saúde.
+27|I|Sistemas ópticos aeroespaciais|Sistemas e componentes ópticos para plataformas aeroespaciais e espaciais.
+28|I|Infraestrutura de energia para data centers|Infraestrutura de energia crítica para data centers.
+29|S|Saúde animal (CDMO de genéricos)|Fabricação terceirizada global de genéricos para saúde animal.
+30|A|Condimentos e temperos|Plataforma de marcas de condimentos e temperos.
+31|F|Gestora de investimentos|Consultoria de investimentos independente, remunerada só por taxa.
+32|T|ERP|Software de gestão empresarial (ERP) na Colômbia.
+33|F|Meios de pagamento|Tecnologia de pagamentos.
+34|T|Software para energia|Software e dados para energia e infraestrutura.
+35|F|Microcrédito|Instituição de microfinanças não bancária na Índia.
+36|T|ERP para indústria|ERP global para indústrias e distribuidores.
+37|I|Chapas e filmes acrílicos|Chapas e filmes de acrílico e policarbonato.
+38|S|Farmácia omnicanal|Rede omnicanal de farmácias e bem-estar na Índia.
+39|T|Gestão de ativos industriais|Software de gestão de ativos empresariais.
+40|C|Ração para pets|Fabricante chinesa de alimentos para pets.
+41|D|Rede de escolas de educação básica|Rede de escolas de educação básica no Brasil.
+42|B|Feiras e eventos|Organizadora de feiras e exposições na China.
+43|F|Meios de pagamento|Soluções de pagamento.
+44|C|Cuidados capilares|Marca brasileira de cuidados com os cabelos.
+45|C|Moda de luxo|Marca global de moda de luxo.
+46|C|Agregadora de marcas de e-commerce|Agregadora de marcas de e-commerce na América Latina.
+47|C|Perfumes de luxo|Marcas de perfumaria de luxo.
+48|S|CDMO de injetáveis estéreis|Fabricação terceirizada estéril e sistemas de administração parenteral.
+49|F|Banco imobiliário|Financiamento e serviços para o setor imobiliário.
+50|T|Inteligência geoespacial|Inteligência geoespacial (satélites).
+51|I|Materiais de engenharia|Materiais de engenharia (plásticos técnicos).
+52|B|Controle de pragas|Controle de pragas na China.
+53|F|Crédito digital|Plataforma de fintech na Índia.
+54|T|Dados e analytics|Soluções de dados e analytics de ponta a ponta.
+55|F|Banco|Banco privado na Índia.
+56|M|Publicidade contextual|Publicidade contextual na Europa e na América Latina.
+57|T|Consultoria de tecnologia|Consultoria de tecnologia e transformação digital com sede no México.
+58|C|Gestão hoteleira|Operadora terceirizada de hotéis na América Latina.
+59|I|Eletrônica de defesa|Soluções eletrônicas críticas para defesa.
+60|A|Ingredientes para confeitaria e sorvete|Produtora italiana de ingredientes para confeitaria, padaria e gelato artesanais.
+61|F|Pagamentos para marketplaces|Soluções de pagamento para marketplaces e plataformas.
+62|T|Observabilidade de software|Observabilidade para monitorar aplicações em nuvem.
+63|I|Distribuição de embalagens e limpeza|Distribuidora de embalagens para food service e materiais de limpeza na América do Norte.
+64|C|Rede de restaurantes|Grupo de restaurantes fast casual ocidentais na China.
+65|C|Purificadores de água|Bens duráveis de saúde e higiene, principalmente purificadores de água, na Índia.
+66|T|Automação de contas a pagar|Automação de contas a pagar, pagamentos B2B e compras.
+67|T|Qualidade e segurança de código|Software que garante qualidade e segurança contínua do código.
+68|I|Distribuição de químicos especiais|Soluções de químicos especiais e para ciências da vida.
+69|T|Cibersegurança em blockchain|Cibersegurança para blockchain.
+70|T|Segurança digital para consumidores|Proteção digital para consumidores.
+71|I|Tubos e conexões de PVC|Fabricante de tubos e conexões de PVC na América Latina.
+72|T|Automação de operações de TI (AIOps)|Correlação de eventos e automação de operações de TI.
+73|T|Engenharia digital|Serviços de engenharia digital e desenvolvimento de software.
+74|S|Cápsulas farmacêuticas|Desenvolvimento e produção de cápsulas duras na China.
+75|C|Maquiagem|Marcas bareMinerals, BUXOM e Laura Mercier, compradas da Shiseido Americas.
+76|F|Processamento de emissão de cartões|Plataforma de processamento para emissores de pagamentos.
+77|S|IA para saúde|Empresa de IA para saúde.
+78|F|Meios de pagamento integrados|Líder global em pagamentos integrados.
+79|T|Software para e-commerce|Plataforma de crescimento no e-commerce com software e dados.
+80|F|Pagamentos internacionais|Pagamentos para plataformas digitais globais e e-commerce.
+81|T|Segurança de APIs|Segurança de APIs.
+82|T|IA para seguradoras|Software de IA para seguradoras.
+83|T|Privacidade e segurança de dados|Descoberta e inteligência de dados para privacidade e proteção.
+84|T|Inteligência de ameaças|Inteligência de ameaças e soluções de cibersegurança.
+85|T|Autenticação sem senha|Autenticação multifator sem senha.
+86|T|Dados de varejo e consumo|Dados, analytics e insights para varejistas e marcas.
+87|T|Segurança em nuvem|Segurança de infraestrutura em nuvem.
+88|F|Banco digital|Banco digital independente.
+89|S|Gestão de benefícios farmacêuticos|Otimização de benefícios farmacêuticos para empregadores.
+90|T|Serviços de TI para bancos|Serviços de TI colombianos focados no setor financeiro.
+91|T|Software para salões e bem-estar|Software em nuvem e pagamentos para beleza e bem-estar.
+92|L|Entrega de encomendas|Empresa de entrega de encomendas.
+93|T|SaaS imobiliário|SaaS para o setor imobiliário europeu.
+94|C|Travel retail|Varejista global de viagens (lojas em aeroportos).
+95|S|Insumos farmacêuticos (API)|Insumos farmacêuticos ativos verticalizados, formulações B2B e estudos clínicos.
+96|C|Chocolates|Chocolates premium vendidos direto ao consumidor no Brasil.
+97|T|Software para concessionárias|Plataforma em nuvem completa para o varejo automotivo.
+98|T|Cibersegurança|Cibersegurança com visibilidade e controle de dispositivos.
+99|C|Agregadora de marcas de e-commerce|Compra e melhora marcas de terceiros vendidas em marketplaces.
+100|I|Elevadores e escadas rolantes|Elevadores, escadas rolantes e soluções de transporte de pessoas.
+101|T|Gestão de contas de consumo|Gestão de cobrança de contas de consumo (utilities) nos EUA.
+102|F|Holding de serviços financeiros|Holding dos serviços financeiros do grupo Aditya Birla.
+103|S|Biofarmacêutica (saúde da mulher)|Biofarmacêutica de saúde da mulher, reprodução assistida e terapia intensiva.
+104|I|Aeroespacial e defesa|Tecnologias e serviços para defesa, aviação comercial e espaço.
+105|A|Snacks de milho|Alimentos embalados, principalmente salgadinhos de milho, na Índia.
+106|C|Cuidados capilares de prestígio|Marca de prestígio que fortalece e repara cabelos danificados.
+107|T|Transformação digital|Serviços de transformação digital no Brasil.
+108|S|Clínicas odontológicas|Rede de clínicas odontológicas na Espanha.
+109|S|Insumo farmacêutico (UDCA)|Produtora de ácido ursodesoxicólico para doenças gástricas e crônicas.
+110|S|Dados para saúde|Dados como serviço e analytics para o setor de saúde.
+111|I|Químicos (metacrilatos)|Produtora global de metacrilatos.
+112|S|Cuidados pós-agudos|Cuidados pós-agudos em todo os EUA.
+113|C|Gestão hoteleira|Operadora terceirizada de hotéis na América do Norte.
+114|F|Meios de pagamento|Empresa argentina de pagamentos.
+115|S|Pesquisa e desenvolvimento terceirizado (CRO)|Pesquisa e desenvolvimento terceirizado para ciências da vida.
+116|I|Motores a gás|Motores a gás para geração de energia e compressão.
+117|I|Embalagens plásticas rígidas|Fabricante de embalagens plásticas rígidas.
+118|S|Medicamentos genéricos|Farmacêutica europeia de genéricos em todas as áreas terapêuticas.
+119|C|Supermercados|Uma das maiores varejistas de alimentos do Brasil.
+120|S|UTI domiciliar|Cuidados intensivos ambulatoriais e domiciliares na Alemanha.
+121|I|Componentes eletrônicos|Integridade eletromagnética, desempenho térmico e conectividade.
+122|M|Infraestrutura de telecom|Serviços de infraestrutura de telecomunicações.
+123|F|Investimentos online|Marketplace online de produtos financeiros no Brasil (comprado pelo Nubank, hoje NuInvest).
+124|T|Software e pagamentos para pequenos negócios|Plataforma global que integra software e pagamentos (fusão da Transaction Services Group com a Clearent).
+125|C|Cassinos|Operadora de cassinos no Chile, Uruguai e Argentina.
+126|B|Serviços de marketing e comunicação|Serviços de marketing e comunicação.
+127|S|Medicamentos genéricos|Farmacêutica de genéricos e similares de marca.
+128|C|Roupas íntimas|Marca de roupas íntimas na Índia.
+129|I|Embalagens para alimentos|Embalagens europeias para alimentos com sede na Dinamarca.
+130|C|Rede de cafés e brunch|Rede de cafés de café da manhã, brunch e almoço.
+131|D|Ensino superior|Empresa de ensino superior no Brasil.
+132|F|Credenciamento de lojistas|Serviços de pagamento para lojistas na Alemanha e região DACH.
+133|T|Terceirização de TI|Terceirização integrada de TI no Peru.
+134|L|Lockers de encomendas|Rede de armários automáticos de encomendas e entregas na Polônia e no exterior.
+135|T|Software para seguros e oficinas|Software para seguradoras e oficinas de funilaria.
+136|L|Gestão de navios|Gestão e apoio a embarcações marítimas e offshore.
+137|I|Distribuição de manutenção industrial (MRO)|Distribuidora pan-europeia de produtos de manutenção industrial.
+138|A|Marcas de alimentos e bebidas|Empresa criada para comprar e montar um portfólio de marcas de alimentos e bebidas.
+139|B|Marketing com dados|Soluções de marketing com dados e tecnologia.
+140|F|Gestão de patrimônio|Gestão de carteiras, imobiliário e patrimônio na Índia.
+141|I|Tratamento de água|Equipamentos e serviços de amaciamento e purificação de água.
+142|S|CRO e serviços farmacêuticos|Desenvolvimento clínico e comercialização terceirizados para biofarmacêuticas.
+143|C|Colchões premium|Fabricante e varejista de colchões premium em Xangai.
+144|I|Rótulos|Fornecedora de rótulos para bens de consumo.
+145|I|Distribuição de químicos|Distribuidora de químicos no Peru (comprada pela GTM, do portfólio da Advent).
+146|C|Autopeças de reposição|Distribuidora de autopeças de reposição no Brasil.
+147|B|Limpeza de contêineres|Limpeza de contêineres e serviços ambientais para indústria química e de alimentos.
+148|I|Químicos finos para agro|Química fina para a indústria agroquímica, com sede no México.
+149|S|Fisioterapia|Rede de fisioterapia ambulatorial nos EUA.
+150|B|Engenharia|Soluções globais de engenharia.
+151|F|Meios de pagamento|Serviços de pagamento na Itália.
+152|S|Medicina diagnóstica|Medicina diagnóstica premium no Brasil.
+153|C|Programa de fidelidade|Programa de fidelidade de coalizão na América Latina.
+154|F|Banco|Banco universal no Sudeste Europeu.
+155|I|Correias transportadoras|Correias leves de processo e transporte.
+156|C|Eletrodomésticos e iluminação|Bens elétricos de consumo, iluminação e automação na Índia.
+157|F|Banco|Banco mexicano médio para alta renda e pequenas e médias empresas.
+158|D|Ensino superior|Ensino superior privado no sul do Brasil.
+159|S|Farmácia especializada em saúde mental|Farmácias especializadas para pacientes de saúde mental nos EUA.
+160|C|Distribuição de eletrônicos|Revenda e distribuição de produtos de tecnologia no Brasil.
+161|C|Concessão de parque nacional|Concessão de serviços em parques nacionais no Brasil.
+162|I|Isolamento mecânico|Distribuição e fabricação de isolamento mecânico na América do Norte.
+163|A|Iogurte|Marca de iogurte em crescimento.
+164|I|Perfis de alumínio|Perfis e sistemas de alumínio para portas e janelas.
+165|C|Roupas de ioga e esporte|Varejista de roupas esportivas e de ioga.
+166|D|Reforço escolar|Reforço escolar e enriquecimento acadêmico em Singapura.
+167|E|Equipamentos para óleo e gás|Produtos de controle de areia e distribuição de vapor para óleo e gás.
+168|F|Meios de pagamento|Pagamentos, informação e identidade digital na Europa.
+169|T|ERP em nuvem|ERP e PSA em nuvem.
+170|T|ERP|ERP para setor público e serviços.
+171|F|Fiduciária e gestão de recursos|Fiduciária, custódia e gestora independente na Colômbia.
+172|E|Oleoduto|Sistema de transporte de petróleo na Colômbia.
+173|C|Moda|Produtora e varejista brasileira de moda.
+174|T|Software para óleo e gás|Software e dados geoespaciais para exploração de petróleo e gás.
+175|C|Cafeterias|Rede de cafés e chás especiais nos EUA.
+176|I|Resinas para tintas|Produtora global de resinas para revestimentos industriais.
+177|S|Distribuição de produtos médicos|Fornecedora de produtos médicos na Europa.
+178|C|Perfumaria e varejo|Conglomerado varejista europeu.
+179|T|Serviços de TI e software|TI e software na Dinamarca.
+180|E|Ferramentas para poços de petróleo|Ferramentas de fundo de poço para completação de poços.
+181|C|Supermercados|Rede independente de supermercados no sudoeste da Polônia.
+182|F|Fundos de pensão|Gestora mexicana de fundos de pensão obrigatórios.
+183|C|Colchões|Duas das maiores marcas de colchões.
+184|S|Auditoria de contas médicas|Precisão de pagamentos em saúde.
+185|C|Artigos para festas|Varejo, criação, fabricação e distribuição de artigos para festas.
+186|F|Birô de crédito|Informação de crédito e gestão de risco para empresas e consumidores.
+187|S|Rede de hospitais|Rede de hospitais multiespecialidades na Índia.
+188|I|Explosivos civis|Explosivos civis e sistemas de iniciação.
+189|S|Farmacêutica de especialidades|Licencia medicamentos inovadores e de nicho na América Latina.
+190|T|Identificação e segurança digital|Tecnologias de identificação e segurança digital.
+191|I|Distribuição hidráulica e HVAC|Distribuidora de materiais hidráulicos e de climatização.
+192|S|Clínicas cardiovasculares|Clínicas de tratamento cardiovascular na Polônia.
+193|S|Farmacêutica de especialidades|Farmacêutica de especialidades na Argentina.
+194|I|Talco industrial|Segunda maior produtora mundial de talco industrial.
+195|C|Rede de fast food|Rede de frango frito no sudeste dos EUA.
+196|L|Terminal de contêineres|Terminal de contêineres brasileiro.
+197|I|Geradores de energia|Geradores sob medida e componentes.
+198|C|Ração para pets (marca própria)|Produtora europeia de ração com marca própria do varejo.
+199|S|Hospitais e clínicas|Prestadoras de tratamento médico e saúde na Ucrânia.
+200|F|Corretora de seguros|Intermediária independente de seguros.
+201|B|Avaliação imobiliária|Avaliação de imóveis, análise e consultoria imobiliária.
+202|F|Meios de pagamento|Pagamentos com cartão.
+203|E|Tratamento de fluidos de perfuração|Tratamento e recuperação de fluidos de perfuração.
+204|I|Distribuição de telhados|Distribuidora de materiais de cobertura e fachada nos EUA.
+205|C|Varejo de sofás|Varejista de sofás no Reino Unido.
+206|D|Aprendizagem corporativa em nuvem|Soluções de aprendizagem em nuvem para empresas e governos.
+207|S|Rede de saúde privada|Rede privada integrada de saúde na Romênia.
+208|D|Editora de livros didáticos|Editora polonesa de livros didáticos.
+209|F|Cobrança e compra de dívidas|Cobrança e compra de carteiras de dívida na Alemanha.
+210|A|Água mineral e refrigerantes|Engarrafadora de água mineral e distribuidora de refrigerantes.
+211|C|Moda feminina jovem|Varejista de moda jovem feminina de preço baixo.
+212|S|Reabilitação|Reabilitação independente na Alemanha.
+213|D|Ensino superior|Educação privada na América Latina.
+214|F|Credenciamento de lojistas|Credenciamento e processamento de débito e caixas eletrônicos.
+215|F|Depositária de títulos|Depositária central e plataforma de renda fixa privada e derivativos de balcão.
+216|F|Penhor de ouro|Casas de penhor de ouro no México.
+217|F|Processamento de transações|Processamento de transações eletrônicas na França.
+218|C|Material de construção e crédito|Varejo de material de construção, cartão de crédito e financeira no sul do Brasil.
+219|I|Distribuição de telhados|Distribuidora de materiais de cobertura (comprada pela ABC Supply, do portfólio da Advent).
+220|S|Cuidados especializados|Cuidados especializados para adultos e jovens (comprada pela Priory Group, do portfólio da Advent).
+221|C|Moda feminina de luxo|Moda feminina e artigos de couro de alto padrão.
+222|S|Saúde mental|Serviços de saúde mental e cuidados especializados.
+223|C|Restaurantes de aeroporto|Restaurantes de aeroporto e catering aéreo em Porto Rico.
+224|C|Travel retail|Varejista de viagens na América do Norte (comprada pela Dufry, do portfólio da Advent).
+225|S|Indústria farmacêutica|Fabricante e distribuidora farmacêutica na Romênia.
+226|L|Aeroportos|Holding da Aerodom, principal grupo de aeroportos da República Dominicana.
+227|S|Casas de repouso|Grupo privado de casas de repouso na Alemanha.
+228|I|Sistemas de câmara quente|Sistemas de câmara quente para peças plásticas automotivas.
+229|F|Garantia estendida|Planos de garantia estendida para eletrodomésticos.
+230|I|Revestimentos cerâmicos|Fabricante búlgaro de pisos e revestimentos cerâmicos.
+231|C|Restaurantes|Rede brasileira de restaurantes casuais (incorporada à International Meal Company, investida da Advent).
+232|B|Terceirização para gestoras de recursos|Prestadora indiana de serviços terceirizados (BPO) para o setor de gestão de recursos.
+233|C|Serviços funerários|Empresa mexicana de serviços funerários.
+234|B|Registro de acionistas|Empresa britânica de registro e administração de acionistas.
+235|C|Varejo de moda|Varejista alemã de moda a preços baixos.
+236|T|Software para instituições financeiras|Software de gestão de carteiras e de risco para instituições financeiras.
+237|I|Materiais de construção|Fabricante romeno de tijolos cerâmicos e telhas de barro.
+238|C|Varejo de descontos|Atacadista francês de produtos de marca com desconto, especializado em pontas de estoque.
+239|C|Restaurantes em aeroportos|Operadora de restaurantes e lanchonetes em aeroportos brasileiros (incorporada à International Meal Company, investida da Advent).|Brasil, México
+240|I|Metais refratários e cerâmicas avançadas|Fabricante de metais refratários, cerâmicas avançadas e produtos químicos para eletrônica.
+241|I|Química|Produtora global de intermediários e derivados químicos oxo.
+242|F|Crédito ao consumidor|Financeira de crédito ao consumidor no Uruguai.
+243|C|Restaurantes|Operadora de restaurantes casuais no México, incluindo a rede de churrascarias La Mansión.
+244|C|Restaurantes|Rede de restaurantes de várias marcas e serviço rápido na América Latina.
+245|T|Reservas de hotel online|Empresa italiana de reservas de hotel pela internet.
+246|I|Componentes para móveis|Fabricante global de fitas de borda para móveis.
+247|F|Compra e cobrança de dívidas|Maior empresa de compra e cobrança de dívidas da Polônia.
+248|F|Negociação de renda fixa|Sistema alternativo de negociação de renda fixa para o varejo nos Estados Unidos.
+249|E|Serviços de energia industrial|Cinco negócios industriais ligados à energia comprados da RWE AG.
+250|B|Locação de equipamentos de construção|Locação de equipamentos de construção.
+251|F|Bancos|Banco privado no Uruguai.
+252|C|Varejo de vestuário|Varejista mexicana de roupas a preços baixos.
+253|C|Varejo em aeroportos|Operadora brasileira de lojas em aeroportos e viagens (travel retail), comprada pela Dufry, investida da Advent.
+254|I|Componentes ferroviários|Fabricante de amortecedores e engates para veículos ferroviários.
+255|T|Software para redes sem fio|Produtos e serviços de planejamento, otimização e gestão de desempenho de redes sem fio, com atuação global.
+256|F|Cartões de combustível|Emissora de cartões de combustível na República Tcheca.
+257|C|Papelaria|Grupo alemão de papelaria.
+258|F|Crédito imobiliário|Instituição especializada em crédito imobiliário.
+259|I|Componentes elétricos|Fabricante de componentes eletrônicos para indústria e construção.
+260|L|Aeroportos|Operadora do Aeroporto Internacional de Toluca, no México.
+261|I|Perfuração e equipamentos|Serviços, ferramentas e equipamentos de perfuração, com atuação global.
+262|I|Tintas|Fabricante romena de tintas decorativas.
+263|B|Máquinas de venda automática|Operadora italiana de máquinas de venda automática.
+264|C|Artesanato e scrapbooking|Fornecedora de produtos para scrapbooking e artesanato.
+265|C|Varejo de vestuário|Varejista britânica de roupas de estilo de vida ativo.
+266|I|Plásticos|Fabricante global diversificada de plásticos.
+267|F|Serviços para credores|Monitoramento e processamento de falências para credores com garantia nos Estados Unidos.
+268|F|Back-office bancário|Serviços de processamento de back-office para instituições financeiras.
+269|M|Publicidade exterior|Grupo independente de publicidade exterior.
+270|L|Locação de frotas|Principal locadora de frotas de veículos da Turquia.
+271|C|Calçados|Criação e venda de calçados antiderrapantes para restaurantes e serviços de alimentação.
+272|M|Telecomunicações|Antiga estatal de telecomunicações da Bulgária.
+273|I|Eletrônica médica e industrial|Grupo internacional de eletrônica médica e industrial.
+274|M|Direitos esportivos|Agência europeia de direitos esportivos, líder em marketing e direitos de transmissão de futebol.
+275|F|Serviços para seguradoras|Serviços terceirizados para o setor de seguros de cuidados de longo prazo nos Estados Unidos.
+276|F|Seguro garantia|Seguradora de seguro garantia no Brasil.
+277|C|Varejo em aeroportos|Varejista global de lojas em aeroportos e viagens (travel retail).
+278|L|Correio e encomendas|Empresa privada de correio e encomendas na Argentina.
+279|C|Parques de diversão|Operadora espanhola e europeia de parques de lazer.
+280|M|Rádio|Rádio comercial holandesa.
+281|C|Autopeças|Distribuidora por catálogo de autopeças e acessórios do mercado de reposição.
+282|I|Química para construção|Química para construção; segunda maior fabricante de sistemas de isolamento térmico de fachadas da Polônia.
+283|T|Software industrial|Software e serviços para a indústria de processos.
+284|R|Espaço comercial em aeroporto|Joint venture com a espanhola OHL para operar o novo espaço comercial do Terminal 1 do Aeroporto Internacional da Cidade do México.
+285|T|Software de RH|Tecnologia e terceirização de processos de recursos humanos na Holanda.
+286|S|Medicamentos genéricos|Fabricante romena independente de medicamentos genéricos.
+287|B|Comunicação corporativa|Consultoria internacional de comunicação empresarial.
+288|M|Rádio|Grupo de rádios comerciais na Hungria.
+289|A|Genética avícola|Empresa de melhoramento genético de aves de corte.
+290|A|Panificação|Produtora turca de pães e produtos de panificação embalados, de marca.
+291|S|Diagnóstico por imagem|Rede regional de diagnóstico por imagem integrada.
+292|C|Varejo de móveis|Varejista dinamarquesa de móveis.
+293|T|Integração de sistemas|Desenvolvimento e integração de sistemas e aplicativos de TI no México.
+294|B|Serviços têxteis|Serviços têxteis na América Latina.
+295|B|Faturamento entre operadoras|Serviços de faturamento entre operadoras de telecomunicações.
+296|C|Restaurantes em aeroportos|Operadora de restaurantes e bares em aeroportos mexicanos.
+297|S|Indústria farmacêutica|Desenvolvimento, fabricação, distribuição e licenciamento de medicamentos de marca.
+298|F|Corretagem de derivativos|Corretora entre instituições (inter-dealer) de derivativos de balcão.
+299|C|Varejo de preço único|Varejista de preço único no Reino Unido.
+300|T|Software para operadoras|Software próprio para operadoras móveis e fixas melhorarem a ativação de clientes.
+301|M|Publicidade exterior|Empresa mexicana de publicidade exterior.
+302|M|Canais de TV|Emissora de canais temáticos e distribuidora de programas para canais internacionais de cabo e satélite.
+303|S|Medicamentos genéricos|Fabricante argentina de medicamentos genéricos para o mercado institucional.
+304|I|Materiais especiais|Grupo de materiais especiais.
+305|F|Corretora online|Corretora online e fornecedora de software de day trade e de tecnologia de liquidação de valores mobiliários.
+306|M|Equipamentos de telecom|Fornecedora de equipamentos de telecomunicações de linha fixa.
+307|F|Cartões de crédito|Uma das maiores emissoras de cartões de crédito MasterCard da Malásia.
+308|F|Negociação eletrônica|Rede eletrônica de negociação (ECN), incorporada à Instinet.
+309|M|Telecomunicações|Operadora local de telefonia focada em edifícios.
+310|F|Remessas de dinheiro|Remessas eletrônicas de dinheiro no corredor Estados Unidos–América Latina.
+311|L|Marketplace de fretes|Marketplace B2B de cargas rodoviárias para a América Latina.
+312|I|Química|Fabricante de PVC especial.
+313|T|Compras eletrônicas B2B|Soluções de compras eletrônicas (e-procurement) B2B e consultoria em sistemas.
+314|M|Portal de internet|Site de estilo de vida, cultura, viagens e turismo para a Europa em integração.
+315|T|Software para redes sem fio|Gestão de redes sem fio e otimização de espectro.
+316|M|Canais de TV|Rede nacional de TV a cabo e web para quem gosta de atividades ao ar livre, em cidades turísticas.
+317|M|Rádio|Rádio regional com sede em Varsóvia.
+318|T|Serviços online para o lar|Serviços e conteúdo pela internet para reformas da casa.
+319|M|Provedor de internet|Dona da Slovanet, maior provedor de internet para empresas da Eslováquia, e da SkyNet, provedor de internet para empresas na República Tcheca.
+320|A|Panificação congelada|Fabricante de pães e viennoiseries congelados pré-assados.
+321|M|Banda larga|Provedor de internet banda larga e serviços de dados.
+322|M|Equipamentos de telecom|Fabricante e distribuidora de centrais telefônicas de baixo custo.
+323|I|Eletrônica de potência|Fabricante de dispositivos de eletrônica de potência e montagem de placas de circuito impresso para fabricantes (OEMs).
+324|S|Indústria farmacêutica|Fabricação sob encomenda e fornecimento de medicamentos para doenças inflamatórias e reumatoides.
+325|M|Direitos esportivos|Holding criada para comprar os direitos comerciais de clubes de futebol na América Latina.
+326|T|Consultoria de ERP|Consultoria e implantação de software de gestão empresarial (ERP).
+327|M|Telefonia móvel|Operadora de telefonia móvel.
+328|F|Casa de câmbio|Serviços de câmbio de moedas.
+329|F|Corretagem de seguros|Corretora internacional de seguros.
+330|I|Química|Operadora de fábricas integradas de PVC na Europa.
+331|C|Varejo de vestuário|Varejista de roupas em shoppings em toda a Austrália.|Austrália, Singapura
+332|S|Indústria farmacêutica|Fabricação e venda de medicamentos próprios e licenciados, genéricos de marca e isentos de prescrição.
+333|B|Locação de equipamentos de construção|Locadora europeia de equipamentos de construção.
+334|M|Publicidade exterior|Empresa de publicidade exterior na Romênia.
+335|I|Refrigeração e ar-condicionado|Refrigeração e ar-condicionado para indústria e varejo.
+336|M|Banda larga sem fio|Operadora de banda larga sem fio, dona de licenças de espectro.
+337|T|Software para operadoras|Software de ativação de serviços para operadoras de telecomunicações.
+338|B|Recrutamento e terceirização de RH|Recrutamento especializado e terceirizado, com foco em tecnologia da informação e mercado financeiro.
+339|A|Vinhos|Produtora de vinhos e espumantes premium.
+340|R|Espaço comercial em aeroporto|Administradora do espaço comercial do Terminal 1 do Aeroporto Internacional da Cidade do México.
+341|T|Software de gestão (ERP)|Fornecedora brasileira de software de gestão empresarial (ERP).
+342|C|Varejo de preço único|Varejista americana de preço único.
+343|M|Rádio|Dona da Radio ZET, uma das duas rádios privadas nacionais da Polônia.
+344|M|Telecomunicações|Operadora alternativa de voz, dados e internet banda larga.
+345|L|Distribuição e logística|Distribuição de bens de consumo, saúde e industriais; serviços de logística; atacado de marcas de moda.
+346|I|Equipamentos para semicondutores|Equipamentos para fabricação de semicondutores e outros componentes eletrônicos.
+347|A|Bebidas|Engarrafadora e distribuidora de Pepsi-Cola e outros refrigerantes regionais no sul do México.
+348|C|Móveis e utilidades domésticas|Fabricante de móveis de resina e de grandes utilidades domésticas.
+349|C|Beleza e cuidados pessoais|Venda porta a porta de produtos de beleza e cuidados pessoais.
+350|M|Telecomunicações|Operadora de telefonia fixa.
+351|M|Provedor de internet|Provedor de acesso à internet.
+352|C|Ótica|Fabricante, distribuidora e varejista de armações de óculos em Hong Kong.
+353|T|Software de logística|Software de gestão de armazéns, transporte e mão de obra.
+354|F|Assistência em viagem|Assistência em viagens e socorro rodoviário na Argentina.
+355|R|Espaço comercial em aeroporto|Incorporadora comercial dos aeroportos de Puerto Vallarta e Guadalajara.
+356|A|Cervejaria|Cervejaria e distribuidora de cerveja.
+357|M|Telefonia móvel|Operadora de telefonia celular GSM.
+358|C|Varejo de música e livros|Varejista de música, livros e vídeos.
+359|I|Reciclagem de escória|Produtora de agregados metalúrgicos e sucata de ferro na Polônia.
+360|I|Eletrônica industrial|Grupo de nove negócios de eletrônica industrial comprados da Philips.
+361|M|Espectro sem fio|Dona de espectro de banda larga sem fio.
+362|S|Laboratório odontológico|Laboratório de prótese dentária com produtos restauradores, reconstrutivos e estéticos para dentistas.
+363|S|Gestão de clínicas odontológicas|Organização de gestão de serviços odontológicos.
+364|L|Distribuição de ferramentas|Distribuidora por mala direta de ferramentas eletrônicas e materiais de produção.
+365|B|Alimentação coletiva|Empresa europeia de alimentação coletiva terceirizada.
+366|B|Call center|Call center independente na Europa.
+367|S|Compras para farmácias|Serviços de compras por contrato para farmácias de cuidados de longo prazo.
+368|S|Veterinária|Rede de hospitais veterinários.
+369|I|Esmaltes e fritas cerâmicas|Produtora de esmaltes e fritas cerâmicas.
+370|T|Serviços de TI|Prestadora de serviços de TI.
+371|M|Listas e guias comerciais|Editora de listas comerciais.
+372|F|Administração de cartões|Administradora independente de cartões de crédito no Brasil.
+373|M|Telefonia de longa distância|Venda e prestação de serviços de telefonia de longa distância.
+374|L|Distribuição para food service|Distribuidora de alimentos e equipamentos de restaurante para o setor de food service.
+375|I|Embalagens de papelão|Produtora de caixas de papelão ondulado.
+376|I|Revestimentos cerâmicos|Fabricante e distribuidora de pisos cerâmicos e porcelanatos.
+377|B|Eventos e palestras|Produtora de seminários com palestrantes de negócios conhecidos.
+378|M|Informação financeira|Editora de informação financeira online sobre mercados emergentes.
+379|S|Indústria farmacêutica|Desenvolvimento conjunto, licenciamento e venda de medicamentos de marca, principalmente cardiovasculares e para artrite.
+380|B|Trabalho temporário|Trabalho temporário e terceirização de pessoal.
+381|I|Componentes para discos rígidos|Fabricante de placas-base de alumínio usadas na montagem de discos rígidos.
+382|C|Tapetes|Fabricante e distribuidora de tapetes trançados.
+383|C|Duty free|Operadora de lojas duty free no México.
+384|A|Avicultura|Produtora e distribuidora de aves.
+385|T|Localização e tradução|Soluções de globalização e localização para lançar tecnologia e conteúdo no mundo todo.
+386|T|Software para operadoras|Software de faturamento, atendimento e tempo real para comunicações sem fio.
+387|I|Equipamentos para eletrônica|Equipamentos de reparo de precisão, retrabalho e produção para a indústria eletrônica.
+388|F|Bancos|Consolidadora de bancos comunitários rurais.
+389|A|Salgadinhos|Produtora e distribuidora de salgadinhos.
+390|A|Alimentos|Produtora de massas, conservas de legumes e sucos de fruta em caixa.
+391|I|Termografia|Sistemas de termografia e imagens térmicas.
+392|L|Logística terceirizada|Prestadora de serviços logísticos terceirizados (3PL).
+393|I|Laminados para circuitos impressos|Fabricante de laminados revestidos de cobre usados em placas de circuito impresso.
+394|C|Varejo de decoração|Varejista de acessórios de decoração e presentes em shoppings.
+395|M|Provedor de internet|Provedor de internet pan-europeu.
+396|C|Varejo de moda|Rede de moda a preços acessíveis em ruas comerciais.
+397|C|Varejo de eletrônicos|Varejista especializada em eletrônicos de consumo.
+398|T|Software para operadoras|Software e serviços para operadoras de comunicação melhorarem a aquisição e a retenção de clientes.
+399|M|TV por assinatura|Maior operadora de TV por assinatura a cabo e satélite da Polônia.
+400|F|Caixas eletrônicos|Prestadora independente de serviços de caixas eletrônicos (ATM).
+401|L|Leasing ferroviário|Arrendamento de material rodante ferroviário.
+402|S|Informação médica online|Informação médica e serviços de comunicação online para médicos.
+403|I|Equipamentos para semicondutores|Equipamentos de manuseio automatizado para as indústrias de semicondutores e de telas planas.
+404|I|Plásticos e resinas|Fabricante de plásticos e resinas especiais.
+405|M|Equipamentos de telecom|Equipamentos para redes ATM de operadoras.
+406|I|Material ferroviário|Fabricante de vagões de passageiros e de carga.
+407|S|Implantes dentários|Fabricante de implantes dentários.
+408|M|Editora|Editora independente de nicho na Holanda.
+409|I|Equipamentos elétricos|Fabricante de nobreaks (UPS) e condicionadores de energia.
+410|I|Instrumentos de medição|Fabricante de osciloscópios digitais de alto desempenho.
+411|I|Gráfica e embalagens|Produtora de livros complexos de alta qualidade e embalagens especiais (comprada pela Zindart, investida da Advent).
+412|I|Corantes|Formuladora e distribuidora de corantes.
+413|C|Jardinagem|Fabricante de produtos químicos para jardim, herbicidas e fertilizantes para o consumidor.
+414|C|Brinquedos|Criação e venda de brinquedos e produtos de consumo.
+415|S|Biotecnologia|Desenvolvimento de novos medicamentos contra câncer e doenças metabólicas (incorporada à MabVax Therapeutics).
+416|C|Varejo de vestuário|Varejista de roupas casuais masculinas e femininas.
+417|M|Equipamentos de telecom|Fabricante de telefones sem fio, secretárias eletrônicas, gabinetes plásticos e outros acessórios.
+418|T|Software multimídia|Editora de software multimídia em CD-ROM.
+419|M|Telecomunicações|Operadora alternativa de voz, dados, telefonia móvel e internet.
+420|C|Óticas|Ótica de grande formato em ruas comerciais.
+421|M|Equipamentos de telecom|Fabricante de rádios sem fio para áreas metropolitanas e campi.
+422|I|Granito|Processadora indonésia de granito importado.
+423|R|Imóveis logísticos|Escritórios, armazéns e centros de distribuição completos para multinacionais.
+424|S|Equipamentos médicos|Pesquisa, produção e venda de equipamentos de diagnóstico médico por imagem e outros.
+425|S|Hospitais|Hospital de clínica geral, cirurgia, UTI, cardiologia, raio-x e laboratório.
+426|M|Mídia indoor|Publicidade em pontos de venda por monitores de TV em salas de espera públicas.
+427|I|Borracha e látex|Fabricante de fio de borracha e látex concentrado.
+428|C|Varejo de informática|Varejista de computadores, software, periféricos e produtos relacionados de marca.
+429|S|Indústria farmacêutica|Empresa criada para desenvolver novos medicamentos para terapia intensiva.
+430|I|Montagem de eletrônicos|Fabricante sob contrato de montagens eletrônicas em placas de circuito impresso.
+431|I|Componentes ferroviários|Fornecedora de sistemas de controle de portas internas para vagões de passageiros.
+432|L|Estaleiro|Grande estaleiro de reparos navais na Baía de Subic, a noroeste de Manila.
+433|T|Software de dados|Software e serviços para transportar, acessar e gerir dados em ambientes cliente/servidor distribuídos.
+434|I|Embalagens de vidro|Fabricante de embalagens de vidro.
+435|A|Ingredientes de cereais|Processadora de materiais derivados de grãos de cereais.
+436|C|Colecionáveis|Produtora de colecionáveis fundidos e moldados por injeção para empresas de bens de consumo.
+437|M|TV a cabo|Operadora privada alemã de redes de TV a cabo.
+438|E|Resíduos perigosos|Processadora de resíduos perigosos, especializada em tratar óleo usado de portos e refinarias.
+439|T|Serviços de TI|Empresa de tecnologia da informação com soluções completas de informática.
+440|M|TV a cabo|TV a cabo, sistemas de micro-ondas multicanal e telecomunicações.
+441|I|Química|Química de desempenho e intermediários de química fina.
+442|I|Materiais de construção|Fabricante de tijolos de alta qualidade.
+443|I|Química de limpeza|Produtora de químicos de limpeza industrial, incluindo agentes de enxágue, limpeza e conservação.
+444|L|Terminais de granéis líquidos|Dona e administradora de terminais de armazenagem de líquidos e produtos químicos a granel.
+445|A|Bebidas|Fabricante de bebidas alcoólicas leves e refrigerantes.
+446|T|Serviços de TI|Consultoria, integração de sistemas e serviços de software.
+447|M|Emissoras de TV|Operadora de emissoras de TV na Dinamarca, Noruega e Suécia.
+448|F|Corretagem de seguros|Corretora de seguros de todos os ramos.
+449|A|Envoltórios para embutidos|Fabricante mundial de tripas de colágeno comestíveis para salsichas.
+450|S|Casas de repouso|Dona e operadora de residências assistidas e casas de repouso.
+451|T|Desenvolvimento de software|Desenvolvimento de software sob contrato e trabalho temporário.
+452|C|Moda e estamparia|Criação, varejo e distribuição de tecidos estampados, roupas, acessórios e papelaria para o público jovem.
+453|A|Laticínios|Leite longa vida e outros produtos alimentícios.
+454|S|Hospitais|Construção e operação de hospitais privados.

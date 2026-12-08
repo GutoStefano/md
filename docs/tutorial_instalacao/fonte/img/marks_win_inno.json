@@ -1,0 +1,158 @@
+﻿{
+    "win_01_boasvindas":  {
+                              "w":  815,
+                              "h":  622,
+                              "els":  [
+                                          {
+                                              "n":  "",
+                                              "t":  "ControlType.Pane",
+                                              "x":  6,
+                                              "y":  40,
+                                              "w":  789,
+                                              "h":  513
+                                          },
+                                          {
+                                              "n":  "",
+                                              "t":  "ControlType.Pane",
+                                              "x":  6,
+                                              "y":  40,
+                                              "w":  789,
+                                              "h":  513
+                                          },
+                                          {
+                                              "n":  "Bem-vindo ao MergeDesk\r\n",
+                                              "t":  "ControlType.Pane",
+                                              "x":  290,
+                                              "y":  61,
+                                              "w":  478,
+                                              "h":  63
+                                          },
+                                          {
+                                              "n":  "Este instalador baixa a versão mais recente do MergeDesk direto do nosso servidor, confere a integridade do arquivo e instala no seu computador.\r\n\r\nPrecisa de internet. Leva cerca de um minuto.\r\n\r\nClique em Avançar pra continuar ou em Cancelar pra sair do instalador.",
+                                              "t":  "ControlType.Pane",
+                                              "x":  290,
+                                              "y":  124,
+                                              "w":  478,
+                                              "h":  329
+                                          },
+                                          {
+                                              "n":  "Avançar",
+                                              "t":  "ControlType.Pane",
+                                              "x":  583,
+                                              "y":  571,
+                                              "w":  100,
+                                              "h":  31
+                                          },
+                                          {
+                                              "n":  "Cancelar",
+                                              "t":  "ControlType.Pane",
+                                              "x":  696,
+                                              "y":  571,
+                                              "w":  100,
+                                              "h":  31
+                                          }
+                                      ]
+                          },
+    "win_02_tarefas":  {
+                           "w":  815,
+                           "h":  622,
+                           "els":  [
+                                       {
+                                           "n":  "",
+                                           "t":  "ControlType.Pane",
+                                           "x":  6,
+                                           "y":  40,
+                                           "w":  789,
+                                           "h":  513
+                                       },
+                                       {
+                                           "n":  "",
+                                           "t":  "ControlType.Pane",
+                                           "x":  6,
+                                           "y":  40,
+                                           "w":  789,
+                                           "h":  513
+                                       },
+                                       {
+                                           "n":  "",
+                                           "t":  "ControlType.Pane",
+                                           "x":  6,
+                                           "y":  40,
+                                           "w":  789,
+                                           "h":  77
+                                       },
+                                       {
+                                           "n":  "Selecionar Tarefas Adicionais",
+                                           "t":  "ControlType.Pane",
+                                           "x":  38,
+                                           "y":  51,
+                                           "w":  667,
+                                           "h":  21
+                                       },
+                                       {
+                                           "n":  "Quais tarefas adicionais devem ser executadas?",
+                                           "t":  "ControlType.Pane",
+                                           "x":  59,
+                                           "y":  74,
+                                           "w":  646,
+                                           "h":  41
+                                       },
+                                       {
+                                           "n":  "",
+                                           "t":  "ControlType.Pane",
+                                           "x":  59,
+                                           "y":  136,
+                                           "w":  682,
+                                           "h":  411
+                                       },
+                                       {
+                                           "n":  "",
+                                           "t":  "ControlType.Pane",
+                                           "x":  59,
+                                           "y":  136,
+                                           "w":  682,
+                                           "h":  411
+                                       },
+                                       {
+                                           "n":  "Selecione as tarefas adicionais que você gostaria que o instalador executasse enquanto instala o MergeDesk, então clique em Avançar.",
+                                           "t":  "ControlType.Pane",
+                                           "x":  59,
+                                           "y":  136,
+                                           "w":  682,
+                                           "h":  41
+                                       },
+                                       {
+                                           "n":  "",
+                                           "t":  "ControlType.Pane",
+                                           "x":  59,
+                                           "y":  190,
+                                           "w":  682,
+                                           "h":  346
+                                       },
+                                       {
+                                           "n":  "Voltar",
+                                           "t":  "ControlType.Pane",
+                                           "x":  481,
+                                           "y":  571,
+                                           "w":  100,
+                                           "h":  31
+                                       },
+                                       {
+                                           "n":  "Avançar",
+                                           "t":  "ControlType.Pane",
+                                           "x":  583,
+                                           "y":  571,
+                                           "w":  100,
+                                           "h":  31
+                                       },
+                                       {
+                                           "n":  "Cancelar",
+                                           "t":  "ControlType.Pane",
+                                           "x":  696,
+                                           "y":  571,
+                                           "w":  100,
+                                           "h":  31
+                                       }
+                                   ]
+                       }
+}

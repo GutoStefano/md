@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Relatório</title>
+<style>
+/*FONTES*/
+@page{size:13.3333in 7.5in;margin:0}
+:root{--tinta:#0F1F1A;--corpo:#27352F;--verde:#1F6B4C;--menta:#8FDCAF;--regua:#DFE6E2;--regua2:#EDF1EF;
+  --painel:#F5F8F6;--cabec:#EFF7F2;--cinza:#7C8D86;--num:#9AAAA3;--valor:#3C4F48;--borda:#CFDAD5;--ftx:#4A7564;--mx:73.6px;
+  --fundo-capa:#0F1F1A;--capa-tt:#fff;--capa-nm:#8FDCAF;--capa-ft:#7FA394;--capa-rg:#2C433A}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;padding:0;background:#fff}
+body{font-family:"ArchivoApp",Arial,sans-serif;color:var(--corpo);font-size:16px;line-height:1.34;
+  text-rendering:geometricPrecision;font-kerning:normal;font-variant-ligatures:none;overflow-wrap:anywhere}
+@media screen{body{background:#555}.pg{margin:16px auto}}
+
+/* ---------- página (1280 x 720 px = 13,333 x 7,5 pol) ---------- */
+.pg{width:1280px;height:720px;position:relative;overflow:hidden;background:#fff;break-after:page}
+.pg:last-child{break-after:auto}
+.topo{position:absolute;left:var(--mx);right:var(--mx);top:49px;display:flex;justify-content:space-between;gap:32px;
+  font-size:16px;line-height:1.2;white-space:nowrap}
+.topo .e{color:var(--verde);letter-spacing:.2em;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.topo .d{color:var(--cinza);letter-spacing:.12em;flex:none;max-width:45%;overflow:hidden;text-overflow:ellipsis}
+.regua{position:absolute;left:var(--mx);right:var(--mx);top:77px;height:1px;background:var(--regua)}
+.titulo{position:absolute;left:var(--mx);top:96px;margin:0;font-size:40px;line-height:1.15;font-weight:700;
+  letter-spacing:-.015em;color:var(--tinta);white-space:nowrap}
+.etiqueta{position:absolute;right:var(--mx);top:122px;font-size:17.33px;line-height:1.2;letter-spacing:.16em;color:var(--verde)}
+.corpo{position:absolute;left:var(--mx);right:var(--mx);top:172px;height:464px;display:flex;flex-direction:column;overflow:hidden}
+.corpo>*{flex:0 0 auto}
+.regua-rod{position:absolute;left:var(--mx);right:var(--mx);top:649px;height:1px;background:var(--regua2)}
+.num{position:absolute;right:var(--mx);top:663px;font-size:16px;line-height:1.2;color:var(--num)}
+
+/* ---------- listas e colunas ---------- */
+ul{list-style:none;margin:0;padding:0}
+li{position:relative;padding-left:16px;margin:0 0 7px}
+li:last-child{margin-bottom:0}
+li b.rot{font-weight:700;color:var(--tinta)}
+li::before{content:"";position:absolute;left:1px;top:.5em;width:6px;height:6px;background:var(--menta)}
+.linha{display:grid;align-items:start}
+.linha+.linha{margin-top:18px}
+.cab{font-size:18.67px;line-height:1.2;font-weight:700;color:var(--tinta);padding-bottom:7px;
+  border-bottom:1.33px solid var(--menta);margin-bottom:12px}
+.vazio{color:var(--cinza)}
+.ft{font-size:13.33px;color:var(--ftx);text-decoration:none}
+.ft.sem{color:#A8611A}
+.painel{background:var(--painel);padding:14px 20px}
+.painel .cab{border:0;padding:0;margin-bottom:8px}
+
+/* ---------- scorecard ---------- */
+.sc{display:grid;grid-template-columns:repeat(3,1fr);column-gap:27px;align-items:start}
+.sc-cab,.sc-lin{display:flex;align-items:center;padding-left:12px;padding-right:4px}
+.sc-cab{height:38px;background:var(--cabec);font-size:17.33px;font-weight:700;color:var(--tinta)}
+.sc-lin{min-height:35px;padding-top:3px;padding-bottom:3px;border-bottom:1px solid var(--regua2);line-height:1.2}
+.sc-rot{flex:1;min-width:0}
+.sc-op{flex:none;width:31px;display:flex;justify-content:center;font-size:16px;font-weight:400;color:var(--verde)}
+.sc-op i{display:block;width:15px;height:15px;border:1px solid var(--borda)}
+.sc-op i.on{background:var(--menta);border-color:var(--menta)}
+/* dez/2026: a marca tem a cor da resposta: Y verde (cor do modelo), N vermelho, ? amarelo */
+.sc-op i.on.n{background:#E98A8A;border-color:#E98A8A}
+.sc-op i.on.q{background:#F2CB5A;border-color:#F2CB5A}
+.desc{margin-top:auto;display:grid;grid-template-columns:185px 1fr;align-items:center;background:var(--painel);padding:11px 18px}
+.desc .r{font-size:15px;line-height:1.5;letter-spacing:.2em;color:var(--verde)}
+.pr-lin{display:grid;grid-template-columns:270px 140px 1fr 93px;column-gap:16px;align-items:center;padding:7px 4px 7px 12px;
+  border-bottom:1px solid var(--regua2);line-height:1.25}
+.pr-cab{height:38px;padding-top:0;padding-bottom:0;background:var(--cabec);border-bottom:0;font-size:17.33px;font-weight:700;color:var(--tinta)}
+.pr-rot{color:var(--tinta)}
+.pr-val{font-weight:700;color:var(--tinta)}
+.pr-txt{font-size:14.67px;line-height:1.3;color:var(--valor)}
+.pr-txt .ft{font-size:13.33px}
+.pr-ops{display:flex}
+
+/* ---------- por que cada marcação ---------- */
+.js-lin{display:grid;grid-template-columns:208px 60px 1fr;column-gap:14px;align-items:start;padding:5px 4px 5px 10px;
+  border-bottom:1px solid var(--regua2)}
+.js-cab{align-items:center;height:34px;padding-top:0;padding-bottom:0;background:var(--cabec);border-bottom:0;
+  font-size:15px;font-weight:700;color:var(--tinta)}
+.js-grupo{padding:9px 0 2px 10px;font-size:12.67px;letter-spacing:.16em;color:var(--verde);text-transform:uppercase}
+.js-rot{font-size:14.67px;line-height:1.22;font-weight:700;color:var(--tinta)}
+.js-op{display:inline-block;min-width:32px;padding:1px 0;border-radius:4px;text-align:center;font-size:14.67px;font-weight:700}
+.js-ia{display:block;margin-top:3px;font-size:11.5px;line-height:1.2;color:var(--cinza)}
+.js-op.y{background:var(--cabec);color:var(--verde)}
+.js-op.n{background:#FBE7E7;color:#A33434}
+.js-op.q{background:#FBF1E4;color:#A8611A}
+.js-txt{font-size:14px;line-height:1.3;color:var(--valor)}
+.js-x{display:block;margin-top:2px;font-size:12.67px;line-height:1.24}
+.js-x.dado{color:var(--ftx)}
+.js-x.falta,.js-x.confira{color:#A8611A}
+.js-x.confira{font-weight:700}
+.js-x.muda{color:var(--cinza)}
+.js-x.ajuste{margin:0 0 4px;padding:3px 8px;border-left:3px solid var(--menta);background:var(--painel);color:var(--tinta);font-weight:700}
+.sc-aj{color:var(--verde);font-weight:700}
+.sc-leg{margin-top:8px;padding-left:12px;font-size:12.67px;line-height:1.3;color:var(--cinza)}
+
+/* ---------- veredito ---------- */
+.ver{background:var(--tinta);padding:29px 28px 31px;width:347px}
+.ver small{display:block;font-size:16px;line-height:1.2;letter-spacing:.2em;color:var(--menta);margin-bottom:16px}
+.ver strong{display:block;font-size:45px;line-height:1.06;font-weight:700;letter-spacing:-.01em;color:#fff}
+.ver .por{display:block;margin-top:16px;font-size:14px;line-height:1.35;color:var(--menta)}
+
+/* ---------- métricas ---------- */
+.met-lin{display:grid;grid-template-columns:1fr 1fr;column-gap:46px}
+.met{border-top:1px solid var(--regua);padding:11px 0 13px}
+.met b{display:block;font-weight:700;color:var(--tinta);margin-bottom:2px}
+.met span{color:var(--valor)}
+
+/* ---------- página de fontes ---------- */
+.fx+.fx{margin-top:10px}
+.fx-doc{margin-bottom:8px}
+.fx-lin{display:grid;grid-template-columns:230px 1fr;column-gap:20px;padding-bottom:9px;border-bottom:1px solid var(--regua2)}
+.fx-rot{font-weight:700;color:var(--tinta);font-size:14.67px;line-height:1.3}
+.fx-tit{font-size:14.67px;line-height:1.3}
+.fx-url{display:block;font-size:13.33px;line-height:1.3;color:var(--ftx);text-decoration:none}
+.fx-av{font-size:13.33px;line-height:1.3;color:#A8611A}
+.fx-nota{margin-top:14px;font-size:13.33px;color:var(--cinza)}
+
+/* ---------- capa ---------- */
+.capa{background:var(--fundo-capa)}
+.capa .bl{position:absolute;left:var(--mx);top:300px;width:1000px}
+.capa .nm{font-size:26px;line-height:1.25;letter-spacing:.2em;color:var(--capa-nm)}
+.capa .tt{margin-top:18px;font-size:72px;line-height:1.05;letter-spacing:-.02em;color:var(--capa-tt);max-width:900px}
+.capa .rg{position:absolute;left:var(--mx);right:var(--mx);top:630px;height:1px;background:var(--capa-rg)}
+.capa .ft{position:absolute;left:var(--mx);right:var(--mx);top:648px;display:flex;justify-content:space-between;
+  font-size:17.33px;line-height:1.2;letter-spacing:.14em;color:var(--capa-ft)}
+/* modelo do fundo (Config › Modelo dos relatórios): logo, capa clara e arte própria */
+.capa .logo{position:absolute;left:var(--mx);top:64px;max-width:320px;max-height:84px;object-fit:contain;object-position:left center}
+.capa .logo.placa{background:#fff;padding:12px 18px;border-radius:6px;max-height:108px;max-width:356px}
+.capa.clara{background:#fff;--capa-tt:var(--tinta);--capa-nm:var(--verde);--capa-ft:var(--cinza);--capa-rg:var(--regua)}
+.capa.clara::before{content:"";position:absolute;left:0;top:0;bottom:0;width:18px;background:var(--fundo-capa)}
+.capa.pos-centro .bl{left:var(--mx);right:var(--mx);width:auto;text-align:center}
+.capa.pos-centro .tt{margin-left:auto;margin-right:auto}
+.capa.pos-base .bl{top:auto;bottom:150px}
+.rod-marca{position:absolute;left:var(--mx);top:657px;height:28px;max-width:900px;display:flex;align-items:center;gap:14px;
+  font-size:14px;line-height:1.2;color:var(--num);white-space:nowrap;overflow:hidden}
+.rod-marca img{max-height:28px;max-width:150px;object-fit:contain;object-position:left center}
+.capa.ppt{background:#fff}
+.ppt-ov{overflow-wrap:normal}
+/*MARCA*/
+</style></head><body>
+<div id="raiz"></div>
+<script type="application/json" id="dados">/*DADOS*/</script>
+<script>
+const D = JSON.parse(document.getElementById("dados").textContent);
+const raiz = document.getElementById("raiz");
+let numPag = 0;
+const estouros = [], titulos = [];
+const GAP = 7;
+
+function el(tag, cls, txt) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (txt !== undefined && txt !== null) e.textContent = txt;
+  return e;
+}
+const cabe = (c) => c.scrollHeight <= c.clientHeight + 1;
+const cont = (t) => t.replace(/\s*\(\d+\/\d+\)\s*$/, "").replace(/\s*\(cont\.\)$/, "") + " (cont.)";
+
+// A fonte de cada item: [F1] vira o nome da publicação, com link; [CIM, p. 12] fica como está.
+const RX_TAG = /\[([^\[\]\n]{1,80})\]/g;
+const ehFonte = (t) => /^F\d{1,3}$/i.test(t) || (t.length >= 3 && /^[A-Za-zÀ-ÿ]/.test(t) && t.toLowerCase() !== "sic");
+function comFontes(alvo, txt) {
+  let i = 0, m;
+  RX_TAG.lastIndex = 0;
+  while ((m = RX_TAG.exec(txt))) {
+    if (!ehFonte(m[1])) continue;
+    if (m.index > i) alvo.append(document.createTextNode(txt.slice(i, m.index)));
+    const f = (D.fontes || {})[m[1].toUpperCase()];
+    let e;
+    if (f) {
+      e = el(f.url ? "a" : "span", "ft", "[" + f.rot + "]");
+      if (f.url) e.href = f.url;
+    } else {
+      e = el("span", "ft" + (m[1] === "Fonte não indicada" ? " sem" : ""), "[" + m[1] + "]");
+    }
+    alvo.append(e);
+    i = m.index + m[0].length;
+  }
+  if (i < txt.length) alvo.append(document.createTextNode(txt.slice(i)));
+  return alvo;
+}
+// Seções com "negrito" (a Investment Thesis): o rótulo curto antes dos dois-pontos ("Alavanca · Preço:") sai em negrito.
+let NEGRITO = false;
+const RX_ROT = /^([^\[\]:\n]{3,70}):\s+/;
+function itemDom(txt) {
+  const li = el("li");
+  const m = NEGRITO ? RX_ROT.exec(txt) : null;
+  if (m) { li.append(el("b", "rot", m[1] + ": ")); txt = txt.slice(m[0].length); }
+  return comFontes(li, txt);
+}
+function listaDom(itens) {
+  const ul = el("ul");
+  itens.forEach((t) => ul.append(itemDom(t)));
+  return ul;
+}
+
+// Desenho do PowerPoint (Config › Modelo dos relatórios): a página é a imagem do slide 2 e o app escreve por cima
+// só o título da seção, a empresa e o número, nas caixas e no estilo delas; o texto vai dentro da área do slide.
+function paginaPpt(sec, titulo, P) {
+  const pg = el("section", "pg ppt-pag");
+  const t = sec.topo || [];
+  const emp = (t[0] && t[0] === (D.marca || {}).topo_titulo) ? t[1] : t[0];
+  const valor = { empresa: emp || "", numero: String(numPag).padStart(2, "0") };
+  let h1 = null, corpo = null;
+  P.forEach((c) => {
+    if (c.campo === "titulo") { h1 = el("h1", "titulo", titulo); h1.style.cssText = c.css; h1.style.margin = "0"; }
+    else if (c.campo === "area") { corpo = el("div", "corpo"); corpo.style.cssText += c.css; }
+    else { const o = el("div", "ppt-ov", valor[c.campo] || ""); o.style.cssText = c.css; pg.append(o); }
+  });
+  pg.append(h1 || el("h1", "titulo", titulo));
+  if (sec.etiqueta) pg.append(el("div", "etiqueta", sec.etiqueta));
+  corpo = corpo || el("div", "corpo");
+  pg.append(corpo);
+  raiz.append(pg);
+  titulos.push(titulo);
+  return corpo;
+}
+
+function novaPagina(sec, titulo) {
+  numPag++;
+  if (D.marca && D.marca.ppt_pag) return paginaPpt(sec, titulo, D.marca.ppt_pag);
+  const pg = el("section", "pg");
+  const topo = el("div", "topo");
+  topo.append(el("span", "e", sec.topo[0]), el("span", "d", sec.topo[1]));
+  pg.append(topo, el("div", "regua"), el("h1", "titulo", titulo));
+  if (sec.etiqueta) pg.append(el("div", "etiqueta", sec.etiqueta));
+  const corpo = el("div", "corpo");
+  pg.append(corpo, el("div", "regua-rod"), el("div", "num", String(numPag).padStart(2, "0")));
+  const M = D.marca;
+  if (M && (M.logo_pag || M.rodape)) {
+    const rod = el("div", "rod-marca");
+    if (M.logo_pag) { const im = el("img"); im.src = M.logo_pag; im.alt = ""; rod.append(im); }
+    if (M.rodape) rod.append(el("span", null, M.rodape));
+    pg.append(rod);
+  }
+  raiz.append(pg);
+  titulos.push(titulo);
+  return corpo;
+}
+
+// ---------- linha de colunas: quebra por item quando não cabe ----------
+function linhaDom(ln) {
+  const d = el("div", "linha" + (ln.painel ? " painel" : ""));
+  d.style.gridTemplateColumns = ln.cols;
+  d.style.columnGap = ln.gap + "px";
+  ln.cel.forEach((c) => {
+    const k = el("div", "cel");
+    if (c.cab) k.append(el("div", "cab", c.cab));
+    if (c.itens.length) k.append(listaDom(c.itens));
+    else k.append(el("div", "vazio", "Não informado no material."));
+    d.append(k);
+  });
+  return d;
+}
+function cortar(dom, ln, corpo) {
+  const cels = [...dom.children];
+  const uls = cels.map((c) => c.querySelector("ul"));
+  const restos = cels.map(() => []);
+  while (!cabe(corpo)) {
+    let alvo = -1, alt = -1;
+    uls.forEach((u, i) => {
+      if (!u || !u.lastElementChild) return;
+      const b = u.lastElementChild.getBoundingClientRect().bottom;
+      if (b > alt) { alt = b; alvo = i; }
+    });
+    if (alvo < 0) break;
+    restos[alvo].unshift(ln.cel[alvo].itens[uls[alvo].children.length - 1]);
+    uls[alvo].lastElementChild.remove();
+  }
+  const ficou = uls.some((u) => u && u.children.length > 0) && cabe(corpo);
+  if (!ficou) return { ficou: false };
+  const prox = [];
+  cels.forEach((c, i) => {
+    if (!restos[i].length) return;
+    const ficouAqui = uls[i] && uls[i].children.length > 0;
+    if (!ficouAqui) c.innerHTML = "";
+    const cab = ln.cel[i].cab;
+    prox.push({ cab: cab ? (ficouAqui ? cont(cab) : cab) : cab, itens: restos[i] });
+  });
+  return { ficou: true, resto: prox.length ? { ...ln, cel: prox } : null };
+}
+// Último recurso, para um único item maior que a página: divide o texto num espaço.
+function partirMaior(ln) {
+  let ci = 0, ii = 0, tam = -1;
+  ln.cel.forEach((c, i) => c.itens.forEach((t, j) => { if (t.length > tam) { tam = t.length; ci = i; ii = j; } }));
+  const t = ln.cel[ci].itens[ii];
+  let m = t.lastIndexOf(" ", Math.floor(t.length / 2));
+  if (m < 1) m = Math.floor(t.length / 2);
+  ln.cel[ci].itens.splice(ii, 1, t.slice(0, m), t.slice(m + 1));
+}
+function porLinhas(sec, linhas, corpo) {
+  let tit = sec.titulo;
+  corpo = corpo || novaPagina(sec, tit);
+  for (const ln0 of linhas) {
+    let ln = ln0, guarda = 0;
+    if (ln0.quebra && corpo.children.length) { tit = cont(sec.titulo); corpo = novaPagina(sec, tit); }
+    while (ln && guarda++ < 300) {
+      const dom = ln.bloco ? blocoDom(ln) : linhaDom(ln);
+      corpo.append(dom);
+      if (cabe(corpo)) break;
+      if (ln.bloco) {
+        if (corpo.children.length === 1) break;       // bloco fixo sozinho na página: o teste de estouro acusa
+        dom.remove();
+        tit = cont(sec.titulo); corpo = novaPagina(sec, tit);
+        if (ln.bloco === "proprio" || ln.bloco === "just") ln = { ...ln, prim: true };   // a tabela continua na outra página com o cabeçalho
+        continue;
+      }
+      if (corpo.children.length > 1) {                  // prefere quebrar ENTRE blocos: nada de item solto numa página
+        dom.remove();
+        tit = cont(sec.titulo); corpo = novaPagina(sec, tit);
+        continue;
+      }
+      const r = cortar(dom, ln, corpo);
+      if (r.ficou) {
+        ln = r.resto;
+        if (ln) { tit = cont(sec.titulo); corpo = novaPagina(sec, tit); }
+      } else {
+        dom.remove();
+        if (corpo.children.length === 0) { ln = JSON.parse(JSON.stringify(ln)); partirMaior(ln); }
+        else { tit = cont(sec.titulo); corpo = novaPagina(sec, tit); }
+      }
+    }
+  }
+  return corpo;
+}
+
+// ---------- lista corrida: 1 coluna se curta, 2 colunas balanceadas se longa ----------
+function medir(itens, larg, corpo) {
+  const m = el("ul");
+  m.style.cssText = "position:absolute;visibility:hidden;left:0;top:0;width:" + larg + "px";
+  itens.forEach((t) => m.append(itemDom(t)));
+  corpo.append(m);
+  const h = [...m.children].map((li) => li.getBoundingClientRect().height);
+  m.remove();
+  return h;
+}
+function porLista(sec, itens0, corpoInicial, tituloInicial) {
+  NEGRITO = !!sec.negrito;
+  try { return porLista_(sec, itens0, corpoInicial, tituloInicial); } finally { NEGRITO = false; }
+}
+function porLista_(sec, itens0, corpoInicial, tituloInicial) {
+  let itens = itens0.slice();
+  const LARG = 1132.8, GCOL = 48, L2 = (LARG - GCOL) / 2;
+  if (!itens.length) {
+    (corpoInicial || novaPagina(sec, tituloInicial || sec.titulo)).append(el("div", "vazio", "Não informado no material."));
+    return;
+  }
+  let corpo = corpoInicial, tit = tituloInicial || sec.titulo;
+  while (itens.length) {
+    corpo = corpo || novaPagina(sec, tit);
+    const cap = corpo.clientHeight;
+    if (itens.length < 6) {
+      const h1 = medir(itens, 900, corpo);
+      if (h1.reduce((a, b) => a + b + GAP, -GAP) <= cap) {
+        const u = listaDom(itens); u.style.maxWidth = "900px"; corpo.append(u);
+        return;
+      }
+    }
+    const h = medir(itens, L2, corpo);
+    const n = h.length;
+    const soma = (a, b) => { let s = 0; for (let i = a; i < b; i++) s += h[i] + GAP; return s > 0 ? s - GAP : 0; };
+    let k = -1, melhor = Infinity;
+    for (let c = 1; c < n; c++) {
+      const mx = Math.max(soma(0, c), soma(c, n));
+      if (mx < melhor - 0.5 || (Math.abs(mx - melhor) <= 0.5 && soma(0, c) >= soma(c, n))) { melhor = mx; k = c; }
+    }
+    let a, b, resto;
+    if (n === 1) {
+      if (h[0] > cap) {                                 // item único maior que a página
+        const t = itens[0]; let m = t.lastIndexOf(" ", Math.floor(t.length / 2)); if (m < 1) m = Math.floor(t.length / 2);
+        itens = [t.slice(0, m), t.slice(m + 1)];
+        continue;
+      }
+      a = itens; b = []; resto = [];
+    } else if (melhor <= cap) {
+      a = itens.slice(0, k); b = itens.slice(k); resto = [];
+    } else {                                            // não cabe: enche as duas colunas e continua na próxima
+      let i = 0;
+      while (i < n && soma(0, i + 1) <= cap) i++;
+      let j = i;
+      while (j < n && soma(i, j + 1) <= cap) j++;
+      if (i === 0) {                                    // primeiro item maior que a coluna: divide
+        const t = itens[0]; let m = t.lastIndexOf(" ", Math.floor(t.length / 2)); if (m < 1) m = Math.floor(t.length / 2);
+        itens = [t.slice(0, m), t.slice(m + 1), ...itens.slice(1)];
+        continue;
+      }
+      a = itens.slice(0, i); b = itens.slice(i, j); resto = itens.slice(j);
+    }
+    const lin = el("div", "linha");
+    lin.style.gridTemplateColumns = "1fr 1fr"; lin.style.columnGap = GCOL + "px";
+    const c1 = el("div", "cel"); c1.append(listaDom(a));
+    const c2 = el("div", "cel"); if (b.length) c2.append(listaDom(b));
+    lin.append(c1, c2);
+    corpo.append(lin);
+    itens = resto;
+    if (itens.length) { tit = cont(sec.titulo); corpo = null; }
+  }
+}
+
+// ---------- blocos fixos ----------
+function blocoDom(ln) {
+  if (ln.bloco === "metricas") {
+    const d = el("div", "met-lin");
+    ln.met.forEach((m) => {
+      const k = el("div", "met");
+      k.append(el("b", null, m.rot), comFontes(el("span"), m.val));
+      d.append(k);
+    });
+    return d;
+  }
+  if (ln.bloco === "desc") {
+    const d = el("div", "desc");
+    d.append(el("div", "r", "BUSINESS DESCRIPTION"), comFontes(el("div"), ln.txt));
+    return d;
+  }
+  if (ln.bloco === "docs") {
+    const d = el("div", "fx fx-doc");
+    d.append(el("div", "cab", ln.cab));
+    const u = el("ul");
+    ln.itens.forEach((t) => u.append(el("li", null, t)));
+    d.append(u);
+    return d;
+  }
+  if (ln.bloco === "fonte") {
+    const d = el("div", "fx");
+    if (ln.cab) d.append(el("div", "cab", ln.cab));
+    const r = el("div", "fx-lin");
+    const c = el("div");
+    if (ln.titulo) c.append(el("div", "fx-tit", ln.titulo));
+    if (ln.url) {
+      const a = el(ln.ok ? "a" : "span", "fx-url", ln.url_txt);
+      if (ln.ok) a.href = ln.url;
+      c.append(a);
+    }
+    if (!ln.ok) c.append(el("div", "fx-av", ln.url ? "Link não confirmado na busca registrada: confira antes de usar." : "Sem link informado."));
+    r.append(el("div", "fx-rot", "[" + ln.rot + "]"), c);
+    d.append(r);
+    return d;
+  }
+  if (ln.bloco === "nota") return el("div", "fx-nota", ln.txt);
+  if (ln.bloco === "just") {
+    const d = el("div");
+    if (ln.prim) {
+      const cab = el("div", "js-lin js-cab");
+      cab.append(el("span", null, "Criterion"), el("span", null, "Answer"), el("span", null, "Rationale & Source"));
+      d.append(cab);
+    }
+    if (ln.grupo) d.append(el("div", "js-grupo", ln.grupo));
+    const r = el("div", "js-lin"), c2 = el("span"), tx = comFontes(el("div", "js-txt"), ln.txt);
+    c2.append(el("span", "js-op " + ({ Y: "y", N: "n" }[ln.op] || "q"), ln.op));
+    if (ln.ia) {                                        // ajustado pelo comitê: a resposta que a IA tinha dado
+      c2.append(el("span", "js-ia", "IA: " + ln.ia));
+    }
+    (ln.extras || []).forEach((x) => {
+      const s = comFontes(el("span", "js-x " + x.t), x.txt);
+      if (x.t === "ajuste") tx.prepend(s); else tx.append(s);   // o ajuste do comitê vem antes do texto da IA
+    });
+    r.append(el("span", "js-rot", ln.rot), c2, tx);
+    d.append(r);
+    return d;
+  }
+  if (ln.bloco === "proprio") {
+    const d = el("div");
+    if (ln.prim) {
+      const cab = el("div", "pr-lin pr-cab"), ops = el("span", "pr-ops");
+      ["Y", "N", "?"].forEach((o) => ops.append(el("span", "sc-op", o)));
+      cab.append(el("span", null, "Fund Criteria"), el("span", null, "Company"), el("span", null, "Basis & Source"), ops);
+      d.append(cab);
+    }
+    const r = el("div", "pr-lin"), ops = el("span", "pr-ops");
+    if (ln.aj) ln = { ...ln, rot: ln.rot + " *" };
+    [0, 1, 2].forEach((i) => {
+      const s = el("span", "sc-op");
+      s.append(el("i", i === ln.op ? "on " + "ynq"[i] : null));
+      ops.append(s);
+    });
+    r.append(el("span", "pr-rot", ln.rot), el("span", "pr-val", ln.val), comFontes(el("span", "pr-txt"), ln.txt), ops);
+    d.append(r);
+    return d;
+  }
+  // scorecard
+  const d = el("div", "sc");
+  ln.colunas.forEach((col) => {
+    const k = el("div");
+    const cab = el("div", "sc-cab");
+    cab.append(el("span", "sc-rot", col.nome));
+    ["Y", "N", "?"].forEach((o) => cab.append(el("span", "sc-op", o)));
+    k.append(cab);
+    col.linhas.forEach((l) => {
+      const r = el("div", "sc-lin");
+      const rt = el("span", "sc-rot", l.rot);
+      if (l.aj) rt.append(el("span", "sc-aj", " *"));     // ajustado pelo comitê (legenda abaixo)
+      r.append(rt);
+      [0, 1, 2].forEach((i) => {
+        const s = el("span", "sc-op"), q = el("i", i === l.op ? "on " + "ynq"[i] : null);
+        s.append(q); r.append(s);
+      });
+      k.append(r);
+    });
+    d.append(k);
+  });
+  // legenda dos ajustes no espaço livre embaixo da 1ª coluna (6 linhas, as outras têm 7): não muda a altura do bloco
+  if (ln.legenda && d.firstChild) d.firstChild.append(el("div", "sc-leg", ln.legenda));
+  return d;
+}
+function capa(sec) {
+  numPag++;
+  const M = D.marca || {};
+  if (M.ppt_capa) {                    // capa desenhada no PowerPoint: a imagem do slide 1 + empresa e data por cima
+    const pg = el("section", "pg capa ppt");
+    const valor = { empresa: sec.empresa, data: sec.data };
+    M.ppt_capa.forEach((c) => {
+      const txt = c.campo === "data" ? (c.modelo || "{data}").replace("{data}", sec.data || "") : (valor[c.campo] || "");
+      const o = el("div", "ppt-ov", txt);
+      o.style.cssText = c.css;
+      pg.append(o);
+    });
+    raiz.append(pg);
+    titulos.push("capa");
+    return;
+  }
+  const pg = el("section", "pg capa" + (M.arte ? " arte pos-" + (M.pos || "esquerda") : "") + (M.clara ? " clara" : ""));
+  if (M.logo_capa) {
+    const lg = el("img", "logo" + (M.placa ? " placa" : ""));
+    lg.src = M.logo_capa; lg.alt = "";
+    pg.append(lg);
+  }
+  const bl = el("div", "bl");
+  bl.append(el("div", "nm", sec.empresa));
+  if (!M.so_nome) bl.append(el("div", "tt", sec.titulo || "Preliminary Investment Memorandum"));
+  const ft = el("div", "ft");
+  ft.append(el("span", null, sec.aviso || "CONFIDENCIAL"), el("span", null, sec.data));
+  pg.append(bl, el("div", "rg"), ft);
+  raiz.append(pg);
+  titulos.push("capa");
+}
+function veredito(sec) {
+  const corpo = novaPagina(sec, sec.titulo);
+  const lin = el("div", "linha");
+  lin.style.gridTemplateColumns = "347px 1fr"; lin.style.columnGap = "53px";
+  const v = el("div", "ver");
+  v.append(el("small", null, sec.rotulo || "VEREDITO"), el("strong", null, sec.veredito));
+  if (sec.por) v.append(el("span", "por", sec.por));
+  const dir = el("div", "cel");
+  lin.append(v, dir);
+  corpo.append(lin);
+  const u = listaDom(sec.itens);
+  dir.append(u);
+  const resto = [];
+  while (!cabe(corpo) && u.children.length > 0) {
+    resto.unshift(sec.itens[u.children.length - 1]);
+    u.lastElementChild.remove();
+  }
+  if (resto.length) porLista(sec, resto, null, cont(sec.titulo));
+}
+
+function montar() {
+  D.secoes.forEach((s) => {
+    if (s.tipo === "capa") capa(s);
+    else if (s.tipo === "veredito") veredito(s);
+    else if (s.tipo === "lista") porLista(s, s.itens);
+    else porLinhas(s, s.linhas);
+  });
+  document.querySelectorAll(".pg .corpo").forEach((c) => {
+    const t = c.parentElement.querySelector(".titulo").textContent;
+    if (!cabe(c) || c.scrollWidth > c.clientWidth + 1) estouros.push(t);
+    if (!c.textContent.trim()) estouros.push("VAZIA: " + t);
+  });
+  document.querySelectorAll(".titulo").forEach((t) => {
+    if (t.scrollWidth > 1132) estouros.push("titulo");
+  });
+  if (location.hash === "#teste") {
+    const tam = [...new Set([...document.querySelectorAll("li")].map((l) => getComputedStyle(l).fontSize))];
+    const noCont = {};
+    document.querySelectorAll(".pg").forEach((p) => {
+      const t = p.querySelector(".titulo");
+      if (t && t.textContent.endsWith("(cont.)")) {
+        const k = t.textContent.replace(" (cont.)", "");
+        noCont[k] = (noCont[k] || 0) + p.querySelectorAll("li").length;
+      }
+    });
+    const info = { paginas: numPag, estouros, titulos, tamanhos: tam, noCont, fonte: document.fonts.check('16px "ArchivoApp"') };
+    if (JSON.stringify(info).length > 3500) delete info.titulos;     // o título do PDF é cortado perto de 4 mil caracteres
+    document.title = JSON.stringify(info);
+  } else {
+    document.title = D.titulo;
+  }
+}
+Promise.all([document.fonts.load('400 16px "ArchivoApp"'), document.fonts.load('700 16px "ArchivoApp"'),
+  document.fonts.load('400 16px "MarcaFonte"'), document.fonts.load('700 16px "MarcaFonte"')])
+  .then(() => document.fonts.ready).then(montar, montar);
+</script>
+</body></html>

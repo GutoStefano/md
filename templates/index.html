@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="{{ theme }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MergeDesk</title>
+  <link rel="icon" href="/static/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+  <!-- bibliotecas de interface (static/vendor, ver LEIA-ME.txt): avisos, tour, linha do tempo -->
+  <link rel="stylesheet" href="/static/vendor/notyf.min.css?v={{ version }}" />
+  <link rel="stylesheet" href="/static/vendor/driver.css?v={{ version }}" />
+  <link rel="stylesheet" href="/static/vendor/frappe-gantt.css?v={{ version }}" />
+  <link rel="stylesheet" href="/static/style.css?v={{ version }}" />
+  <link rel="stylesheet" href="/static/dark.css?v={{ version }}" />
+</head>
+<body>
+  <div class="aurora"><span></span><span></span><span></span></div>
+  <div class="grid-overlay"></div>
+
+  <header class="topbar">
+    <div class="brandrow">
+    <div class="brand" data-goto="inicio" role="link" tabindex="0" title="Ir para o Início">
+      <svg viewBox="0 0 46 46" class="logo" aria-hidden="true">
+        <circle cx="23" cy="23" r="20.5" fill="#eef1ef" stroke="#7E939C" stroke-width="1.6"/>
+        <circle cx="23" cy="23" r="12.5" fill="none" stroke="#C4D0CE" stroke-width="1"/>
+        <line x1="2.5" y1="23" x2="43.5" y2="23" stroke="#C4D0CE" stroke-width="1"/>
+        <line x1="23" y1="2.5" x2="23" y2="43.5" stroke="#C4D0CE" stroke-width="1"/>
+        <path d="M23 23 L23 2.5 A20.5 20.5 0 0 1 41 13 Z" fill="#4C5F6B" opacity=".32"/>
+        <circle cx="33.5" cy="13.8" r="3.1" fill="#2E3A44"/>
+      </svg>
+      <div>
+        <div class="brand-name">Merge<span>Desk</span></div>
+        <div class="brand-sub">FINANCIAL&nbsp;MARKET&nbsp;INTELLIGENCE</div>
+      </div>
+    </div>
+    <button id="themeToggle" class="theme-tg" type="button" aria-label="Alternar modo noturno" title="Modo noturno">
+      <svg class="tt-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      <svg class="tt-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+    </button>
+    </div>
+    <div class="topright">
+      <button id="enginePill" class="pill" data-goto="settings" title="Status do motor">
+        <span class="dot"></span><span id="engineText">verificando…</span>
+      </button>
+      <nav class="tabs">
+        <button class="tab active" data-tab="inicio">Início</button>
+        <button class="tab" data-tab="brokers">Brokers</button>
+        <button class="tab" data-tab="pipeline">Pipeline</button>
+        <button class="tab" data-tab="analyze">Análise</button>
+        <button class="tab" data-tab="study">Estudo Setorial</button>
+        <button class="tab" data-tab="peers">Transações</button>
+        <button class="tab" data-tab="legal">Raio-X Jurídico</button>
+        <div class="tab-grp">
+          <button class="tab" data-tab="screening" data-tabs="screening investors buyers" aria-haspopup="menu">Prospecção<span class="tab-caret" data-ic="chevronDown" data-ic-size="13"></span></button>
+          <div class="tab-menu" role="menu" aria-label="Prospecção">
+            <button type="button" class="tab-mi" data-tab="screening" role="menuitem"><span class="tab-mi-ic" data-ic="building" data-ic-size="17"></span>
+              <span><b>Prospecção proprietária</b><small>Empresas-alvo na base da Receita Federal</small></span></button>
+            <button type="button" class="tab-mi" data-tab="investors" role="menuitem"><span class="tab-mi-ic" data-ic="briefcase" data-ic-size="17"></span>
+              <span><b>Prospecção de investidores</b><small>Quem investe em fundos de PE e venture</small></span></button>
+            <button type="button" class="tab-mi" data-tab="buyers" role="menuitem"><span class="tab-mi-ic" data-ic="target" data-ic-size="17"></span>
+              <span><b>Lista de compradores</b><small>Quem pode comprar uma empresa</small></span></button>
+          </div>
+        </div>
+        <button class="tab" data-tab="pedeals">Investidas PE</button>
+        <button class="tab" data-tab="history">Histórico</button>
+        <button class="tab" data-tab="settings">Config</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div id="connectBanner" class="banner hidden">
+      <span class="banner-ic" data-ic="alert" data-ic-size="16"></span>
+      <span id="connectBannerMsg">As análises do seu plano neste mês acabaram.</span>
+      <a href="#" id="bannerConnect">Ver opções <span data-ic="arrowRight" data-ic-size="14"></span></a>
+    </div>
+
+    <div id="updateBanner" class="banner update hidden">
+      <span class="banner-ic" data-ic="download" data-ic-size="16"></span>
+      <span id="updateMsg">Nova versão disponível.</span>
+      <a href="#" id="updateBtn">Atualizar agora <span data-ic="arrowRight" data-ic-size="14"></span></a>
+    </div>
+
+    <!-- INÍCIO / DASHBOARD -->
+    <section id="tab-inicio" class="panel active">
+      <div class="hm-top">
+        <h1 class="sr-only">Painel do deal-flow</h1>
+        <div class="hm-topright">
+          <div id="hmMacro" class="hm-macro"></div>
+          <div class="hm-pills" id="hmPills">
+            <button type="button" class="hm-pill" data-period="semana">Semana</button>
+            <button type="button" class="hm-pill active" data-period="mes">Mês</button>
+            <button type="button" class="hm-pill" data-period="ano">Ano</button>
+          </div>
+        </div>
+      </div>
+      <div id="homeWrap" class="hm-wrap"><div class="radar-load"><span class="radar"></span>Carregando o painel…</div></div>
+    </section>
+
+    <!-- PIPELINE DE DEALS -->
+    <section id="tab-pipeline" class="panel">
+      <div class="pp-top">
+        <div>
+          <h1 class="hero-title">Pipeline <span class="grad">de deals</span></h1>
+          <p class="pp-lead">Cada empresa analisada entra sozinha em <b>Triagem</b>. Arraste os cartões entre as etapas e abra um cartão para ver a pasta do deal.</p>
+        </div>
+        <div class="pp-tools">
+          <label class="pp-search">
+            <span data-ic="search" data-ic-size="15"></span>
+            <input type="search" id="ppSearch" placeholder="Buscar empresa, CNPJ ou setor" autocomplete="off" spellcheck="false" />
+          </label>
+          <select id="ppScope" aria-label="Quais empresas mostrar">
+            <option value="ativos">Com movimento nos últimos 90 dias</option>
+            <option value="d7">Com movimento na última semana</option>
+            <option value="d15">Com movimento nos últimos 15 dias</option>
+            <option value="todos">Todas as empresas</option>
+            <option value="meus">Sou o responsável</option>
+            <option value="parados">Parados há 21 dias ou mais</option>
+            <option value="ocultos">Ocultas do quadro</option>
+          </select>
+          <button type="button" id="ppReport" class="cta small ghost"><span data-ic="file" data-ic-size="14"></span> Relatório para investidores</button>
+          <button type="button" id="ppFees" class="cta small ghost hidden"><span data-ic="chart" data-ic-size="14"></span> Previsão de honorários</button>
+          <button type="button" id="ppNew" class="cta small"><span data-ic="building" data-ic-size="14"></span> Adicionar empresa</button>
+        </div>
+      </div>
+      <div id="ppBoard" class="pp-board"><div class="radar-load"><span class="radar"></span>Montando o pipeline…</div></div>
+    </section>
+
+    <!-- BROKERS: boutiques de M&A que mandam deals, contatos e follow-up (static/brokers.js) -->
+    <section id="tab-brokers" class="panel">
+      <div class="pp-top">
+        <div>
+          <h1 class="hero-title">Brokers <span class="grad">e boutiques</span></h1>
+          <p class="pp-lead">As boutiques de M&amp;A que mandam deals. Registre cada contato e o MergeDesk avisa quando uma delas passa <b id="bkPrazoTxt">90 dias</b> sem conversa.</p>
+        </div>
+        <div class="pp-tools">
+          <label class="pp-search">
+            <span data-ic="search" data-ic-size="15"></span>
+            <input type="search" id="bkSearch" placeholder="Buscar boutique, cidade ou contato" autocomplete="off" spellcheck="false" />
+          </label>
+          <button type="button" id="bkImport" class="cta small ghost"><span data-ic="upload" data-ic-size="14"></span> Importar planilha</button>
+          <div class="bk-ajw">
+            <button type="button" id="bkAjustes" class="cta small ghost" aria-expanded="false" aria-controls="bkAjPop"><span data-ic="settings" data-ic-size="14"></span> Ajustes</button>
+            <div id="bkAjPop" class="bk-pop hidden" role="dialog" aria-label="Ajustes dos brokers"></div>
+          </div>
+          <button type="button" id="bkNew" class="cta small"><span data-ic="building" data-ic-size="14"></span> Adicionar boutique</button>
+          <input type="file" id="bkFile" accept=".csv,.xlsx,.xlsm,text/csv" hidden />
+        </div>
+      </div>
+      <div id="bkBody"><div class="radar-load"><span class="radar"></span>Carregando os brokers…</div></div>
+    </section>
+
+    <!-- ANALYZE -->
+    <section id="tab-analyze" class="panel">
+      <h1 class="hero-title">Análise de <span class="grad">empresa-alvo</span></h1>
+      <p class="lead">Anexe o teaser / CIM / modelo financeiro do broker. O MergeDesk
+        lê tudo, pesquisa o mercado brasileiro e devolve o
+        <strong>Scorecard + PIM</strong> preenchido no template padrão.</p>
+
+      <div class="an-grid an-grid-eq">
+        <div class="an-main">
+          <div class="scr-filters an-panel">
+            <section class="scr-sec">
+              <header><span class="scr-n">1</span><div><b>Projeto</b><small>Um codinome organiza o histórico e dá nome ao arquivo</small></div></header>
+              <div class="an-proj">
+                <label class="fld an-proj-in"><input type="text" id="projectName" placeholder="Ex.: Projeto Nexus" autocomplete="off" spellcheck="false" aria-label="Nome do projeto" /></label>
+                <button type="button" id="anCodename" class="cta small ghost"><span data-ic="spark" data-ic-size="14"></span> Sugerir codinome</button>
+              </div>
+            </section>
+            <section class="scr-sec">
+              <header><span class="scr-n">2</span><div><b>Materiais da empresa</b><small>Teaser, CIM, DRE, balanço ou modelo financeiro: quanto mais material, mais completa a análise</small></div></header>
+              <div id="dropzone" class="dropzone an-dz" tabindex="0" role="button" aria-label="Adicionar arquivos">
+                <input type="file" id="fileInput" multiple
+                       accept=".pdf,.xlsx,.xlsm,.csv,.pptx,.txt,.md,.png,.jpg,.jpeg,.webp,.gif" hidden />
+                <div class="dz-glow"></div>
+                <div class="dz-inner">
+                  <div class="an-dz-ic" data-ic="upload" data-ic-size="24"></div>
+                  <div class="an-dz-txt">
+                    <div class="dz-main">Arraste os arquivos aqui ou <span class="link">clique para selecionar</span></div>
+                    <div class="an-types" title="{{ supported }}">
+                      <span class="an-ft pdf">PDF</span><span class="an-ft xls">Excel</span><span class="an-ft ppt">PowerPoint</span><span class="an-ft img">Imagens</span><span class="an-ft txt">Texto / CSV</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <ul id="fileList" class="filelist an-files"></ul>
+              <div id="anFilesSum" class="an-files-sum hidden"></div>
+            </section>
+            <section class="scr-sec an-go">
+              <div class="an-modo" id="anModo" role="radiogroup" aria-label="Tipo de análise" hidden>
+                <button type="button" data-an-modo="compra" class="on" role="radio" aria-checked="true">Scorecard de compra</button>
+                <button type="button" data-an-modo="venda" role="radio" aria-checked="false">Diagnóstico de venda</button>
+              </div>
+              <label class="an-tese" id="anTeseW" hidden><span>Tese desta análise</span>
+                <select id="anTese" aria-label="Tese desta análise"></select></label>
+              <button id="analyzeBtn" class="cta" disabled>
+                <span class="cta-label">Analisar empresa</span>
+                <span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span>
+              </button>
+              <span class="ai-cost" data-kind="analise"><span data-ic="spark" data-ic-size="14"></span><span>Usa 1 análise do plano</span></span>
+            </section>
+          </div>
+
+        </div>
+
+        <aside class="an-side">
+          <div class="an-card an-recv an-recv-sell">
+            <div class="an-card-h"><b>O que você recebe</b><span class="an-tag">.pdf</span></div>
+            <div class="an-mock" aria-hidden="true">
+              <div class="an-slide an-slide-back"><i></i><i></i><i></i></div>
+              <div class="an-slide">
+                <div class="an-sl-top"><span>Diagnóstico</span><span class="badge explore">COM AJUSTES</span></div>
+                <div class="an-sl-body">
+                  <div class="an-donut"><b>68</b><small>de 100</small></div>
+                  <ul class="an-bars">
+                    <li><span>Financeiro</span><em style="--v:80%"></em><b>8,0</b></li>
+                    <li><span>Clientes</span><em style="--v:55%"></em><b>5,5</b></li>
+                    <li><span>Governança</span><em style="--v:45%"></em><b>4,5</b></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <ol class="an-steps">
+              <li><span data-ic="file" data-ic-size="15"></span><div><b>Lê o material do cliente</b><small>Apresentação, DRE, balanço e modelo financeiro</small></div></li>
+              <li><span data-ic="eye" data-ic-size="15"></span><div><b>Olha como um comprador</b><small>Nota de prontidão e notas por bloco</small></div></li>
+              <li><span data-ic="alert" data-ic-size="15"></span><div><b>Aponta o que derruba o preço</b><small>Com como mitigar e os ajustes de EBITDA</small></div></li>
+              <li><span data-ic="check" data-ic-size="15"></span><div><b>Monta o plano de ação</b><small>Tese de venda, destaques do CIM e perguntas dos compradores</small></div></li>
+            </ol>
+          </div>
+          <div class="an-card an-recv an-recv-buy">
+            <div class="an-card-h"><b>O que você recebe</b><span class="an-tag">PDF</span></div>
+            <div class="an-mock" aria-hidden="true">
+              <div class="an-slide an-slide-back"><i></i><i></i><i></i></div>
+              <div class="an-slide">
+                <div class="an-sl-top"><span>Scorecard</span><span class="badge explore">VOCÊ DECIDE</span></div>
+                <div class="an-sl-body">
+                  <div class="an-donut"><b>16</b><small>de 20</small></div>
+                  <ul class="an-bars">
+                    <li><span>Indústria</span><em style="--v:80%"></em><b>4/5</b></li>
+                    <li><span>Financeiro</span><em style="--v:80%"></em><b>4/5</b></li>
+                    <li><span>Negócio</span><em style="--v:80%"></em><b>8/10</b></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <ol class="an-steps">
+              <li><span data-ic="file" data-ic-size="15"></span><div><b>Lê todos os arquivos</b><small>PDF, Excel, PowerPoint e imagens</small></div></li>
+              <li><span data-ic="search" data-ic-size="15"></span><div><b>Pesquisa o mercado brasileiro</b><small>Concorrentes, setor e tendências</small></div></li>
+              <li><span data-ic="check" data-ic-size="15"></span><div><b>Pontua os 20 critérios</b><small>Indústria, financeiro e negócio</small></div></li>
+              <li><span data-ic="briefcase" data-ic-size="15"></span><div><b>Monta o relatório em PDF</b><small>Tese, riscos e mercado, com a fonte de cada dado</small></div></li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+
+      <div id="runCard" class="runcard hidden">
+        <div class="run-head">
+          <div id="ring" class="ring"></div>
+          <div class="run-texts">
+            <div id="runStage" class="run-stage">Iniciando…</div>
+            <div id="runDetail" class="run-detail"></div>
+          </div>
+          <div id="runElapsed" class="run-elapsed">0s</div>
+        </div>
+        <div id="progressWrap" class="progress">
+          <div id="progressFill" class="progress-fill"></div>
+          <span id="progressPct" class="progress-pct">0%</span>
+        </div>
+        <div id="runResult" class="run-result hidden">
+          <span id="verdictBadge" class="badge"></span>
+          <span id="decisaoSlot"></span>
+          <button id="revisarBtn" type="button" class="cta small ghost rv-btn hidden" data-revisar="" title="Por que a IA marcou cada critério; ajuste com o motivo e registre a decisão"><span data-ic="clipboardCheck" data-ic-size="14"></span> Revisar Scorecard</button>
+          <span id="resultCompany" class="result-company"></span>
+          <a id="openLink" class="cta small ghost" href="#"><span data-ic="external" data-ic-size="14"></span>Abrir</a>
+          <a id="scDeal" class="cta small ghost" href="#" data-deal-file=""><span data-ic="columns" data-ic-size="14"></span> Pasta do deal</a>
+          <a id="downloadLink" class="cta small" href="#"><span data-ic="download" data-ic-size="14"></span> Salvar PDF</a>
+          <button id="copySummary" type="button" class="cta small ghost"><span data-ic="file" data-ic-size="14"></span> Copiar resumo</button>
+          <button id="qaBtn" type="button" class="cta small ghost qa-btn" data-qa="" title="Gera um Excel com as perguntas para a empresa e o assessor (usa 1 análise do plano)"><span data-ic="table" data-ic-size="14"></span> Gerar Q&amp;A</button>
+          <span class="ai-cost qa-cost" data-kind="qa"></span>
+        </div>
+        <div id="runError" class="run-error hidden"></div>
+      </div>
+
+      <div id="anRecent" class="an-card an-recent an-recent-row hidden"></div>
+    </section>
+
+    <!-- STUDY -->
+    <section id="tab-study" class="panel">
+      <h1 class="hero-title">Estudo <span class="grad">setorial</span></h1>
+      <p class="lead">Escolha um setor e o MergeDesk pesquisa o <strong>mercado brasileiro</strong> e entrega
+        um <strong>relatório PDF</strong> no padrão de consultoria, pronto para o comitê.</p>
+
+      <div class="scr-filters st-panel">
+        <section class="scr-sec">
+          <header><div><b>Setor</b><small>Digite um nicho, setor ou atividade: as sugestões vêm dos nichos curados e de todos os níveis do IBGE (setor, subsetor, atividade e atividade detalhada)</small></div></header>
+          <label class="fld st-in"><input type="text" id="sectorInput" placeholder="Ex.: Laboratórios de análises clínicas, controle de pragas, nobreaks…" autocomplete="off" spellcheck="false" /></label>
+          <div class="st-sugs"><span>Ideias:</span><div id="stSugs" class="st-sug-list"></div></div>
+          <div id="stCheck" class="st-check hidden"></div>
+        </section>
+      </div>
+
+      <div class="ai-go">
+        <button id="studyBtn" class="cta" disabled>
+          <span class="cta-label">Gerar estudo setorial</span><span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span>
+        </button>
+        <span class="ai-cost" data-kind="setor"><span data-ic="spark" data-ic-size="14"></span><span>Usa 2 análises do plano</span></span>
+      </div>
+
+      <div id="sRun" class="runcard hidden">
+        <div class="run-head">
+          <div id="sRing" class="ring"></div>
+          <div class="run-texts">
+            <div id="sStage" class="run-stage">Iniciando…</div>
+            <div id="sDetail" class="run-detail"></div>
+          </div>
+          <div id="sElapsed" class="run-elapsed">0s</div>
+        </div>
+        <div class="progress"><div id="sFill" class="progress-fill"></div><span id="sPct" class="progress-pct">0%</span></div>
+        <div id="sResult" class="run-result hidden">
+          <span class="badge explore">RELATÓRIO</span>
+          <span id="sName" class="result-company"></span>
+          <a id="sOpen" class="cta small ghost" href="#"><span data-ic="external" data-ic-size="14"></span>Abrir</a>
+          <a id="sDownload" class="cta small" href="#"><span data-ic="download" data-ic-size="14"></span> Salvar PDF</a>
+          <button id="sAttach" type="button" class="cta small ghost"><span data-ic="columns" data-ic-size="14"></span> Anexar à pasta do deal</button>
+        </div>
+        <div id="sError" class="run-error hidden"></div>
+      </div>
+      <div id="stRecent" class="st-recent hidden"></div>
+    </section>
+
+    <!-- PEERS / PRECEDENT TRANSACTIONS -->
+    <section id="tab-peers" class="panel">
+      <h1 class="hero-title">Transações <span class="grad">comparáveis</span></h1>
+      <p class="lead">Informe o <strong>CNPJ</strong> da empresa. O MergeDesk busca <strong>transações de M&amp;A</strong>
+        de empresas semelhantes e monta a tabela de <strong>múltiplos</strong> para o valuation.</p>
+
+      <div class="an-grid an-grid-eq">
+        <div class="an-main">
+          <div class="scr-filters an-panel">
+            <section class="scr-sec">
+              <header><span class="scr-n">1</span><div><b>Empresa-alvo</b><small>Pelo CNPJ, o MergeDesk consulta a Receita Federal e identifica o setor exato</small></div></header>
+              <div class="tx-id">
+                <label class="fld tx-cnpj"><span class="tx-lbl">CNPJ</span>
+                  <input type="text" id="cnpjInput" placeholder="00.000.000/0001-00" autocomplete="off" inputmode="numeric" maxlength="18" />
+                </label>
+                <label class="fld tx-name"><span class="tx-lbl">Nome da empresa <span class="muted">· opcional, ajuda se o CNPJ não for encontrado</span></span>
+                  <input type="text" id="cnpjName" placeholder="Ex.: Padrão Indústria Ltda" autocomplete="off" />
+                </label>
+              </div>
+              <div id="cnpjRfb" class="rfb-card hidden"></div>
+            </section>
+            <section class="scr-sec">
+              <header><span class="scr-n">2</span><div><b>Números do alvo <span class="tx-opt">opcional</span></b><small>Com eles, o relatório calcula o valor da empresa pela mediana dos múltiplos encontrados</small></div></header>
+              <div class="tx-nums">
+                <label class="fld tx-money"><span class="tx-lbl">Receita anual</span>
+                  <span class="tx-in"><i>R$</i><input type="text" id="tgtRevenue" placeholder="50.000.000" autocomplete="off" inputmode="numeric" /></span>
+                  <small id="tgtRevenueHint" class="tx-hint"></small>
+                </label>
+                <label class="fld tx-money"><span class="tx-lbl">EBITDA anual</span>
+                  <span class="tx-in"><i>R$</i><input type="text" id="tgtEbitda" placeholder="10.000.000" autocomplete="off" inputmode="numeric" /></span>
+                  <small id="tgtEbitdaHint" class="tx-hint"></small>
+                </label>
+              </div>
+              <div id="txMargin" class="tx-margin hidden"></div>
+            </section>
+            <section class="scr-sec an-go">
+              <button id="peersBtn" class="cta" disabled>
+                <span class="cta-label">Buscar transações comparáveis</span><span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span>
+              </button>
+              <span class="ai-cost" data-kind="transacoes"><span data-ic="spark" data-ic-size="14"></span><span>Usa 1 análise do plano</span></span>
+            </section>
+          </div>
+
+        </div>
+
+        <aside class="an-side">
+          <div class="an-card an-recv">
+            <div class="an-card-h"><b>O que você recebe</b><span class="an-tag">.pdf</span></div>
+            <div class="tx-mock" aria-hidden="true">
+              <div class="tx-mk-pills"><span><small>Mediana EV/EBITDA</small><b>7,2x</b></span><span><small>Mediana EV/Receita</small><b>1,3x</b></span></div>
+              <table>
+                <thead><tr><th>Alvo · comprador</th><th>Ano</th><th>EV/EBITDA</th></tr></thead>
+                <tbody>
+                  <tr><td><i style="width:74%"></i></td><td>2025</td><td>6,8x</td></tr>
+                  <tr><td><i style="width:58%"></i></td><td>2024</td><td>7,6x</td></tr>
+                  <tr><td><i style="width:66%"></i></td><td>2023</td><td>8,1x</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ol class="an-steps">
+              <li><span data-ic="search" data-ic-size="15"></span><div><b>Identifica o setor exato</b><small>Pelo CNAE e pelos dados da Receita</small></div></li>
+              <li><span data-ic="refresh" data-ic-size="15"></span><div><b>Busca transações de M&amp;A</b><small>Brasil primeiro; exterior se faltar</small></div></li>
+              <li><span data-ic="table" data-ic-size="15"></span><div><b>Monta a tabela de múltiplos</b><small>EV/Receita e EV/EBITDA, com fontes</small></div></li>
+              <li><span data-ic="chart" data-ic-size="15"></span><div><b>Calcula o valor implícito</b><small>Mediana × receita ou EBITDA do alvo</small></div></li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+
+      <div id="pRun" class="runcard hidden">
+        <div class="run-head">
+          <div id="pRing" class="ring"></div>
+          <div class="run-texts">
+            <div id="pStage" class="run-stage">Iniciando…</div>
+            <div id="pDetail" class="run-detail"></div>
+          </div>
+          <div id="pElapsed" class="run-elapsed">0s</div>
+        </div>
+        <div class="progress"><div id="pFill" class="progress-fill"></div><span id="pPct" class="progress-pct">0%</span></div>
+        <div id="pResult" class="run-result hidden">
+          <span class="badge setor">TRANSAÇÕES</span>
+          <span id="pName" class="result-company"></span>
+          <a id="pSeeTable" class="cta small seetable hidden" href="#"><span data-ic="table" data-ic-size="14"></span> Ver tabela</a>
+          <a id="pOpen" class="cta small ghost" href="#"><span data-ic="external" data-ic-size="14"></span>Abrir relatório</a>
+          <a id="pDeal" class="cta small ghost" href="#" data-deal-file=""><span data-ic="columns" data-ic-size="14"></span> Pasta do deal</a>
+          <a id="pDownload" class="cta small" href="#"><span data-ic="download" data-ic-size="14"></span> Salvar PDF</a>
+        </div>
+        <div id="pError" class="run-error hidden"></div>
+      </div>
+
+      <div id="pTable" class="txwrap hidden"></div>
+      <div id="txRecent" class="an-card an-recent an-recent-row hidden"></div>
+    </section>
+
+    <!-- RAIO-X JURÍDICO / LEGAL DD -->
+    <section id="tab-legal" class="panel">
+      <h1 class="hero-title">Raio-X <span class="grad">Jurídico</span></h1>
+      <p class="lead">Informe o <strong>CNPJ</strong> e escolha: a <strong>checagem rápida</strong>
+        (grátis, na hora) ou o <strong>Raio-X completo</strong>, que varre os passivos da empresa
+        <strong>e dos sócios</strong> e revela o que pode <strong>matar o deal</strong>, com fonte em cada achado.</p>
+
+      <div class="scr-filters lg-panel">
+        <section class="scr-sec">
+          <header><span class="scr-n">1</span><div><b>Empresa</b><small>O mesmo CNPJ serve para as duas checagens abaixo</small></div></header>
+          <div class="lg-ids">
+            <label class="fld"><span>CNPJ da empresa-alvo</span>
+              <input type="text" id="lgCnpj" placeholder="00.000.000/0001-00" autocomplete="off" inputmode="numeric" /></label>
+            <label class="fld"><span>Nome da empresa <span class="muted">· opcional, ajuda na identificação</span></span>
+              <input type="text" id="lgName" placeholder="Ex.: Padrão Indústria Ltda" autocomplete="off" /></label>
+          </div>
+          <div id="lgRfb" class="rfb-card hidden"></div>
+        </section>
+        <section class="scr-sec">
+          <header><span class="scr-n">2</span><div><b>Escolha a checagem</b><small>Comece pela rápida para triar; rode o Raio-X completo quando o deal avançar</small></div></header>
+          <div class="lg-modes">
+            <div class="lg-mode">
+              <div class="lg-mode-h"><b>Checagem rápida</b><span class="lg-tags"><em>grátis</em><em>instantânea</em></span></div>
+              <p>Consulta as bases oficiais do governo e mostra na hora:</p>
+              <ul><li>Sanções e certidões (CEIS, CNEP, TCU e improbidade no CNJ)</li><li>Dívida ativa da União (PGFN)</li>
+                <li>Infrações ambientais e embargos (IBAMA)</li><li>Trabalho escravo (cadastro do MTE)</li>
+                <li>Contratos com o governo e sócios politicamente expostos (PEP)</li></ul>
+              <label class="fld"><span>Receita anual estimada <span class="muted">· opcional, calcula a dependência de contratos públicos</span></span>
+                <input type="text" id="gcReceita" placeholder="Ex.: 35.000.000" autocomplete="off" inputmode="numeric" /></label>
+              <div class="ai-go">
+                <button id="gcBtn" type="button" class="cta ghost"><span data-ic="search" data-ic-size="15"></span> Checar agora</button>
+                <span class="ai-cost" data-kind="free"><span data-ic="spark" data-ic-size="14"></span><span>Não usa análises do plano</span></span>
+              </div>
+            </div>
+            <div class="lg-mode full">
+              <div class="lg-mode-h"><b>Raio-X Jurídico completo</b><span class="lg-tags"><em>alguns minutos</em></span></div>
+              <p>Varre a empresa <b>e os sócios</b> com fonte em cada achado:</p>
+              <ul><li>Fiscal, trabalhista e previdenciário</li><li>Cível, recuperação judicial e protestos</li><li>Ambiental, sanções, criminal e reputação</li></ul>
+              <div id="lgConnectBanner" class="banner hidden">
+                <span class="banner-ic" data-ic="alert" data-ic-size="16"></span>
+                <span>As análises do seu plano neste mês acabaram.</span>
+                <a href="#" data-goto="settings">Ver opções <span data-ic="arrowRight" data-ic-size="14"></span></a>
+              </div>
+              <div class="lg-spacer"></div>
+              <div class="ai-go">
+                <button id="lgBtn" class="cta" disabled>
+                  <span class="cta-label">Rodar Raio-X Jurídico</span><span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span>
+                </button>
+                <span class="ai-cost" data-kind="raiox"><span data-ic="spark" data-ic-size="14"></span><span>Usa 1 análise do plano</span></span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div id="gcResult" class="gc-result card hidden"></div>
+
+      <div id="lgRun" class="runcard hidden">
+        <div class="run-head">
+          <div id="lgRing" class="ring"></div>
+          <div class="run-texts">
+            <div id="lgStage" class="run-stage">Iniciando…</div>
+            <div id="lgDetail" class="run-detail"></div>
+          </div>
+          <div id="lgElapsed" class="run-elapsed">0s</div>
+        </div>
+        <div class="progress"><div id="lgFill" class="progress-fill"></div><span id="lgPct" class="progress-pct">0%</span></div>
+        <div id="lgResult" class="run-result hidden">
+          <span id="lgVerdict" class="badge"></span>
+          <span id="lgName2" class="result-company"></span>
+          <a id="lgSee" class="cta small seetable hidden" href="#"><span data-ic="table" data-ic-size="14"></span> Ver achados</a>
+          <a id="lgOpen" class="cta small ghost" href="#"><span data-ic="external" data-ic-size="14"></span>Abrir relatório</a>
+          <a id="lgDeal" class="cta small ghost" href="#" data-deal-file=""><span data-ic="columns" data-ic-size="14"></span> Pasta do deal</a>
+          <a id="lgDownload" class="cta small" href="#"><span data-ic="download" data-ic-size="14"></span> Salvar PDF</a>
+        </div>
+        <div id="lgError" class="run-error hidden"></div>
+      </div>
+      <div id="lgTable" class="txwrap hidden"></div>
+    </section>
+
+    <!-- SCREENING / PROSPECÇÃO -->
+    <section id="tab-screening" class="panel">
+      <h1 class="hero-title">Prospecção <span class="grad">proprietária</span></h1>
+      <p class="lead">Encontre empresas na base da <strong>Receita Federal</strong> com os critérios da
+        sua tese. O resultado sai num <strong>Excel</strong> (aprovadas, a avaliar e excluídas, com o funil)
+        e as aprovadas podem ir direto para o <strong>pipeline</strong>.</p>
+
+      <div class="scr-modo" role="tablist" aria-label="Etapa da prospecção">
+        <button type="button" class="scr-modo-b on" data-modo="busca" role="tab" aria-selected="true"><span class="scr-modo-ic" data-ic="search" data-ic-size="18"></span>
+          <span><b>Buscar empresas</b><small>Escreva o setor com as suas palavras e encontre as empresas que fazem exatamente isso, ou busque por CNAE</small></span></button>
+        <button type="button" class="scr-modo-b" data-modo="lista" role="tab" aria-selected="false"><span class="scr-modo-ic" data-ic="clipboardCheck" data-ic-size="18"></span>
+          <span><b>Lista de trabalho</b><small>Status, responsável, retorno e meta da semana das empresas que você escolheu</small><em class="scr-modo-n hidden" id="plModoN"></em></span></button>
+      </div>
+
+      <div id="scrSub" class="scr-sub" role="tablist" aria-label="Como buscar">
+        <button type="button" class="scr-sub-b on" data-sub="busca" role="tab" aria-selected="true"><span data-ic="search" data-ic-size="15"></span> Buscar empresas</button>
+        <button type="button" class="scr-sub-b" data-sub="nichos" role="tab" aria-selected="false"><span data-ic="target" data-ic-size="15"></span> Explorador de nichos</button>
+      </div>
+
+      <div id="scrBaseBanner" class="banner hidden"></div>
+      <div id="nxView" class="nx hidden"></div>
+      <div id="plView" class="pl hidden"></div>
+      <div id="scrBusca">
+
+      <div class="scr-tese" id="scrTeseW">
+        <label for="scrTese">Tese</label>
+        <select id="scrTese" aria-label="Tese desta prospecção"></select>
+        <span class="scr-tese-info" id="scrTeseInfo"></span>
+        <button type="button" class="lic-link" id="scrTeseSalvar" title="Guarda na tese os filtros de “Buscar por CNAE e filtros da tese”">Salvar os filtros atuais nesta tese</button>
+      </div>
+
+      <div class="peer-box">
+        <div class="peer-grid">
+          <label class="peer-fld">
+            <span class="peer-lbl">Setor ou subsetor</span>
+            <input id="peerSetor" type="text" maxlength="300" autocomplete="off" spellcheck="false"
+              placeholder="Ex.: squad as a service, aluguel de equipes de tecnologia" />
+          </label>
+          <label class="peer-fld">
+            <span class="peer-lbl">Uma empresa desse setor <em>opcional</em></span>
+            <input id="peerExemplo" type="text" maxlength="120" autocomplete="off" spellcheck="false"
+              placeholder="Ex.: FCamara (nome ou CNPJ)" />
+          </label>
+        </div>
+        <p class="peer-help">Escreva com as suas palavras. A IA lista as empresas que fazem exatamente isso e o app acha cada uma
+          na base da Receita Federal. Uma empresa de exemplo deixa a lista mais precisa.</p>
+        <div class="ai-go">
+          <button id="peerBtn" class="cta"><span class="cta-label">Buscar empresas do setor</span><span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span></button>
+          <span class="ai-cost" data-kind="nicho"><span data-ic="spark" data-ic-size="14"></span><span>Usa 1 análise do plano</span></span>
+        </div>
+        <div id="peerBusy" class="radar-load hidden"><span class="radar"></span><span>Listando as empresas do setor…</span></div>
+        <div id="peerError" class="run-error hidden"></div>
+        <div id="peerInfo" class="peer-info hidden"></div>
+      </div>
+
+      <details id="scrAlt" class="scr-alt">
+        <summary><span data-ic="table" data-ic-size="15"></span><b>Buscar por CNAE e filtros da tese</b><small>Sem IA: escolha os CNAEs, a região e o perfil da empresa</small></summary>
+        <div id="scrFilters" class="scr-filters"></div>
+        <div class="ai-go">
+          <button id="scrBtn" class="cta" disabled>
+            <span class="cta-label">Filtrar empresas</span><span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span>
+          </button>
+          <span class="ai-cost" data-kind="free"><span data-ic="spark" data-ic-size="14"></span><span>Não usa análises do plano</span></span>
+        </div>
+      </details>
+
+      <div id="scrRun" class="runcard hidden">
+        <div id="scrResult" class="scr-result hidden">
+          <div id="scrCounts" class="scr-counts"></div>
+          <div id="scrFunnel" class="scr-funnel"></div>
+          <div id="scrRais" class="scr-rais hidden"></div>
+          <div class="row">
+            <a id="scrOpen" class="cta small ghost" href="#"><span data-ic="external" data-ic-size="14"></span>Abrir Excel</a>
+            <a id="scrDownload" class="cta small" href="#"><span data-ic="download" data-ic-size="14"></span> Salvar Excel</a>
+            <button id="scrEnrichBtn" class="cta small hidden"><span data-ic="search" data-ic-size="14"></span> Enriquecer aprovadas</button>
+            <span id="scrEnrichCost" class="ai-cost hidden" data-kind="enrich"><span data-ic="spark" data-ic-size="14"></span><span>Usa 3 análises do plano</span></span>
+          </div>
+          <div id="scrPipe" class="scr-pipe hidden"></div>
+        </div>
+        <div id="scrBusy" class="radar-load hidden"><span class="radar"></span>Filtrando as empresas na base…</div>
+        <div id="scrError" class="run-error hidden"></div>
+      </div>
+      <!-- citadas pela IA e não achadas: vêm junto com a lista final e embaixo dela, para ninguém achar que são o resultado -->
+      <div id="peerForaBox" class="peer-fora-box hidden"></div>
+
+      <div id="enrRun" class="runcard hidden">
+        <div class="run-head">
+          <div id="enrRing" class="ring"></div>
+          <div class="run-texts">
+            <div id="enrStage" class="run-stage">Enriquecendo…</div>
+            <div id="enrDetail" class="run-detail"></div>
+          </div>
+          <div id="enrElapsed" class="run-elapsed">0s</div>
+        </div>
+        <div id="enrResult" class="run-result hidden">
+          <span class="badge setor">ENRIQUECIDO</span>
+          <a id="enrOpen" class="cta small ghost" href="#"><span data-ic="external" data-ic-size="14"></span>Abrir Excel</a>
+          <a id="enrDownload" class="cta small" href="#"><span data-ic="download" data-ic-size="14"></span> Salvar Excel</a>
+        </div>
+        <div id="enrError" class="run-error hidden"></div>
+      </div>
+      <div id="enrTable" class="txwrap hidden"></div>
+      </div><!-- /scrBusca -->
+    </section>
+
+    <!-- PROSPECÇÃO DE INVESTIDORES -->
+    <section id="tab-investors" class="panel">
+      <h1 class="hero-title">Prospecção de investidores</h1>
+      <p class="lead">Encontre quem investe em <strong>fundos de private equity e venture</strong> no Brasil: family offices,
+        bancos, gestoras e fundos de pensão, com o <strong>histórico de setores</strong>, o tamanho do cheque e a atividade recente.</p>
+
+      <div id="ivBase" class="iv-base"></div>
+
+      <div class="iv-lens" role="tablist">
+        <button type="button" class="iv-lens-b on" data-lens="lps" role="tab"><span class="iv-lens-ic" data-ic="user" data-ic-size="18"></span>
+          <span><b>Investidores (LPs)</b><small>Quem coloca dinheiro em fundos de PE: possíveis investidores do seu fundo ou deal</small></span></button>
+        <button type="button" class="iv-lens-b" data-lens="gps" role="tab"><span class="iv-lens-ic" data-ic="building" data-ic-size="18"></span>
+          <span><b>Gestoras de PE</b><small>Quem levanta fundos de PE: co-investidores, parceiros e compradores</small></span></button>
+      </div>
+
+      <div class="scr-filters iv-filters">
+        <section class="scr-sec">
+          <header><span class="scr-n">1</span><div><b>Setor de interesse</b><small>Histórico de investimento no setor, pelo nome e tipo de cada fundo de PE</small></div></header>
+          <div id="ivSectors" class="iv-chips"></div>
+          <label class="iv-sectxt"><span data-ic="search" data-ic-size="15"></span>
+            <input type="text" id="ivSecTxt" placeholder="Ou escreva o setor: saneamento, pet, frigorífico… (separe por vírgula)" autocomplete="off" spellcheck="false" /></label>
+          <label class="iv-sw"><input type="checkbox" id="ivFocus" /><span class="iv-sw-ui"></span><span>Só quem tem o setor como foco <em>(30% ou mais)</em></span></label>
+        </section>
+        <section class="scr-sec">
+          <header><span class="scr-n">2</span><div><b>Estratégia</b><small>Que tipo de fundo de PE ele costuma apoiar</small></div></header>
+          <div id="ivStrats" class="iv-chips"></div>
+          <label class="iv-sw"><input type="checkbox" id="ivEquity" checked /><span class="iv-sw-ui"></span><span>Só participação em empresas <em>(deixa de fora Fiagro de crédito e de terras)</em></span></label>
+        </section>
+        <section class="scr-sec">
+          <header><span class="scr-n">3</span><div><b>Tamanho <span class="tx-opt">opcional</span></b><small id="ivSizeHint">Quanto aplica hoje em fundos de PE, em R$ milhões. Em branco, não filtra por tamanho</small></div></header>
+          <div class="iv-grid">
+            <div class="fld"><span class="tx-lbl" id="ivTotLbl">Total em fundos de PE (R$ mi)</span>
+              <span class="iv-range"><span class="tx-in"><i>R$</i><input id="ivMinTot" inputmode="decimal" placeholder="Sem mínimo" /></span><b>a</b>
+                <span class="tx-in"><i>R$</i><input id="ivMaxTot" inputmode="decimal" placeholder="Sem máximo" /></span></span></div>
+            <label class="fld iv-only-lps"><span class="tx-lbl">Ticket médio por fundo, mínimo (R$ mi)</span>
+              <span class="tx-in"><i>R$</i><input id="ivMinTicket" inputmode="decimal" placeholder="Qualquer valor" /></span></label>
+            <label class="fld"><span class="tx-lbl" id="ivFundsLbl">Mínimo de fundos de PE na carteira</span>
+              <input id="ivMinFunds" inputmode="numeric" placeholder="Qualquer quantidade" /></label>
+          </div>
+        </section>
+        <section class="scr-sec">
+          <header><span class="scr-n">4</span><div><b>Perfil e atividade</b><small id="ivPerfHint">Tipo de investidor e se ele está investindo agora</small></div></header>
+          <div class="iv-only-lps">
+            <div id="ivPerfis" class="iv-chips iv-single"></div>
+            <div class="iv-sws">
+              <label class="iv-sw"><input type="checkbox" id="ivRecent" /><span class="iv-sw-ui"></span><span>Entrou em fundo de PE novo <em>nos últimos 12 meses</em></span></label>
+              <label class="iv-sw"><input type="checkbox" id="ivEmerging" /><span class="iv-sw-ui"></span><span>Já apoiou gestora estreante <em>(até 2 fundos)</em></span></label>
+              <label class="iv-sw"><input type="checkbox" id="ivHist" checked /><span class="iv-sw-ui"></span><span>Considerar o histórico de 3 anos <em>(não só a carteira de hoje)</em></span></label>
+              <label class="iv-sw"><input type="checkbox" id="ivOwn" /><span class="iv-sw-ui"></span><span>Contar fundos da própria gestora <em>(fundos de fundos internos)</em></span></label>
+            </div>
+          </div>
+          <div class="iv-only-gps hidden">
+            <div class="tx-lbl iv-sub">Tem entre os cotistas</div>
+            <div id="ivCotistas" class="iv-chips"></div>
+            <div class="iv-grid iv-grid2">
+              <label class="fld"><span class="tx-lbl">Lançou fundo desde</span><input id="ivSince" inputmode="numeric" placeholder="Ex.: 2022" /></label>
+              <label class="fld"><span class="tx-lbl">Mínimo de cotistas, somando os fundos</span><input id="ivMinCot" inputmode="numeric" placeholder="Ex.: 10" /></label>
+            </div>
+          </div>
+          <label class="fld iv-q"><span class="tx-lbl">Buscar pelo nome</span><input id="ivQ" placeholder="Ex.: Turim, Pátria, Kinea" autocomplete="off" spellcheck="false" /></label>
+        </section>
+        <section class="scr-sec iv-foot"><button type="button" id="ivReset" class="lic-link">Limpar filtros</button></section>
+      </div>
+
+      <div class="ai-go">
+        <button id="ivBtn" class="cta"><span class="cta-label">Buscar investidores</span><span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span></button>
+        <span class="ai-cost" data-kind="free"><span data-ic="spark" data-ic-size="14"></span><span>Não usa análises do plano</span></span>
+      </div>
+
+      <div id="ivResult" class="iv-result hidden"></div>
+    </section>
+
+    <section id="tab-buyers" class="panel">
+      <h1 class="hero-title">Lista de compradores</h1>
+      <p class="lead">Para quem vender: encontre <strong>compradores estratégicos</strong>, <strong>grupos que já consolidam o setor</strong>
+        e <strong>fundos de PE</strong> para uma empresa, com a nota e o motivo de cada sugestão. Para mandatos de venda, saída de investimento e teses de consolidação.</p>
+
+      <div id="byBase" class="iv-base"></div>
+
+      <div class="scr-filters by-filters">
+        <section class="scr-sec">
+          <header><span class="scr-n">1</span><div><b>Empresa à venda</b><small>Pelo CNPJ o app lê a atividade, o porte e onde a empresa está</small></div></header>
+          <div class="pe-seg by-mode" role="group" aria-label="Como informar a empresa">
+            <button type="button" data-mode="cnpj" class="on">Pelo CNPJ</button>
+            <button type="button" data-mode="setor">Só pelo setor <small>(mandato confidencial)</small></button>
+          </div>
+          <div class="by-cnpj-row" id="byCnpjRow">
+            <label class="fld"><span class="tx-lbl">CNPJ da empresa à venda</span>
+              <input id="byCnpj" inputmode="numeric" placeholder="00.000.000/0001-00" autocomplete="off" /></label>
+            <button type="button" id="byRead" class="cta small ghost">Ler empresa</button>
+          </div>
+          <div id="byTarget" class="by-target hidden"></div>
+        </section>
+        <section class="scr-sec">
+          <header><span class="scr-n">2</span><div><b>Atividade e encaixe</b><small>Quais atividades contam como o mesmo negócio e que tipo de comprador entra</small></div></header>
+          <div class="tx-lbl iv-sub">Atividades do negócio (CNAE)</div>
+          <div class="by-cnaes"><div id="byCore" class="iv-chips"></div>
+            <div class="fld by-ac"><input id="byCnaeIn" placeholder="Adicionar CNAE: código ou atividade (ex.: limpeza, 8121-4/00)" autocomplete="off" spellcheck="false" />
+              <div id="byCnaeList" class="by-ac-list hidden"></div></div></div>
+          <div id="byCompWrap" class="by-comp hidden"><div class="tx-lbl iv-sub">Outras atividades da empresa <span class="tx-opt">opcional</span>
+            <small class="iv-muted">todas já entram na comparação; marque as que melhor descrevem o negócio para dar mais peso a elas</small></div><div id="byComp" class="iv-chips"></div></div>
+          <div class="tx-lbl iv-sub by-gap">Tipos de comprador estratégico</div>
+          <div id="byFits" class="iv-chips"></div>
+        </section>
+        <section class="scr-sec">
+          <header><span class="scr-n">3</span><div><b>Perfil do comprador</b><small>Quem tem tamanho e presença para comprar</small></div></header>
+          <div class="tx-lbl iv-sub">Onde o comprador precisa estar <small class="iv-muted">vazio = qualquer UF da base</small></div>
+          <div id="byUfs" class="iv-chips"></div>
+          <div class="iv-sws by-sws">
+            <label class="iv-sw"><input type="checkbox" id="byBigger" checked /><span class="iv-sw-ui"></span><span>Só quem é maior que a empresa à venda <em>(capital ou estabelecimentos)</em></span></label>
+            <label class="iv-sw"><input type="checkbox" id="byOnlyBig" checked /><span class="iv-sw-ui"></span><span>Só porte "Demais" <em>(fora do Simples)</em></span></label>
+            <label class="iv-sw"><input type="checkbox" id="byExclGroup" checked /><span class="iv-sw-ui"></span><span>Excluir empresas do mesmo grupo <em>(mesmo sócio PJ)</em></span></label>
+          </div>
+          <div class="iv-grid by-grid">
+            <label class="fld"><span class="tx-lbl">Mínimo de estabelecimentos</span><input id="byMinEstab" inputmode="numeric" placeholder="Qualquer" /></label>
+            <label class="fld"><span class="tx-lbl">Capital social mínimo (R$ mi)</span><span class="tx-in"><i>R$</i><input id="byMinCap" inputmode="decimal" placeholder="Qualquer" /></span></label>
+            <label class="fld"><span class="tx-lbl">Buscar pelo nome</span><input id="byQ" placeholder="Ex.: facilities, educação" autocomplete="off" spellcheck="false" /></label>
+          </div>
+        </section>
+      </div>
+
+      <div class="ai-go">
+        <button id="byBtn" class="cta"><span class="cta-label">Encontrar compradores</span><span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span></button>
+        <span class="ai-cost" data-kind="free"><span data-ic="spark" data-ic-size="14"></span><span>Não usa análises do plano</span></span>
+      </div>
+
+      <div id="byResult" class="iv-result hidden"></div>
+    </section>
+
+    <!-- PE DEALS DISCOVERY -->
+    <section id="tab-pedeals" class="panel">
+      <h1 class="hero-title">Investidas <span class="grad">PE</span></h1>
+      <p class="lead">Consulte as investidas de <strong>todos os fundos de uma vez</strong> na base do MergeDesk, ou escolha
+        até 8 fundos para a <strong>pesquisa com IA</strong>. Ela mostra <strong>como cada fundo conduziu a tese</strong> num setor:
+        como comprou a plataforma, com quais estratégias fez a empresa crescer (aquisições, novas regiões, novos produtos, gestão)
+        e como saiu. Use esses casos como base para a <strong>tese que você quer montar</strong>. O Excel traz a fonte de cada
+        linha (estimativas em âmbar).</p>
+
+      <div id="peModo" class="pe-seg pe-modo" role="tablist" aria-label="Como consultar">
+        <button type="button" data-modo="base" class="on" role="tab" aria-selected="true">Base de investidas <small>todos os fundos · sem usar análises</small></button>
+        <button type="button" data-modo="ia" role="tab" aria-selected="false">Pesquisa com IA <small>teses de até 8 fundos</small></button>
+      </div>
+
+      <div id="pbPane">
+        <div class="pe-controls scr-filters">
+          <section class="scr-sec">
+            <header><span class="scr-n">1</span><div><b>O que procurar</b><small id="pbInfo">Carregando a base…</small></div></header>
+            <div class="pe-pick">
+              <div class="pe-bar">
+                <label class="pp-search pe-q"><span data-ic="search" data-ic-size="15"></span>
+                  <input type="search" id="pbQ" placeholder="Empresa, nicho ou fundo (ex.: laboratório, software para clínicas, KKR)" autocomplete="off" spellcheck="false" /></label>
+                <div id="pbTipo" class="pe-seg" role="group" aria-label="Tipo de fundo">
+                  <button type="button" data-v="" class="on">Todos</button>
+                  <button type="button" data-v="PE">PE</button>
+                  <button type="button" data-v="Search Fund">Search Funds</button>
+                </div>
+              </div>
+              <div class="pe-bar">
+                <div id="pbRegs" class="pe-seg pe-regs" role="group" aria-label="Região"></div>
+                <div id="pbStatus" class="pe-seg" role="group" aria-label="Situação">
+                  <button type="button" data-v="" class="on">Todas</button>
+                  <button type="button" data-v="ativo">No portfólio</button>
+                  <button type="button" data-v="exit">Vendidas</button>
+                  <button type="button" data-v="ipo">IPO</button>
+                </div>
+                <label class="pb-chk"><input type="checkbox" id="pbFonte" /> só com fonte</label>
+              </div>
+            </div>
+          </section>
+          <section class="scr-sec">
+            <header><span class="scr-n">2</span><div><b>Setores</b><small>Opcional: sem setor, a busca olha todos</small></div></header>
+            <div id="pbSetores" class="pe-secs"></div>
+          </section>
+        </div>
+        <div class="ai-go pb-go">
+          <span id="pbCount" class="pb-count"></span>
+          <button id="pbExcel" type="button" class="cta small" disabled><span data-ic="download" data-ic-size="14"></span> Baixar Excel</button>
+          <button id="pbIa" type="button" class="cta small ghost" disabled title="Leva os fundos com mais investidas no resultado para a pesquisa com IA">Ver como estes fundos fizeram (IA)</button>
+          <span class="ai-cost" data-kind="free"><span data-ic="spark" data-ic-size="14"></span><span>Não usa análises do plano</span></span>
+        </div>
+        <div id="pbTeses" class="pe-teses hidden"></div>
+        <div id="pbTable" class="txwrap hidden"></div>
+      </div>
+
+      <div id="peIaPane" class="hidden">
+      <div id="peConnectBanner" class="banner hidden">
+        <span class="banner-ic" data-ic="alert" data-ic-size="16"></span>
+        <span>As análises do seu plano neste mês acabaram.</span>
+        <a href="#" data-goto="settings">Ver opções <span data-ic="arrowRight" data-ic-size="14"></span></a>
+      </div>
+
+      <div class="pe-controls scr-filters">
+        <section class="scr-sec">
+          <header><span class="scr-n">1</span><div><b>Fundos</b><small>Escolha até <span class="pe-max">8</span> fundos por pesquisa.</small></div></header>
+          <div class="pe-work">
+            <div class="pe-pick">
+              <div class="pe-bar">
+                <label class="pp-search pe-q"><span data-ic="search" data-ic-size="15"></span>
+                  <input type="search" id="peSearch" placeholder="Buscar fundo" autocomplete="off" spellcheck="false" /></label>
+                <div id="peTypes" class="pe-seg" role="group" aria-label="Tipo de fundo">
+                  <button type="button" data-type="" class="on">Todos</button>
+                  <button type="button" data-type="PE">PE</button>
+                  <button type="button" data-type="Search Fund">Search Funds</button>
+                </div>
+                <button type="button" id="peAll" class="cta small ghost">Selecionar todos</button>
+              </div>
+              <div id="peRegions" class="pe-seg pe-regs" role="group" aria-label="Região"></div>
+              <div id="peCatalog" class="pe-catalog"></div>
+            </div>
+            <aside class="pe-tray">
+              <div class="pe-tray-h"><b>Selecionados</b><span id="peCount">0 de 8</span></div>
+              <div class="pe-meter"><i id="peMeter"></i></div>
+              <div id="peChosen" class="pe-chosen"></div>
+              <label class="pe-add"><span>Fundo fora da lista</span>
+                <span class="pe-add-row"><input type="text" id="peCustomIn" placeholder="Ex.: Fundo XYZ" autocomplete="off" />
+                <button type="button" id="peCustomAdd" class="cta small ghost">Adicionar</button></span></label>
+              <button id="peClear" type="button" class="lic-link">limpar seleção</button>
+            </aside>
+          </div>
+        </section>
+        <section class="scr-sec">
+          <header><span class="scr-n">2</span><div><b>Setores</b><small>Opcional: sem setor, a pesquisa traz todos os deals dos fundos</small></div></header>
+          <div id="peSectorSug" class="pe-secs"></div>
+          <div class="pe-add-row pe-sec-add"><span class="pe-sec-in"><input type="text" id="peSectorIn" placeholder="Outro setor: comece a digitar (ex.: laboratórios, agro, educação)" autocomplete="off" spellcheck="false" /></span>
+            <button type="button" id="peSectorAdd" class="cta small ghost">Adicionar setor</button></div>
+        </section>
+      </div>
+
+      <div class="ai-go">
+        <button id="peBtn" class="cta" disabled>
+          <span class="cta-label">Descobrir deals</span><span class="cta-arrow" data-ic="arrowRight" data-ic-size="15"></span>
+        </button>
+        <span class="ai-cost" data-kind="pedeals"><span data-ic="spark" data-ic-size="14"></span><span>Usa 2 análises do plano</span></span>
+      </div>
+      <div id="peHint" class="muted" style="margin-top:6px"></div>
+
+      <div id="peRun" class="runcard hidden">
+        <div class="run-head">
+          <div id="peRing" class="ring"></div>
+          <div class="run-texts">
+            <div id="peStage" class="run-stage">Iniciando…</div>
+            <div id="peDetail" class="run-detail"></div>
+          </div>
+          <div id="peElapsed" class="run-elapsed">0s</div>
+        </div>
+        <div class="progress"><div id="peFill" class="progress-fill"></div><span id="pePct" class="progress-pct">0%</span></div>
+        <div id="peResult" class="run-result hidden">
+          <span class="badge setor">DEALS</span>
+          <span id="peName" class="result-company"></span>
+          <a id="peOpen" class="cta small ghost" href="#"><span data-ic="external" data-ic-size="14"></span>Abrir Excel</a>
+          <a id="peDownload" class="cta small" href="#"><span data-ic="download" data-ic-size="14"></span> Salvar Excel</a>
+          <a id="pePdf" class="cta small ghost hidden" href="#"><span data-ic="file" data-ic-size="14"></span>Abrir relatório (PDF)</a>
+        </div>
+        <div id="peError" class="run-error hidden"></div>
+      </div>
+      <div id="peTeses" class="pe-teses hidden"></div>
+      <div id="peTable" class="txwrap hidden"></div>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section id="tab-history" class="panel">
+      <h1 class="hero-title">Histórico</h1>
+      <p class="lead">Análises, estudos e transações da <strong>equipe</strong> (e deste PC).</p>
+      <div id="histFilter" class="histfilter">
+        <button class="hf active" data-filter="all">Todos</button>
+        <button class="hf" data-filter="scorecard">Análise de empresas</button>
+        <button class="hf" data-filter="setor">Estudos setoriais</button>
+        <button class="hf" data-filter="transacoes">Transações</button>
+        <button class="hf" data-filter="raiox">Raio-X Jurídico</button>
+        <button class="hf" data-filter="prospeccao">Prospecção</button>
+        <button class="hf" data-filter="pedeals">Investidas PE</button>
+        <button class="hf" data-filter="compradores">Compradores</button>
+        <button class="hf" data-filter="diagnostico">Diagnósticos de venda</button>
+        <button class="hf" data-filter="qa">Q&amp;A</button>
+        <button class="hf" data-filter="pipeline">Relatórios</button>
+      </div>
+      <div class="histtools">
+        <div class="histsearch">
+          <span class="histsearch-ic" data-ic="search" data-ic-size="15"></span>
+          <input type="text" id="histSearch" placeholder="Buscar por empresa ou projeto…" autocomplete="off" />
+        </div>
+        <label class="histsort">Ordenar
+          <select id="histSort">
+            <option value="recent">Mais recentes</option>
+            <option value="company">Empresa (A→Z)</option>
+            <option value="verdict">Decisão</option>
+          </select>
+        </label>
+      </div>
+      <div id="historyWrap" class="histwrap">
+        <div class="radar-load"><span class="radar"></span>Carregando o histórico…</div>
+      </div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="tab-settings" class="panel">
+      <h1 class="hero-title">Configurações</h1>
+
+      <div class="card" id="licCard">
+        <div class="card-title">Licença <span class="muted">(assinatura do MergeDesk)</span></div>
+        <div class="lic-grid">
+          <div><div class="upd-k">Situação</div><div class="upd-v"><span id="licPill" class="lic-pill">—</span></div></div>
+          <div><div class="upd-k">Cliente</div><div class="upd-v" id="licCust">—</div></div>
+          <div><div class="upd-k">Pago até</div><div class="upd-v" id="licPaid">—</div></div>
+          <div><div class="upd-k">Este computador</div><div class="upd-v" id="licMach">—</div></div>
+        </div>
+        <div id="licMsg" class="lic-msg hidden"></div>
+        <div id="licMine" class="lic-mine hidden"><span>Sua chave de acesso</span><code id="licMineKey"></code><button type="button" class="cta ghost sm" id="licMineCopy">Copiar</button><span class="lic-mine-note">Trocou de computador? <a href="#" id="licTransfer">Peça a transferência por e-mail</a> (contato@mergedesk.com.br).</span></div>
+        <div id="licTeam" class="lic-team hidden"><div class="lic-team-h">Chaves da sua equipe <span class="muted">· cada chave funciona em um único computador</span></div><div id="licTeamList"></div></div>
+        <div id="licActivate" class="hidden">
+          <label class="fld">Chave de licença
+            <input type="text" id="licKey" placeholder="SFA-XXXX-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" />
+          </label>
+        </div>
+        <div class="row">
+          <button id="licActBtn" type="button" class="cta hidden">Ativar licença</button>
+          <button id="licCheckBtn" type="button" class="cta ghost">Verificar agora</button>
+          <span id="licNote" class="muted" style="font-size:12px"></span>
+        </div>
+      </div>
+
+      <div class="card" id="aiCard">
+        <div class="card-title">Análises mensais incluídas no seu plano</div>
+        <div class="ai-quota">
+          <div class="ai-q-num"><b id="aiUsed">—</b><span id="aiOf">análises usadas no mês</span></div>
+          <div class="ai-q-bar"><i id="aiBar" style="width:0%"></i></div>
+          <div class="ai-q-sub"><span id="aiLeft"></span><span id="aiToday"></span></div>
+        </div>
+        <div class="fld-hint">Precisa de mais? Fale com a gente para um pacote extra.</div>
+        <div class="row"><a href="#" id="aiMore" class="cta ghost">Pedir análises extras</a></div>
+      </div>
+
+      <!-- Como o app é usado: muda o pipeline, o painel e os textos das ferramentas (static/lado.js) -->
+      <div class="card ld-card" id="ladoCard">
+        <div class="card-title">Como você usa o MergeDesk</div>
+        <div class="ld-lead">Escolha o lado em que você trabalha. O pipeline, o painel inicial e as ferramentas se adaptam à escolha, e dá para mudar quando quiser.</div>
+        <div class="ld-opts" role="group" aria-label="Lado de uso">
+          <button type="button" class="ld-opt" data-lado-opt="compra"><b>Buy-side</b><span>Comprar e investir</span><small>Gestoras de PE, family offices, search funds e corporate development. Pipeline de alvos, da triagem à LOI.</small></button>
+          <button type="button" class="ld-opt" data-lado-opt="venda"><b>Sell-side</b><span>Vender e assessorar</span><small>Boutiques de M&amp;A e assessores. Pipeline de mandatos, do pitch ao closing, com os compradores de cada um.</small></button>
+          <button type="button" class="ld-opt" data-lado-opt="ambos"><b>Os dois</b><span>Compra e venda</span><small>Para quem faz os dois. O pipeline ganha a troca entre Compra e Venda.</small></button>
+        </div>
+      </div>
+
+      <div class="card bq-card" id="boutiqueCard">
+        <div class="card-title">Boutique <span class="muted">· sell-side</span></div>
+        <div class="bq-lead">Usado nos mandatos de venda: o nome vai na capa do Relatório ao cliente e do Diagnóstico de venda, e o fee padrão já entra em cada mandato novo (dá para mudar em cada um).</div>
+        <div class="bq-g">
+          <label class="fld">Nome da boutique ou assessoria<input type="text" id="bqNome" maxlength="80" placeholder="Ex.: Atlas Partners" autocomplete="off" /></label>
+          <label class="fld">Success fee padrão (%)<input type="text" id="bqFee" inputmode="decimal" placeholder="Ex.: 3" autocomplete="off" /></label>
+          <label class="fld">Retainer mensal padrão (R$)<input type="text" id="bqRet" inputmode="decimal" placeholder="Opcional, ex.: 25 mil" autocomplete="off" /></label>
+        </div>
+        <div class="fld-hint">Sem nome, os relatórios saem como "Preparado por MergeDesk". Salve no botão Salvar, no fim da página.</div>
+      </div>
+
+      <!-- Modelo dos relatórios: logo, cores, fonte, textos e capa do fundo nos PDFs (static/modelo.js, app/modelo.py) -->
+      <div class="card md-card" id="modeloCard">
+        <div class="md-head">
+          <div>
+            <div class="card-title">Modelo dos relatórios</div>
+            <div class="md-lead">Deixe os PDFs com a cara do seu fundo: logo, cores, fonte e capa. Vale para a Análise, os estudos setoriais, os relatórios para investidores e clientes (pipeline e processo de venda) e o diagnóstico de venda. O modelo fica neste computador e na sua equipe; nada disso vai para o MergeDesk.</div>
+          </div>
+          <span class="md-status" id="mdStatus">Carregando…</span>
+        </div>
+        <div class="md-grid">
+          <div class="md-form">
+            <div class="md-ref">
+              <div class="md-ref-t">
+                <b>Editar no PowerPoint</b>
+                <span>Abra o modelo em PowerPoint e desenhe do jeito do fundo: cores, fontes, imagens, formas e o lugar de cada coisa. A capa e as páginas da Análise, a capa e as páginas dos relatórios em A4 e a capa dos relatórios para investidores saem iguais aos slides. A prévia aqui se atualiza sozinha quando você salva.</span>
+                <small>No fim, clique em Salvar modelo. O PowerPoint traz as instruções no último slide.</small>
+              </div>
+              <div class="md-ref-b">
+                <button type="button" class="cta small" id="mdPptBtn">Abrir no PowerPoint</button>
+                <button type="button" class="md-link" id="mdPptEnviar">Enviar um PowerPoint salvo</button>
+                <button type="button" class="md-link" id="mdPptNovo">Começar um PowerPoint novo</button>
+                <button type="button" class="md-link" id="mdPptSimples" hidden>Voltar ao modelo simples</button>
+              </div>
+            </div>
+            <div class="md-ref-res" id="mdRefRes" hidden></div>
+            <div class="md-sec">Identidade</div>
+            <label class="fld"><span>Nome do fundo <span class="muted">· vai no rodapé e em “Preparado por”</span></span>
+              <input type="text" id="mdNome" maxlength="80" placeholder="Ex.: Atlas Capital" autocomplete="off" /></label>
+            <div class="md-arqs">
+              <div class="md-arq" data-arq="logo">
+                <div class="md-arq-h">Logo <small>PNG com fundo transparente, JPG ou SVG</small></div>
+                <div class="md-arq-v"><span class="md-thumb"></span><button type="button" class="cta ghost small" data-escolher>Escolher…</button><button type="button" class="md-x" data-remover hidden>Remover</button></div>
+              </div>
+              <div class="md-arq" data-arq="logo_claro">
+                <div class="md-arq-h">Logo para fundo escuro <small>opcional · a versão branca do logo</small></div>
+                <div class="md-arq-v"><span class="md-thumb md-thumb-esc"></span><button type="button" class="cta ghost small" data-escolher>Escolher…</button><button type="button" class="md-x" data-remover hidden>Remover</button></div>
+              </div>
+            </div>
+            <div class="md-cores">
+              <div class="fld"><span>Cor principal <span class="muted">· capa e títulos</span></span>
+                <span class="md-cor"><input type="color" id="mdCor1" aria-label="Cor principal" /><input type="text" id="mdCor1t" maxlength="7" spellcheck="false" aria-label="Código da cor principal" /></span></div>
+              <div class="fld"><span>Cor de destaque <span class="muted">· detalhes e marcadores</span></span>
+                <span class="md-cor"><input type="color" id="mdCor2" aria-label="Cor de destaque" /><input type="text" id="mdCor2t" maxlength="7" spellcheck="false" aria-label="Código da cor de destaque" /></span></div>
+            </div>
+            <label class="fld">Fonte<select id="mdFonte"></select></label>
+            <div class="md-arqs" id="mdFonteArqs" hidden>
+              <div class="md-arq" data-arq="fonte_arq">
+                <div class="md-arq-h">Arquivo da fonte <small>.ttf, .otf ou .woff (normal)</small></div>
+                <div class="md-arq-v"><span class="md-fnome"></span><button type="button" class="cta ghost small" data-escolher>Escolher…</button><button type="button" class="md-x" data-remover hidden>Remover</button></div>
+              </div>
+              <div class="md-arq" data-arq="fonte_arq_negrito">
+                <div class="md-arq-h">Versão em negrito <small>opcional</small></div>
+                <div class="md-arq-v"><span class="md-fnome"></span><button type="button" class="cta ghost small" data-escolher>Escolher…</button><button type="button" class="md-x" data-remover hidden>Remover</button></div>
+              </div>
+            </div>
+
+            <div class="md-sec">Textos</div>
+            <div class="md-2">
+              <label class="fld">Título da capa da Análise<input type="text" id="mdTitulo" maxlength="80" placeholder="Preliminary Investment Memorandum" autocomplete="off" /></label>
+              <label class="fld">Aviso de confidencialidade<input type="text" id="mdAviso" maxlength="60" placeholder="Confidencial" autocomplete="off" /></label>
+            </div>
+
+            <div class="md-sec">Capa</div>
+            <div class="fldlabel">Capa padrão</div>
+            <div class="md-seg" data-grupo="estilo_capa" role="group" aria-label="Estilo da capa">
+              <button type="button" data-v="escura">Escura <small>na cor principal</small></button>
+              <button type="button" data-v="clara">Clara <small>fundo branco com faixa na cor principal</small></button>
+            </div>
+            <div class="fldlabel">Capa própria <span class="muted">(opcional) · a arte do fundo vira a capa, e o app escreve o nome da empresa e a data em cima</span></div>
+            <div class="md-arqs">
+              <div class="md-arq" data-arq="capa_analise">
+                <div class="md-arq-h">Capa da Análise <small>paisagem 16:9, ex.: 1920 × 1080</small></div>
+                <div class="md-arq-v"><span class="md-thumb md-thumb-169"></span><button type="button" class="cta ghost small" data-escolher>Escolher…</button><button type="button" class="md-x" data-remover hidden>Remover</button></div>
+              </div>
+              <div class="md-arq" data-arq="capa_relatorio">
+                <div class="md-arq-h">Capa dos estudos e relatórios <small>retrato A4, ex.: 1654 × 2339</small></div>
+                <div class="md-arq-v"><span class="md-thumb md-thumb-a4"></span><button type="button" class="cta ghost small" data-escolher>Escolher…</button><button type="button" class="md-x" data-remover hidden>Remover</button></div>
+              </div>
+            </div>
+            <div id="mdArteOpc" hidden>
+              <div class="fldlabel">Onde vai o texto na capa própria</div>
+              <div class="md-seg md-seg3" data-grupo="texto_pos" role="group" aria-label="Posição do texto">
+                <button type="button" data-v="esquerda">À esquerda</button><button type="button" data-v="centro">No centro</button><button type="button" data-v="base">Embaixo</button>
+              </div>
+              <div class="fldlabel">Cor do texto</div>
+              <div class="md-seg md-seg3" data-grupo="texto_cor" role="group" aria-label="Cor do texto">
+                <button type="button" data-v="auto">Automática</button><button type="button" data-v="claro">Clara</button><button type="button" data-v="escuro">Escura</button>
+              </div>
+              <label class="md-ck"><input type="checkbox" id="mdSoNome" /> A arte da Análise já traz o título: escrever só o nome da empresa e a data</label>
+            </div>
+            <div class="fld-hint">Para usar a capa do PowerPoint do fundo: Arquivo › Exportar › PNG, só o slide da capa.</div>
+          </div>
+
+          <div class="md-prev" aria-hidden="true">
+            <div class="md-prev-t">Prévia <span id="mdPrevQuando" class="md-prev-q"></span></div>
+            <div class="md-pc" id="mdPrevCapa"></div>
+            <div class="md-pc md-pp" id="mdPrevPag"></div>
+            <div class="md-prev-a4s">
+              <figure><div class="md-pa4" id="mdPrevA4"></div><figcaption>Capa dos estudos</figcaption></figure>
+              <figure><div class="md-pa4 md-pa4p" id="mdPrevA4P"></div><figcaption>Páginas em A4</figcaption></figure>
+              <figure><div class="md-pa4" id="mdPrevA4I"></div><figcaption>Capa para investidores</figcaption></figure>
+            </div>
+            <div class="fld-hint">Prévia aproximada (clique numa folha A4 para ampliar). Para ver o PDF de verdade, use “Ver exemplo em PDF”.</div>
+          </div>
+        </div>
+
+        <div class="md-foot">
+          <div class="fldlabel">Salvar para</div>
+          <div class="md-seg" data-grupo="nivel" role="group" aria-label="Para quem o modelo vale">
+            <button type="button" data-v="fundo">Todo o fundo <small id="mdFundoSub">todos da equipe recebem</small></button>
+            <button type="button" data-v="pessoal">Só este computador <small>os colegas continuam com o deles</small></button>
+          </div>
+          <div class="row md-acoes">
+            <button type="button" class="cta" id="mdSalvar">Salvar modelo</button>
+            <button type="button" class="cta ghost" id="mdExemplo">Ver exemplo em PDF</button>
+            <button type="button" class="cta ghost" id="mdPadrao" hidden>Voltar ao padrão</button>
+            <span id="mdMsg" class="md-msg" aria-live="polite"></span>
+          </div>
+        </div>
+        <input type="file" id="mdFile" hidden />
+      </div>
+
+      <!-- Tese do fundo: limites e deal-breakers que toda análise confere (static/tese.js, app/tese.py); a decisão é humana (static/decisao.js) -->
+      <div class="card ts-card" id="teseCard">
+        <div class="ts-head">
+          <div>
+            <div class="card-title">Tese do fundo</div>
+            <div class="ts-lead">Os critérios que toda análise segue: o múltiplo de valuation, os limites do Scorecard, os deal-breakers que acendem o alerta e o foco do fundo. Guarde uma tese para cada tipo de deal (ex.: SaaS, Indústria), cada uma com o seu múltiplo: a tese em uso vale nas próximas análises e na nota da Prospecção, e na aba Análise dá para escolher outra só para aquela análise. Cada relatório guarda a tese que usou.</div>
+          </div>
+          <span id="tsSaved" class="tm-saved" aria-live="polite"></span>
+        </div>
+        <div class="ts-teses-w">
+          <div class="ts-teses" id="tsTeses" role="tablist" aria-label="Suas teses"></div>
+          <div class="ts-tacoes" id="tsTAcoes"></div>
+          <div class="ts-tnome" id="tsTNome" hidden>
+            <label for="tsTNomeIn" id="tsTNomeLbl">Nome da nova tese</label>
+            <input type="text" id="tsTNomeIn" maxlength="40" placeholder="Ex.: Tese de SaaS" spellcheck="false" autocomplete="off" />
+            <button type="button" class="cta small" id="tsTNomeOk">Criar</button>
+            <button type="button" class="lic-link" id="tsTNomeCancel">Cancelar</button>
+            <small id="tsTNomeHint"></small>
+          </div>
+        </div>
+        <div class="ts-sub-t">Perfil e limites <span id="tsEditando"></span></div>
+        <div class="ts-perfis" id="tsPerfis" role="group" aria-label="Perfil do fundo"></div>
+        <div class="ts-resumo" id="tsResumo"></div>
+
+        <div class="ts-sec">
+          <div class="ts-sec-h"><b>1. Valuation e limites do Scorecard</b><span>Cada número muda a rubrica que a IA segue e o rótulo do critério no relatório.</span></div>
+          <div class="ts-grid">
+            <label class="ts-f"><span>Múltiplo de EV/EBITDA</span><div class="ts-in"><input data-k="ev_multiple" inputmode="decimal" placeholder="5" /><em>× EBITDA</em></div><small>EV = EBITDA × este múltiplo</small></label>
+            <label class="ts-f"><span>Teto de Enterprise Value</span><div class="ts-in"><em>R$</em><input data-k="ev_max_mm" inputmode="decimal" /><em>mi</em></div><small>Critério “Enterprise Value &lt; …”</small></label>
+            <label class="ts-f"><span>Margem EBITDA mínima</span><div class="ts-in"><input data-k="margin_min" inputmode="decimal" /><em>%</em></div><small>“EBITDA margin &gt; …”</small></label>
+            <label class="ts-f"><span>Crescimento de receita</span><div class="ts-in"><input data-k="rev_growth_min" inputmode="decimal" /><em>% a.a.</em></div><small>“Rev. Growth &gt; …”</small></label>
+            <label class="ts-f"><span>Crescimento do setor</span><div class="ts-in"><input data-k="industry_growth_min" inputmode="decimal" /><em>% a.a.</em></div><small>“Industry Growth &gt; …” (dado histórico)</small></label>
+            <label class="ts-f"><span>Alavancagem máxima</span><div class="ts-in"><input data-k="leverage_max" inputmode="decimal" /><em>× EBITDA</em></div><small>Dívida líquida / EBITDA</small></label>
+            <label class="ts-f"><span>Maior cliente até</span><div class="ts-in"><input data-k="customer_conc_max" inputmode="decimal" /><em>% receita</em></div><small>“Low Customer Concentration”</small></label>
+            <label class="ts-f"><span>CapEx até</span><div class="ts-in"><input data-k="capex_max" inputmode="decimal" /><em>% receita</em></div><small>“Low CapEx”</small></label>
+            <label class="ts-f"><span>Receita recorrente mínima</span><div class="ts-in"><input data-k="recurring_min" inputmode="decimal" /><em>%</em></div><small>“Recurring Revenue”</small></label>
+            <label class="ts-f"><span>Lucro nos últimos</span><div class="ts-in"><select data-k="profitable_years"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><em>anos</em></div><small>“Profitable (L3Y)”</small></label>
+            <div class="ts-cl-lista" id="tsCl"></div>
+            <button type="button" class="ts-add" id="tsClAdd">+ Adicionar critério<small>sim ou não, número ou um pronto</small></button>
+          </div>
+          <!-- critério próprio: pergunta de sim ou não (a IA responde com a justificativa) ou número com limite (o app compara);
+               a biblioteca de prontos vem de app/tese.py (CRITERIOS_PRONTOS) -->
+          <div class="ts-clform" id="tsClForm" hidden>
+            <div class="ts-cl-tit" id="tsClTit">Novo critério</div>
+            <div class="ts-cl-lib" id="tsClLib">
+              <div class="ts-cl-lib-h"><b>Comece de um pronto</b><span>ou crie o seu logo abaixo. Os valores são referências comuns de mercado: ajuste para o seu fundo.</span></div>
+              <div class="ts-cl-grupos" id="tsClGrupos" role="tablist" aria-label="Grupos de critérios prontos"></div>
+              <div class="ts-cl-prontos" id="tsClProntos"></div>
+            </div>
+            <div class="ts-cl-modos" role="radiogroup" aria-label="Tipo de critério">
+              <button type="button" class="ts-cl-modo" data-cl-modo="sn" role="radio" aria-checked="true"><b>Pergunta de sim ou não</b><small>A IA responde Sim ou Não, com a justificativa e a fonte. Ex.: É defensável?</small></button>
+              <button type="button" class="ts-cl-modo" data-cl-modo="num" role="radio" aria-checked="false"><b>Número com limite</b><small>A IA acha o número e o app compara com o seu limite. Ex.: CAC até R$ 500</small></button>
+            </div>
+            <div class="ts-clgrid" id="tsClG1">
+              <label class="ts-f"><span id="tsClNomeT">Nome do critério</span><input type="text" class="ts-txt" id="tsClNome" maxlength="60" placeholder="Ex.: CAC, churn, auditoria externa" spellcheck="false" /></label>
+              <label class="ts-f" id="tsClTipoW"><span>Tipo de valor</span><div class="ts-in"><select id="tsClTipo"></select></div></label>
+              <label class="ts-f" id="tsClPerW"><span>Período do dado</span><div class="ts-in"><select id="tsClPer"></select></div></label>
+            </div>
+            <div class="ts-clgrid ts-clgrid-b">
+              <label class="ts-f"><span id="tsClOpT">Condição</span><div class="ts-in"><select id="tsClOp"></select></div></label>
+              <label class="ts-f" id="tsClV1"><span id="tsClV1T">Valor</span><div class="ts-in"><input id="tsClValor" inputmode="decimal" maxlength="20" placeholder="Ex.: 500" /><em class="ts-cl-suf"></em></div></label>
+              <label class="ts-f" id="tsClV2" hidden><span>Até</span><div class="ts-in"><input id="tsClValor2" inputmode="decimal" maxlength="20" placeholder="Ex.: 800" /><em class="ts-cl-suf"></em></div></label>
+              <label class="ts-f" id="tsClUnW"><span id="tsClUnT">Escala</span><div class="ts-in" id="tsClUnSelW"><select id="tsClUnSel"></select></div><input type="text" class="ts-txt" id="tsClUn" maxlength="14" placeholder="Ex.: clientes, lojas" spellcheck="false" /></label>
+            </div>
+            <label class="ts-f ts-cl-como"><span id="tsClComoT">Como o seu fundo mede <em class="muted">(opcional, vai para a IA)</em></span><input type="text" class="ts-txt" id="tsClComo" maxlength="300" placeholder="Ex.: despesas de vendas e marketing do ano ÷ clientes novos no ano" /></label>
+            <p class="ts-cl-prev" id="tsClPrev" aria-live="polite"></p>
+            <p class="ts-cl-nota" id="tsClNota"></p>
+            <div class="ts-cl-acoes">
+              <button type="button" class="cta small" id="tsClOk">Adicionar</button>
+              <button type="button" class="cta ghost small" id="tsClCancel">Cancelar</button>
+              <span class="ts-cl-err" id="tsClErr" role="alert"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ts-sec">
+          <div class="ts-sec-h"><b>2. Deal-breakers</b><span>Ligue o que pesa contra um deal para o seu fundo. O app confere cada um com os números e mostra no relatório; a decisão Pass ou Further explore é sempre de uma pessoa.</span></div>
+          <div class="ts-flags" id="tsFlags"></div>
+          <div class="ts-rule">
+            <span>Destacar o alerta no relatório quando</span>
+            <select data-k="flags_to_pass" id="tsN"></select>
+            <span id="tsNof">ou mais deal-breakers ligados forem acionados.</span>
+          </div>
+        </div>
+
+        <div class="ts-sec">
+          <div class="ts-sec-h"><b>3. Foco do fundo</b><span>Porte, setores e região. Viram contexto para a IA e, se você ligar acima, deal-breakers.</span></div>
+          <div class="ts-grid ts-grid4">
+            <label class="ts-f"><span>Receita mínima</span><div class="ts-in"><em>R$</em><input data-k="revenue_min_mm" inputmode="decimal" placeholder="sem limite" /><em>mi</em></div></label>
+            <label class="ts-f"><span>Receita máxima</span><div class="ts-in"><em>R$</em><input data-k="revenue_max_mm" inputmode="decimal" placeholder="sem limite" /><em>mi</em></div></label>
+            <label class="ts-f"><span>EBITDA mínimo</span><div class="ts-in"><em>R$</em><input data-k="ebitda_min_mm" inputmode="decimal" placeholder="sem limite" /><em>mi</em></div></label>
+            <label class="ts-f"><span>EBITDA máximo</span><div class="ts-in"><em>R$</em><input data-k="ebitda_max_mm" inputmode="decimal" placeholder="sem limite" /><em>mi</em></div></label>
+          </div>
+          <div class="ts-grid ts-grid2">
+            <label class="ts-f"><span>Setores preferidos</span><input type="text" class="ts-txt" data-k="sectors_preferred" maxlength="300" placeholder="Ex.: saúde, serviços B2B recorrentes, software vertical" /></label>
+            <label class="ts-f"><span>Setores que o fundo não investe</span><input type="text" class="ts-txt" data-k="sectors_excluded" maxlength="300" placeholder="Ex.: varejo, agro de commodities, construção" /></label>
+          </div>
+          <div class="ts-f"><span>Região de interesse <em class="muted">(UF da sede; nenhuma marcada = Brasil todo)</em></span><div class="iv-chips ts-ufs" id="tsUfs"></div></div>
+          <label class="ts-f"><span>A tese em poucas palavras <em class="muted">(opcional, vai para a IA como contexto)</em></span>
+            <textarea class="ts-txt" data-k="notes" rows="2" maxlength="600" placeholder="Ex.: empresas familiares com sucessão em aberto, receita recorrente e espaço para consolidar o setor."></textarea></label>
+        </div>
+
+        <div class="ts-sec">
+          <div class="ts-sec-h"><b>4. Régua do fundo nos critérios de julgamento</b><span>Opcional. Escreva quando o seu fundo considera que a empresa atende ao critério. A IA segue a sua régua no lugar da regra padrão, e o relatório avisa que a régua é do fundo.</span></div>
+          <details class="ts-regua" id="tsRegua">
+            <summary><span id="tsReguaSum">Usando a regra padrão nos 10 critérios</span><em><span class="ts-rg-ab">Abrir</span><span class="ts-rg-fe">Fechar</span></em></summary>
+            <div class="ts-rg-lista" id="tsRgLista"></div>
+          </details>
+        </div>
+        <div class="row ts-foot"><button type="button" class="cta ghost small" id="tsReset">Restaurar os critérios padrão</button></div>
+      </div>
+
+      <div class="card" id="teamCard">
+        <div class="card-title">Equipe (histórico compartilhado)</div>
+        <div class="fld tm-name">
+          <label for="userName">Seu nome <span class="muted">· aparece no Histórico da equipe como autor das suas análises</span></label>
+          <div class="fld-row">
+            <input type="text" id="userName" placeholder="Ex.: Maria Souza" maxlength="60" autocomplete="name" spellcheck="false" />
+            <span id="userNameSaved" class="tm-saved" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="tm-seg" role="group" aria-label="Onde a equipe compartilha os relatórios">
+          <button type="button" data-tm="nuvem" aria-pressed="true">Nuvem do MergeDesk <small>criptografada · sem configuração</small></button>
+          <button type="button" data-tm="pasta" aria-pressed="false">Pasta da minha empresa <small>OneDrive, SharePoint ou rede</small></button>
+        </div>
+        <div id="tmNuvem">
+          <div id="tmState" class="tm-state"></div>
+          <div id="tmMembers" class="tm-list"></div>
+          <div id="tmJoin" class="tm-join hidden">
+            <p>Este computador está <b>aguardando aprovação</b>. Peça a um colega da equipe para aprovar no MergeDesk dele e conferir o código de segurança: <b id="tmFp" class="tm-fp"></b></p>
+            <p class="muted">Ou entre com o <b>código da equipe</b> (quem criou a equipe recebeu esse código):</p>
+            <div class="row"><input type="text" id="tmCode" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" style="flex:1" />
+              <button type="button" id="tmJoinBtn" class="cta">Entrar na equipe</button></div>
+            <div id="tmJoinErr" class="run-error hidden"></div>
+          </div>
+          <div class="row tm-actions">
+            <button type="button" id="tmSync" class="cta ghost"><span data-ic="refresh" data-ic-size="15"></span> Sincronizar agora</button>
+            <button type="button" id="tmUpAll" class="cta ghost hidden">Enviar meus relatórios anteriores</button>
+          </div>
+          <div class="tm-note"><b>Estritamente confidencial.</b> Cada relatório é criptografado neste computador (AES-256) antes de sair, e só os computadores aprovados da sua equipe têm a chave para abrir. Nós não conseguimos ler o conteúdo, os nomes das empresas nem os nomes dos arquivos. O CIM e as planilhas do broker nunca saem do seu computador: só os resultados são compartilhados.</div>
+        </div>
+        <div id="tmPasta" class="hidden">
+          <div class="fldlabel">Pasta da equipe <span class="muted">(pasta compartilhada pela sua empresa com os computadores da equipe)</span></div>
+          <div class="row">
+            <input type="text" id="teamDir" placeholder="Clique em “Escolher pasta…”" autocomplete="off" style="flex:1" />
+            <button id="pickTeamDir" type="button" class="cta ghost"><span data-ic="folder" data-ic-size="15"></span> Escolher pasta…</button>
+          </div>
+          <div class="muted" style="font-size:12px;margin-top:8px">Cada relatório é copiado para essa pasta e o Histórico mostra também os dos colegas. Os arquivos ficam na estrutura da sua empresa, sob as regras de acesso dela.</div>
+        </div>
+      </div>
+
+      <div class="card" id="privCard">
+        <div class="card-title">Privacidade e dados <span class="muted">(LGPD · Lei 13.709/2018)</span></div>
+        <ul class="priv-list">
+          <li><b>Seus documentos e relatórios ficam neste computador.</b> Os relatórios ficam na pasta de dados do app e, se a sua equipe usar a nuvem do MergeDesk, são compartilhados criptografados de ponta a ponta: nós não conseguimos ler esse conteúdo.</li>
+          <li><b>A IA está incluída no plano.</b> Para gerar uma análise, o conteúdo dos arquivos que você escolher passa, criptografado, pelo servidor do MergeDesk até o nosso provedor de IA, só para processar o pedido. O MergeDesk não guarda esse conteúdo.</li>
+        </ul>
+        <div class="row">
+          <button id="privOpen" type="button" class="cta ghost">Ver política de privacidade</button>
+          <button id="privFolder" type="button" class="cta ghost">Abrir a pasta dos meus dados</button>
+        </div>
+      </div>
+
+      <div class="card" id="updCard">
+        <div class="card-title">Atualizações <span class="muted">(automáticas · exigem licença)</span></div>
+        <div class="upd-grid">
+          <div><div class="upd-k">Versão instalada</div><div class="upd-v" id="updCur">v{{ version }}</div></div>
+          <div><div class="upd-k">Versão da equipe</div><div class="upd-v" id="updLatest">—</div></div>
+          <div><div class="upd-k">Status</div><div class="upd-v" id="updState">—</div></div>
+        </div>
+        <div class="row">
+          <button id="updCheck" type="button" class="cta ghost">Verificar agora</button>
+          <button id="updApply" type="button" class="cta hidden">Atualizar agora</button>
+          <span id="updMsg" class="muted" style="font-size:12px"></span>
+        </div>
+        <div class="muted" style="font-size:12px;margin-top:8px">Com a licença ativa, o app confere o servidor a cada 5 minutos e mostra <b>Nova versão disponível</b>; um clique baixa e reinstala, sem aviso do Windows. Sem internet, usa a pasta compartilhada da equipe como reserva.</div>
+        <div class="muted" style="font-size:12px;margin-top:6px">MergeDesk © 2026 · CNPJ 67.715.244/0001-21</div>
+      </div>
+
+      <div class="row">
+        <button id="saveSettings" class="cta save-btn">Salvar</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="licLock" class="lic-lock hidden" role="dialog" aria-modal="true" aria-labelledby="licLockT">
+    <div class="lic-box">
+      <img src="/static/favicon.png" alt="" class="lic-logo" onerror="this.style.display='none'" />
+      <h2 id="licLockT">Ative o MergeDesk</h2>
+      <p id="licLockMsg" class="lic-lmsg"></p>
+      <div id="licTrialForm" class="lic-form hidden">
+        <div class="lic-perks"><span>3 análises completas</span><span>5 dias</span><span>sem cartão</span></div>
+        <div id="licTrialFields" class="lic-form">
+          <input type="text" id="licTName" placeholder="Seu nome" autocomplete="name" />
+          <input type="email" id="licTEmail" placeholder="E-mail profissional" autocomplete="email" />
+          <input type="text" id="licTFund" placeholder="Fundo ou empresa (opcional)" autocomplete="organization" />
+          <button id="licTrialBtn" type="button" class="cta">Começar teste grátis</button>
+          <p class="lic-legal">Enviaremos um código para o seu e-mail. Ao começar, você concorda com o tratamento dos seus dados conforme a <a href="#" data-priv>Política de Privacidade (LGPD)</a>.</p>
+        </div>
+        <div id="licCodeStep" class="lic-form lic-code hidden">
+          <p class="lic-code-t">Enviamos um código de 6 dígitos para <b id="licCodeTo"></b>. Digite abaixo para liberar o teste.</p>
+          <input type="text" id="licTCode" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="Código de 6 dígitos" aria-label="Código recebido por e-mail" />
+          <button id="licCodeBtn" type="button" class="cta">Confirmar e começar</button>
+          <p id="licCodeNote" class="lic-code-note" role="status"></p>
+          <div class="lic-code-a"><button id="licCodeResend" type="button" class="lic-link">Reenviar código</button><button id="licCodeBack" type="button" class="lic-link">Trocar e-mail</button></div>
+          <p class="lic-legal">Não chegou? Confira a caixa de spam. O código vale por 15 minutos.</p>
+        </div>
+        <button id="licHaveKey" type="button" class="lic-link">Já tenho uma chave de assinatura</button>
+      </div>
+      <div id="licSubscribe" class="lic-form hidden">
+        <button id="licBuyBtn" type="button" class="cta">Assinar o MergeDesk</button>
+        <div id="licSalesTxt" class="lic-sales"></div>
+        <button id="licHaveKey2" type="button" class="lic-link">Já assinei e tenho uma chave</button>
+      </div>
+      <div id="licLockForm" class="lic-form hidden">
+        <input type="text" id="licLockKey" placeholder="SFA-XXXX-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" />
+        <button id="licLockAct" type="button" class="cta">Ativar licença</button>
+        <button id="licBackTrial" type="button" class="lic-link hidden">Voltar ao teste grátis</button>
+      </div>
+      <div id="licLockErr" class="lic-err"></div>
+      <div class="lic-actions">
+        <button id="licLockCheck" type="button" class="cta ghost">Verificar novamente</button>
+        <button id="licLockRead" type="button" class="cta ghost">Ver histórico e relatórios</button>
+      </div>
+      <p class="lic-foot" id="licFoot">O teste é um por computador. Seus dados ficam no seu computador.</p>
+    </div>
+  </div>
+  <div id="licBanner" class="lic-banner hidden"><span id="licBannerTxt"></span><button id="licBannerBtn" type="button">Ativar / verificar</button></div>
+
+  <!-- Ficha do broker (gaveta lateral, mesmo visual da pasta do deal) -->
+  <div id="bkOv" class="deal-ov hidden">
+    <aside id="bkPanel" class="deal-panel bk-panel" role="dialog" aria-modal="true" aria-labelledby="bkName"></aside>
+  </div>
+
+  <!-- Pasta do deal (gaveta lateral) -->
+  <div id="dealOv" class="deal-ov hidden">
+    <aside id="dealPanel" class="deal-panel" role="dialog" aria-modal="true" aria-labelledby="dealName"></aside>
+  </div>
+
+  <div id="updOv" class="upd-ov hidden" role="dialog" aria-modal="true" aria-labelledby="updT" aria-live="polite">
+    <div class="upd-box">
+      <svg viewBox="0 0 46 46" class="upd-radar" aria-hidden="true">
+        <circle cx="23" cy="23" r="20.5" fill="#eef1ef" stroke="#7E939C" stroke-width="1.6"/>
+        <circle cx="23" cy="23" r="12.5" fill="none" stroke="#C4D0CE" stroke-width="1"/>
+        <line x1="2.5" y1="23" x2="43.5" y2="23" stroke="#C4D0CE" stroke-width="1"/>
+        <line x1="23" y1="2.5" x2="23" y2="43.5" stroke="#C4D0CE" stroke-width="1"/>
+        <g class="upd-sweep"><path d="M23 23 L23 2.5 A20.5 20.5 0 0 1 41 13 Z" fill="#4C5F6B" opacity=".32"/></g>
+        <circle cx="33.5" cy="13.8" r="3.1" fill="#2E3A44" class="upd-blip"/>
+      </svg>
+      <h2 id="updT">Atualizando o MergeDesk</h2>
+      <div class="upd-vers"><span id="updFrom">v{{ version }}</span><span class="upd-arrow" aria-hidden="true"></span><span id="updTo" class="upd-new">nova versão</span></div>
+      <div class="upd-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="updFill"></i></div>
+      <div class="upd-meta"><span id="updPct">0%</span><span id="updMb"></span></div>
+      <ol class="upd-steps">
+        <li data-s="download"><b></b><span>Baixar a nova versão</span></li>
+        <li data-s="verify"><b></b><span>Verificar a integridade do arquivo</span></li>
+        <li data-s="install"><b></b><span>Instalar</span></li>
+        <li data-s="restart"><b></b><span>Reabrir o MergeDesk</span></li>
+      </ol>
+      <p id="updErr" class="upd-err hidden"></p>
+      <div id="updActs" class="upd-acts hidden">
+        <button id="updRetry" type="button" class="cta">Tentar de novo</button>
+        <button id="updClose" type="button" class="lic-link">Agora não</button>
+      </div>
+      <p class="upd-foot">Suas análises, histórico e configurações continuam como estão.</p>
+    </div>
+  </div>
+  <script src="/static/vendor/notyf.min.js?v={{ version }}"></script>
+  <script src="/static/vendor/echarts.min.js?v={{ version }}"></script>
+  <script src="/static/vendor/driver.iife.js?v={{ version }}"></script>
+  <script src="/static/vendor/Sortable.min.js?v={{ version }}"></script>
+  <script src="/static/vendor/frappe-gantt.umd.js?v={{ version }}"></script>
+  <script src="/static/dialogo.js?v={{ version }}"></script>
+  <script src="/static/decisao.js?v={{ version }}"></script>
+  <script src="/static/revisao.js?v={{ version }}"></script>
+  <script src="/static/home.js?v={{ version }}"></script>
+  <script src="/static/app.js?v={{ version }}"></script>
+  <script src="/static/sector-suggest.js?v={{ version }}"></script>
+  <script src="/static/license.js?v={{ version }}"></script>
+  <script src="/static/privacy.js?v={{ version }}"></script>
+  <script src="/static/onboarding.js?v={{ version }}"></script>
+  <script src="/static/tese.js?v={{ version }}"></script>
+  <script src="/static/modelo.js?v={{ version }}"></script>
+  <script src="/static/lado.js?v={{ version }}"></script>
+  <script src="/static/team.js?v={{ version }}"></script>
+  <script src="/static/pipeline.js?v={{ version }}"></script>
+  <script src="/static/brokers.js?v={{ version }}"></script>
+  <script src="/static/investors.js?v={{ version }}"></script>
+  <script src="/static/buyers.js?v={{ version }}"></script>
+  <script src="/static/nichos.js?v={{ version }}"></script>
+  <script src="/static/lista.js?v={{ version }}"></script>
+</body>
+</html>

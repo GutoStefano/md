@@ -1,0 +1,237 @@
+﻿{
+    "win_08_certificado":  {
+                               "w":  470,
+                               "h":  630,
+                               "els":  [
+                                           {
+                                               "y":  71,
+                                               "w":  446,
+                                               "x":  12,
+                                               "h":  510,
+                                               "n":  "Geral"
+                                           },
+                                           {
+                                               "y":  317,
+                                               "w":  284,
+                                               "x":  149,
+                                               "h":  32,
+                                               "n":  "67.715.244 ANTONIO AUGUSTO RIGONI STEFANO"
+                                           },
+                                           {
+                                               "y":  369,
+                                               "w":  284,
+                                               "x":  149,
+                                               "h":  16,
+                                               "n":  "Certum Code Signing 2021 CA"
+                                           },
+                                           {
+                                               "y":  173,
+                                               "w":  361,
+                                               "x":  70,
+                                               "h":  34,
+                                               "n":  "Garante que o software provenha do fornecedor de software\r\nProtege o software contra alteração após a publicação"
+                                           },
+                                           {
+                                               "y":  113,
+                                               "w":  298,
+                                               "x":  84,
+                                               "h":  22,
+                                               "n":  "Informações sobre o Certificado"
+                                           },
+                                           {
+                                               "y":  151,
+                                               "w":  378,
+                                               "x":  40,
+                                               "h":  22,
+                                               "n":  "Este certificado destina-se ao(s) seguinte(s) fim(ns):"
+                                           },
+                                           {
+                                               "y":  317,
+                                               "w":  77,
+                                               "x":  70,
+                                               "h":  22,
+                                               "n":  "Emitido para:"
+                                           },
+                                           {
+                                               "y":  369,
+                                               "w":  77,
+                                               "x":  70,
+                                               "h":  22,
+                                               "n":  "Emitido por:"
+                                           },
+                                           {
+                                               "y":  421,
+                                               "w":  361,
+                                               "x":  72,
+                                               "h":  22,
+                                               "n":  "Válido a partir de  ?23/?10/?2026  até  ?23/?10/?2027"
+                                           },
+                                           {
+                                               "y":  277,
+                                               "w":  350,
+                                               "x":  40,
+                                               "h":  22,
+                                               "n":  "* Veja a declaração da autoridade de certificação para obter detalhes."
+                                           },
+                                           {
+                                               "y":  503,
+                                               "w":  149,
+                                               "x":  147,
+                                               "h":  28,
+                                               "n":  "\u0026Instalar Certificado..."
+                                           },
+                                           {
+                                               "y":  503,
+                                               "w":  149,
+                                               "x":  310,
+                                               "h":  28,
+                                               "n":  "Declaração do E\u0026missor"
+                                           },
+                                           {
+                                               "y":  593,
+                                               "w":  88,
+                                               "x":  375,
+                                               "h":  28,
+                                               "n":  "OK"
+                                           }
+                                       ]
+                           },
+    "win_07_detalhes":  {
+                            "w":  470,
+                            "h":  590,
+                            "els":  [
+                                        {
+                                            "y":  71,
+                                            "w":  446,
+                                            "x":  12,
+                                            "h":  470,
+                                            "n":  "Geral"
+                                        },
+                                        {
+                                            "y":  159,
+                                            "w":  417,
+                                            "x":  28,
+                                            "h":  184,
+                                            "n":  "Informaçõe\u0026s sobre o signatário"
+                                        },
+                                        {
+                                            "y":  187,
+                                            "w":  110,
+                                            "x":  42,
+                                            "h":  24,
+                                            "n":  "Nome:"
+                                        },
+                                        {
+                                            "y":  187,
+                                            "w":  275,
+                                            "x":  154,
+                                            "h":  24,
+                                            "n":  "67.715.244 ANTONIO AUGUSTO RIGONI STEFANO"
+                                        },
+                                        {
+                                            "y":  223,
+                                            "w":  72,
+                                            "x":  42,
+                                            "h":  24,
+                                            "n":  "Email:"
+                                        },
+                                        {
+                                            "y":  223,
+                                            "w":  275,
+                                            "x":  154,
+                                            "h":  24,
+                                            "n":  "Não disponível"
+                                        },
+                                        {
+                                            "y":  259,
+                                            "w":  105,
+                                            "x":  42,
+                                            "h":  44,
+                                            "n":  "Hora da assinatura:"
+                                        },
+                                        {
+                                            "y":  259,
+                                            "w":  275,
+                                            "x":  154,
+                                            "h":  24,
+                                            "n":  "‎quarta-feira, ‎4‎ de ‎novembro‎ de ‎2026 21:50:29"
+                                        },
+                                        {
+                                            "y":  297,
+                                            "w":  128,
+                                            "x":  301,
+                                            "h":  32,
+                                            "n":  "\u0026Exibir Certificado"
+                                        },
+                                        {
+                                            "y":  353,
+                                            "w":  417,
+                                            "x":  28,
+                                            "h":  172,
+                                            "n":  "\u0026Referendas"
+                                        },
+                                        {
+                                            "y":  379,
+                                            "w":  385,
+                                            "x":  44,
+                                            "h":  88,
+                                            "n":  "Countersignatures"
+                                        },
+                                        {
+                                            "y":  479,
+                                            "w":  128,
+                                            "x":  301,
+                                            "h":  32,
+                                            "n":  "Detal\u0026hes"
+                                        },
+                                        {
+                                            "y":  83,
+                                            "w":  352,
+                                            "x":  82,
+                                            "h":  20,
+                                            "n":  "Informações sobre a assinatura digital"
+                                        },
+                                        {
+                                            "y":  105,
+                                            "w":  352,
+                                            "x":  82,
+                                            "h":  48,
+                                            "n":  "Esta assinatura digital é válida."
+                                        },
+                                        {
+                                            "y":  553,
+                                            "w":  88,
+                                            "x":  375,
+                                            "h":  28,
+                                            "n":  "OK"
+                                        }
+                                    ]
+                        },
+    "win_06_assinaturas":  {
+                               "w":  536,
+                               "h":  691,
+                               "els":  [
+                                           {
+                                               "y":  46,
+                                               "w":  518,
+                                               "x":  9,
+                                               "h":  600,
+                                               "n":  ""
+                                           },
+                                           {
+                                               "y":  136,
+                                               "w":  440,
+                                               "x":  47,
+                                               "h":  130,
+                                               "n":  "Assinaturas Inseridas"
+                                           },
+                                           {
+                                               "y":  280,
+                                               "w":  146,
+                                               "x":  343,
+                                               "h":  32,
+                                               "n":  "\u0026Detalhes"
+                                           }
+                                       ]
+                           }
+}

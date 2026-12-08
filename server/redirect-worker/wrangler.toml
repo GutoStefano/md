@@ -1,0 +1,10 @@
+# Redireciona o site antigo para o novo. Publicar DEPOIS do site novo estar no ar.
+name = "mergedesk-redirect"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+
+routes = [
+  { pattern = "sfanalyser.com.br", custom_domain = true },
+  { pattern = "www.sfanalyser.com.br", custom_domain = true },
+]

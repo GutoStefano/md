@@ -1,0 +1,416 @@
+# índice | setor (I B S T C F M E L D A R O; x = pular) | subsetor | descrição em português | país (opcional) | papel (opcional)
+0|S|Farmácia especializada (doenças raras)|Farmácia especializada em pacientes com doenças raras e órfãs.
+1|C|Cuidados capilares (marca DTC)|Marca premium de bem-estar capilar "clean", vendida direto ao consumidor.
+2|S|CDMO de biológicos|Desenvolvimento e fabricação terceirizada (CDMO) de medicamentos biológicos para farmacêuticas e biotechs.
+3|A|Fazenda vertical|Fazenda vertical com cultivo hidropônico interno altamente automatizado.
+4|S|IA para patologia|Ferramentas e serviços de pesquisa em patologia com inteligência artificial.
+5|S|Biofarmacêutica|Biofarmacêutica que desenvolve medicamentos com modelo de P&D centrado em ativos.
+6|M|Games infantis|Desenvolvedora e editora de jogos para celular de educação e entretenimento infantil.
+7|C|Moda e acessórios de luxo acessível|Marca global de luxo acessível: bolsas, calçados e roupas.
+8|F|Corretora online|Corretora online sem comissão focada nos EUA.
+9|F|Dados e analytics financeiros|Inteligência financeira e software de risco e análise de carteiras.
+10|S|Plano de saúde Medicare Advantage|Plano Medicare Advantage verticalizado e apoiado em tecnologia.
+11|T|Observabilidade de software|Plataforma de observabilidade que reduz volume e custo de dados e acelera a correção de falhas.
+12|T|Plataforma de viagens|Plataforma de viagens com avaliações de usuários, dicas e reservas online na China.
+13|S|Biotecnologia|Biotech em fase clínica: licenciamento, desenvolvimento e fabricação de biológicos.
+14|S|Biotecnologia|Biotech em fase clínica com terapias para esteato-hepatite não alcoólica (NASH).
+15|S|Biofarmacêutica|Biofarmacêutica em fase avançada com terapias-alvo para doenças imunomediadas.
+16|S|Biotecnologia (anticorpos)|Biotech em fase clínica que desenvolve anticorpos inovadores.
+17|S|Royalties farmacêuticos|Biofarmacêutica com carteira de royalties de medicamentos comerciais e em desenvolvimento.
+18|F|Previdência para PMEs|Planos de previdência digitais para pequenas e médias empresas.
+19|D|Educação infantil|Empresa chinesa de educação na primeira infância.
+20|S|Biotecnologia|Biotech com terapias para câncer, doenças virais e autoimunes.
+21|M|Mídia digital|Empresa de mídia digital apoiada em tecnologia.
+22|M|Streaming de música|Plataforma de streaming de música na China.
+23|S|Biotecnologia|Biotech em fase clínica com inibidor oral de KIT para doenças alérgicas e autoimunes.
+24|x
+25|S|Biotecnologia|Biotech em fase de desenvolvimento clínico para câncer e doenças autoimunes.
+26|D|Educação digital complementar|Empresa de reforço escolar digital.
+27|S|Biotecnologia (doenças raras)|Biotech que desenvolve e comercializa terapias para doenças raras na China.
+28|C|Moda feminina|Varejista, estilista e fabricante de roupas e acessórios femininos na Índia.
+29|T|Software de crédito imobiliário|SaaS white-label para originação de financiamento imobiliário em bancos e financeiras.
+30|S|Oftalmologia (biotecnologia)|Biotech em fase clínica de medicamentos oftalmológicos na China.
+31|T|Gestão de conhecimento com IA|Plataforma para criar, gerenciar e entregar conteúdo de conhecimento com IA.
+32|S|CDMO de bioconjugados|Descoberta, desenvolvimento e fabricação de conjugados anticorpo-fármaco (ADC).
+33|R|Marketplace imobiliário|Marketplace online que simplifica a compra e venda de imóveis residenciais.
+34|F|Crédito imobiliário|Uma das maiores financeiras de crédito habitacional com captação de depósitos da Índia.
+35|T|Gestão de contratos com IA|Plataforma de gestão inteligente de contratos com IA própria.
+36|F|Tecnologia para bancos|Experiências digitais e mobile para instituições financeiras oferecerem produtos.
+37|R|Espaços de trabalho flexíveis|Rede de escritórios flexíveis com tecnologia para empresas em Pequim.
+38|T|Assistência ao motorista e direção autônoma|Sistemas avançados de assistência ao motorista e tecnologia de direção autônoma.
+39|T|ERP|Fornecedora europeia de ERP e serviços para empresas nos países nórdicos e Benelux.
+40|S|Biotecnologia (neurologia)|Biotech em fase clínica com medicamento para esquizofrenia e psicose ligada ao Alzheimer.
+41|T|SaaS de faturamento para utilities|SaaS de faturamento e gestão de clientes para empresas de energia e saneamento.
+42|F|Checkout e pagamentos online|Checkout otimizado, pagamentos e antifraude para varejistas online.
+43|A|Alimentos embalados|Alimentos embalados na Índia: molhos, condimentos e snacks prontos.
+44|F|Corretora online|Corretora e plataforma de gestão de patrimônio pelo celular.
+45|T|Verificação de identidade biométrica|Plataforma de verificação de identidade por biometria.
+46|M|Mídia digital|Empresa global de mídia e tecnologia.
+47|D|Ensino de idiomas online|Plataforma global de aprendizado de idiomas para consumidores.
+48|T|Marketplace de folhetos digitais|Marketplace mobile que conecta varejistas e consumidores por folhetos digitais.
+49|F|Gestão de patrimônio|Gestora de patrimônio indiana para famílias de alta renda.
+50|S|Rede de hospitais|Rede de hospitais privados integrada no sul da Índia.
+51|S|Gestão de clínicas de oncologia|Ferramentas e estrutura para clínicas de oncologia melhorarem o cuidado.
+52|S|Atenção primária para idosos|Rede de centros de atenção primária para idosos do Medicare nos EUA.
+53|S|Biofarmacêutica (hipertensão)|Biofarmacêutica em fase clínica para tratamento de hipertensão.
+54|R|Portal imobiliário|Marketplace online de compra e venda de imóveis da Suécia.|Suécia
+55|C|Marketplace de artesanato|Marketplace global de produtos artesanais, vintage e materiais de artesanato.
+56|C|Rede de restaurantes|Rede de restaurantes rápidos de hot pot chinês na China.
+57|D|Gestão financeira de escolas|Plataforma de gestão escolar com pagamentos, financeiro e comunicação.
+58|S|Tecnologia odontológica|Tecnologia odontológica para dentistas salvarem dentes com cárie.
+59|T|Software de recrutamento com IA|Software de recrutamento preditivo com IA e jogos de neurociência.
+60|C|Varejo omnicanal|Varejista omnicanal no Leste Europeu com marcas próprias.
+61|F|Corretora de renda fixa|Corretora independente de produtos de renda fixa.
+62|T|Dados e analytics|Soluções de dados e analytics para grandes empresas.
+63|C|Hospedagem (marketplace)|Marketplace de reserva de hospedagem no mundo todo.
+64|C|Revenda de moda (marketplace)|Marketplace de revenda de moda entre pessoas.
+65|T|Gestão de infraestrutura de TI|Software de gestão de infraestrutura e desempenho de cargas virtualizadas.
+66|S|Atenção domiciliar|Atendimento médico domiciliar com risco assumido para pacientes crônicos de alto risco.
+67|F|Financiamento de capital de giro|Financiamento da cadeia de fornecedores (capital de giro).
+68|C|Moda de luxo|Marca global de moda de luxo sediada em Sydney.|Austrália
+69|L|Mobilidade por aplicativo|Aplicativo de transporte e entregas que conecta usuários a motoristas.
+70|T|Software de capacitação de vendas|Software de enablement de vendas e gestão de conteúdo comercial.
+71|F|Gestão de sinistros automotivos|Serviços para seguradoras e setor automotivo que agilizam a gestão de sinistros.
+72|S|Saúde animal|Fabricante de produtos veterinários, principalmente no Brasil.|Brasil
+73|F|Meios de pagamento|Soluções de pagamento no Oriente Médio e na África.
+74|T|Serviços de TI para governo|Integradora de tecnologia que presta serviços técnicos ao governo dos EUA.
+75|T|Software para varejo|Plataforma omnicanal de operações, analytics e engajamento para varejistas.
+76|T|Cibersegurança|Proteção de endpoints em nuvem (cibersegurança).
+77|F|Meios de pagamento|Plataforma única para empresas aceitarem pagamentos no mundo todo.
+78|T|Plataforma de dados de clientes|Plataforma de dados e engajamento de clientes em tempo real.
+79|S|Tecnologia para saúde|Serviços e soluções de tecnologia para o setor de saúde.
+80|C|Chá (marca e varejo)|Marca e varejista de chás na China.
+81|B|Engenharia para utilities|Engenharia, consultoria e automação para utilities e indústrias.
+82|M|Rede social|Plataforma de mídia e mensagens com conteúdo em vídeo (Snapchat).
+83|T|Software para seguradoras|Soluções de tecnologia para seguradoras de ramos elementares.
+84|T|Colaboração no trabalho|Plataforma de colaboração em nuvem para empresas.
+85|C|Serviços locais (marketplace)|Um dos maiores marketplaces de serviços locais (delivery e outros) da China.
+86|T|Internet e e-commerce|Plataforma de entretenimento, e-commerce e serviços financeiros digitais do Sudeste Asiático.
+87|C|Gestão hoteleira|Gestora independente de hotéis com mais de 25 mil quartos nos EUA, Canadá e Caribe.
+88|S|Equipamentos médicos (cirurgia)|Tecnologia médica com soluções integradas para o centro cirúrgico.
+89|T|Comparador online|Portal que ajuda consumidores a comparar ofertas de reformas a serviços financeiros.
+90|F|Tecnologia para gestão de patrimônio|Tecnologia e administração para a indústria de gestão de patrimônio.
+91|F|Dados financeiros|Dados financeiros independentes, avaliação e infraestrutura de processamento de negociações.
+92|T|Dados meteorológicos|Dados meteorológicos privados e apoio à decisão na Europa.
+93|F|Corretora e banco de investimento online|Plataformas eletrônicas de negociação multiativos para investidores de varejo e institucionais.
+94|C|Agência de viagens online|Agência de viagens online na América Latina.
+95|B|Eficiência energética terceirizada|Programas terceirizados de eficiência energética e gestão de demanda na América do Norte.
+96|C|Rede de restaurantes|Restaurantes como Barcelona Wine Bar e Bartaco.
+97|F|Administração de fundos|Serviços de administração e processamento de operações.
+98|C|Delivery de comida|Rede global de plataformas de pedidos de comida online.
+99|F|Gestora de crédito|Gestora global especializada em crédito alternativo e high yield.
+100|L|Transporte de granéis líquidos|Logística de transporte doméstico de cargas líquidas e fluidizadas a granel na Índia.
+101|M|Marketing para fãs de música|Plataforma online de marketing e produtos para fãs de música country.
+102|F|Gestora de recursos|Gestora global de recursos com presença forte na Europa e na América Latina.
+103|S|Gestão de benefícios médicos|Protocolos baseados em evidência para planos de saúde gerenciarem benefícios médicos.
+104|F|Pagamentos no e-commerce|Plataforma global de pagamentos para e-commerce.
+105|T|Gestão de conteúdo em nuvem|Plataforma em nuvem de gestão de conteúdo e colaboração para empresas.
+106|I|Equipamentos de áudio, vídeo e redes|Fabricante de produtos de áudio, vídeo, redes, energia e vigilância para instaladores.
+107|M|Classificados digitais|Classificados digitais do grupo Axel Springer, maior editora digital da Europa.
+108|F|Bolsa de opções|Maior holding de bolsa de opções do mundo.
+109|C|Supermercados|Rede de supermercados com produtos básicos para casa e cuidados pessoais na Índia.
+110|T|Monitoramento de aplicações|Monitoramento em tempo real do desempenho de aplicações e negócios.
+111|C|Hipermercados|Operadora de hipermercados na China.
+112|B|Terceirização de RH|Soluções de recursos humanos terceirizados para empresas.
+113|C|Cosméticos|Fabricante de cosméticos, hoje parte da Estée Lauder.
+114|T|Serviços de cloud|Ajuda empresas a adotar e gerenciar aplicações em nuvem; comprada pela Wipro.
+115|B|Programas de fidelidade|Soluções de fidelidade e engajamento de clientes.
+116|T|Software de avaliações de clientes|Software para marcas e varejistas coletarem e exibirem avaliações de clientes.
+117|F|Corretora online de opções|Plataformas de negociação de opções; comprada pela E*Trade.
+118|C|Concessionárias de veículos|Grupo nacional de concessionárias de automóveis na China.
+119|E|Serviços de óleo e gás|Serviços para produtoras de petróleo e gás na América do Norte.
+120|F|Banco|Banco privado indiano com serviços para pessoas e empresas.
+121|T|Data centers|Data centers, nuvem híbrida e serviços gerenciados.
+122|C|Clube de vendas online|Clube de vendas online privadas na Espanha, Itália, Brasil e México; comprado pela Vente-Privee.
+123|F|Previdência e gestão de patrimônio|Previdência e gestão de patrimônio na América Latina.
+124|C|E-commerce de luxo|E-commerce de estilo de vida e luxo; comprado pela Hudson's Bay.
+125|T|Software para viagens e logística|Software e serviços para empresas de viagens, transporte e logística.
+126|B|Engenharia e arquitetura|Engenharia, arquitetura, projetos e consultoria.
+127|E|Infraestrutura|Desenvolvedora indiana de infraestrutura, em liquidação.
+128|C|E-commerce|Maior conglomerado de e-commerce da China, com negócios B2B e de consumo.
+129|S|Medicina diagnóstica|Uma das principais empresas de diagnóstico médico da Alemanha e da Bélgica.|Alemanha, Bélgica
+130|C|E-commerce de beleza|Varejista online de produtos de beleza na China.
+131|C|Programa de fidelidade|Programa de fidelidade em coalizão que acumula milhas a cada voo.
+132|S|Serviços farmacêuticos (CDMO)|Pesquisa, fabricação e desenvolvimento de medicamentos para a indústria farmacêutica.
+133|S|Pronto atendimento|Rede de clínicas de pronto atendimento sem agendamento; comprada pela Optum.
+134|F|Bolsa de valores|B3 (antiga BM&FBovespa), principal bolsa da América Latina.
+135|F|Meios de pagamento|Soluções de pagamento e processamento de transações em países emergentes.
+136|C|E-commerce local|E-commerce local no Brasil com ofertas de entretenimento, varejo e turismo.|Brasil
+137|M|Sites de carreira|Sites especializados de carreira e serviços relacionados.
+138|T|Infraestrutura de data center|Projeto, implantação e manutenção de infraestrutura de data centers na América Latina.
+139|B|Propriedade intelectual|Transações e consultoria em propriedade intelectual.
+140|T|Engenharia e serviços de TI|Engenharia de projetos, sistemas embarcados, geoprocessamento e serviços de TI.
+141|T|Serviços de internet para PMEs|Serviços de internet para pequenas empresas venderem online.
+142|T|Software de gestão para varejo|Software de gestão para o varejo no Brasil.|Brasil
+143|C|E-commerce de ofertas relâmpago|E-commerce de ofertas relâmpago com desconto em lazer, serviços e alimentação.
+144|T|Semicondutores (fabless)|Empresa fabless de chips processadores multimídia para PCs e celulares.
+145|T|Software de engenharia|Software de projeto de produto, engenharia e computação em nuvem.
+146|S|Serviços para acidentes de trabalho|Soluções especializadas para o seguro de acidentes de trabalho; comprada pela One Call.
+147|A|Comercialização de commodities agrícolas|Gestão de commodities que conecta produtores e compradores de alimentos, ração e combustível; comprada pela Marubeni.
+148|T|Serviços de TI e BPO|Serviços de TI, terceirização de processos (BPO) e consultoria.
+149|M|Rede social|Meta (antiga Facebook): redes sociais e tecnologia de conexão entre pessoas.
+150|F|Banco|Banco comercial e de trust, hoje parte do JPMorgan Chase.
+151|B|Terceirização de vendas B2B|Soluções terceirizadas de crescimento de vendas B2B, com remuneração por desempenho.
+152|T|Software de mensagens|Soluções de mensagens para empresas.
+153|B|Terceirização de processos (BPO)|Terceirização de serviços de negócios e tecnologia para empresas no mundo todo.
+154|M|Rede social|Rede social chinesa.
+155|T|Semicondutores (ASIC)|Chips específicos (ASIC) para eletrônicos de consumo e processamento de imagem.
+156|T|Reconhecimento de voz|Soluções de voz e linguagem para empresas e consumidores.
+157|M|Agência digital|Agência digital global que cria serviços e produtos digitais para grandes marcas; comprada pela WPP.
+158|T|Software para varejo e hotelaria|Sistemas de TI para varejo, postos e pubs na Europa; comprada pela MICROS (hoje Oracle Hospitality).
+159|S|Software para saúde|Soluções de TI e saúde digital para o setor de saúde.
+160|T|Cibersegurança|Antivírus e segurança na internet para casas e empresas.
+161|O||Investimento da General Atlantic.
+162|C|E-commerce e pagamentos|Um dos maiores ecossistemas de e-commerce e pagamentos da América Latina.
+163|S|Tecnologia para saúde|Engajamento e transparência para o consumidor de saúde (hoje Change Healthcare).
+164|T|Navegação GPS|Fabricante alemã de aparelhos e software de navegação GPS; comprada pela Garmin.|Alemanha
+165|T|Consultoria de TI|Consultoria e implantação de TI.
+166|F|Processamento de pagamentos|Processamento de pagamentos para vários tipos de negócio; comprada pela TSYS.
+167|T|Software para telecom|Sistemas de suporte à operação de telecom no Reino Unido; comprada pela CSG.|Reino Unido
+168|T|Computadores e hardware|Tecnologia para consumidores, empresas e corporações (computadores e equipamentos).
+169|S|Administradora de benefícios de saúde|Administradora de benefícios e gestão de saúde no Brasil.|Brasil
+170|B|Informação para indústria|Ferramentas e serviços de informação para energia, defesa, aeroespacial, construção e automotivo.
+171|F|Índices e analytics de investimento|Ferramentas de apoio à decisão (índices e analytics) para investidores.
+172|F|Pagamentos eletrônicos|Serviços globais de pagamento eletrônico; comprada pelo Ingenico.
+173|T|Servidores e computação|Plataformas de servidores e racks integrados de nova geração.
+174|C|Supermercado online|Supermercado online verticalizado no México.|México
+175|A|Ingredientes para alimentos vegetais|Biologia sintética para ingredientes de alimentos e bebidas à base de plantas.
+176|T|Satélites de radar|Constelação de satélites de radar de abertura sintética (SAR) e inteligência a partir do espaço.
+177|S|Biotecnologia (Alzheimer)|Biotech pré-clínica com terapia anti-amiloide para Alzheimer.
+178|C|Cafeterias|Rede de cafés e matcha com cardápio diferenciado.
+179|S|Biotecnologia (respiratória)|Biotech em fase clínica com medicamento para doenças respiratórias.
+180|E|Software para redes elétricas|Software e serviços de simulação de rede elétrica e mercado de energia.
+181|T|Chips de inteligência artificial|Infraestrutura de IA: chips de inferência em sistemas integrados de rack.
+182|S|Biofarmacêutica|Biofarmacêutica com peptídeos orais para doenças autoimunes.
+183|S|Biotecnologia (oncologia)|Biotech em fase clínica com terapias de peptídeos para alvos de câncer.
+184|M|Clube de futebol e estádio|Grupo dono do Club América, do Estádio Banorte e dos imóveis vizinhos, em parceria com a Ollamani.
+185|x
+186|F|Gestão de patrimônio|Plataforma de gestão de patrimônio apoiada em tecnologia.
+187|F|Banco|Um dos maiores bancos do México: varejo, cartões, seguros, previdência e gestão de patrimônio.|México
+188|C|Rede de restaurantes|Rede australiana de frango na brasa de origem libanesa.|Austrália
+189|A|Snacks embalados|Snacks embalados na Índia: batata chips e salgadinhos.
+190|T|Software financeiro corporativo|Plataforma de planejamento, consolidação e relatórios financeiros.
+191|S|Cuidadores e serviços domésticos|Serviços de cuidado pessoal e emprego doméstico nos EUA.
+192|T|Marketplaces de barcos|Marketplaces online de compra e venda de barcos (BoatTrader, YachtWorld, Boats.com).
+193|C|Varejo de beleza omnicanal|Varejo e distribuição omnicanal de beleza e cuidados pessoais na Indonésia.|Indonésia
+194|L|Automação de armazéns|Soluções de automação de armazéns com robôs.
+195|T|CRM e marketing|CRM e plataforma de engajamento de clientes europeia.
+196|T|Software de RH|Plataforma de RH e gestão trabalhista em nuvem no Japão.|Japão
+197|T|SaaS vertical|SaaS multivertical no Brasil: construção, inteligência jurídica e eficiência operacional.|Brasil
+198|F|Parcelamento sem juros|Fintech de parcelamento sem juros via UPI na Índia.
+199|S|Biotecnologia (oncologia)|Biotech em fase clínica com degradadores de proteína para oncologia e imunologia.
+200|T|Plataforma para desenvolvedores|Plataforma interna de desenvolvimento com agentes de IA para engenharia de software.
+201|S|Centros cirúrgicos ambulatoriais|Rede de centros cirúrgicos ambulatoriais de ortopedia e coluna.
+202|C|Cosméticos naturais|Marca de skincare vegano e natural com algas.
+203|M|Conectividade IoT|Plataforma global de conectividade para Internet das Coisas (IoT).
+204|x
+205|T|Marketing de aplicativos|Plataforma com IA para desenvolvedores de apps atraírem usuários e monetizarem.
+206|C|Perfumaria|Casa de perfumes inspirada na herança do Oriente Médio.
+207|T|Gestão de nuvem|Soluções simplificadas de gestão de nuvem para empresas.
+208|B|Contabilidade e consultoria|Contabilidade, impostos, auditoria, riscos e transformação digital.
+209|S|Gestão de clínicas de urologia|Gestão de clínicas independentes de urologia.
+210|E|Software de risco climático|Software de modelagem de riscos climáticos (incêndios) e resposta operacional.
+211|T|Automação de contas a pagar e receber|SaaS para o financeiro gerenciar contas a pagar e a receber.
+212|T|Software para aluguel por temporada|Software para proprietários e gestores de aluguel por temporada.
+213|T|Software de tesouraria|SaaS de gestão de liquidez e tesouraria para CFOs.
+214|T|Engajamento de clientes com IA|Plataforma omnicanal de experiência e engajamento de clientes com IA.
+215|C|Roupas esportivas|Marca de roupas esportivas e de lazer.
+216|I|Reciclagem de borracha|Transforma borracha reciclada em produtos de alto desempenho.
+217|S|Biofarmacêutica (neuropsiquiatria)|Biofarmacêutica em fase clínica com medicamentos neuropsiquiátricos.
+218|S|Saúde em instituições de longa permanência|Atenção primária e saúde mental para pacientes em instituições de longa permanência.
+219|S|Biofarmacêutica (obesidade)|Biofarmacêutica em fase clínica para obesidade e doenças cardiometabólicas.
+220|M|Mídia e classificados de automóveis|App de mídia e classificados de automóveis.
+221|T|IA para criação de vídeo|Pesquisa aplicada em IA para arte, entretenimento e criatividade.
+222|S|App de saúde da mulher|App de saúde da mulher e fertilidade.
+223|F|Escritório de investimentos terceirizado|Escritório de investimentos terceirizado para clientes institucionais e privados.
+224|E|Eficiência energética e descarbonização|Desenvolvedora, investidora e gestora focada em eficiência energética e descarbonização.
+225|A|Cerveja sem álcool|Fabricante de cerveja artesanal sem álcool e água com lúpulo.
+226|S|Dados para captação de pacientes|Plataforma de dados para atrair e engajar pacientes e beneficiários.
+227|E|Padrões de sustentabilidade|Padrões e benchmarks de sustentabilidade para ativos reais.
+228|M|Classificados online|Grupo de classificados online na Europa.
+229|T|Automação de marketing|Software de automação de vendas e marketing para agências e pequenas empresas.
+230|S|Rede de hospitais|Rede de hospitais de preço acessível no norte da Índia.
+231|T|Receitas acessórias para viagens|Plataforma de receitas acessórias (upgrades) para empresas de viagem.
+232|R|Portal imobiliário|Portal de classificados imobiliários na Holanda.|Holanda
+233|C|Ótica online|Varejo de óculos direto ao consumidor no Oriente Médio.
+234|F|Banco como serviço|Crédito, pagamentos, banking e antifraude para empresas no Brasil.|Brasil
+235|M|Direitos esportivos e mídia|Distribuição, produção de conteúdo e geração de receita para entidades esportivas.
+236|T|Distribuição de viagens|Plataforma global que conecta fornecedores e compradores do setor de viagens.
+237|C|Comida para cachorro|Fabricante e distribuidora de comida fresca para cães.
+238|E|Serviços para eólica offshore|Serviços para energia eólica offshore.
+239|C|Clínicas veterinárias|Plataforma de clínicas veterinárias em parceria com veterinários.
+240|C|Serviços residenciais|Serviços residenciais de ar-condicionado, encanamento e elétrica.
+241|S|Rede de hospitais|Rede de hospitais multidisciplinares no México.|México
+242|T|ERP open source|Aplicações de gestão open source para pequenas e médias empresas.
+243|T|Gestão de força de trabalho|Software de gestão de força de trabalho.
+244|T|Software para o setor de bebidas alcoólicas|Tecnologia de pagamentos e dados para o setor de bebidas alcoólicas.
+245|T|Gestão de eventos|Plataforma de reservas e gestão de eventos.
+246|S|Benefícios de saúde|Plataforma de benefícios de saúde oferecidos por empregadores.
+247|T|Gestão de gastos corporativos|Plataforma em nuvem de gestão de gastos corporativos.
+248|E|Recarga de veículos elétricos|Soluções de recarga para veículos elétricos.
+249|T|Software para serviços residenciais|Plataforma de gestão para pequenas empresas de serviços residenciais.
+250|F|Pagamentos digitais|Plataforma indiana de pagamentos digitais e serviços financeiros.
+251|A|Laticínios|Produtora e distribuidora de laticínios premium e alimentos na Indonésia.|Indonésia
+252|M|Tecnologia de mídia|Transmissão em nuvem, distribuição e monetização de conteúdo para mídia.
+253|D|Plataforma de aprendizagem|Plataforma global de aprendizagem e engajamento (quizzes).
+254|S|Hospitais oftalmológicos|Rede de hospitais oftalmológicos na Índia.
+255|S|Insumos para bioprocessos|Soluções de uso único para bioprocessos de biofarmacêuticas na China.
+256|C|Serviços para pets|Banho e tosa, hospedagem, creche e adestramento de animais.
+257|B|Avaliação de sustentabilidade|Avaliações (ratings) de sustentabilidade de empresas.
+258|F|Pagamentos embarcados|Plataforma de pagamentos embarcados para negócios digitais.
+259|S|Monitoramento remoto de pacientes|Gestão remota de cuidado de pacientes com tecnologia.
+260|S|Saúde mental para idosos|Plataforma de saúde mental para idosos e pessoas com doença mental grave.
+261|F|Seguros digitais|Plataforma de seguros digitais.
+262|E|Energia solar fora da rede|Fabricante de lanternas e kits solares para populações sem rede elétrica.
+263|T|Cibersegurança|Plataforma de segurança de endpoints com confiança zero.
+264|S|Pesquisa clínica|Organização de pesquisa que conduz estudos clínicos com prestadores de saúde.
+265|F|Negociação de criptoativos|Soluções institucionais de negociação de criptoativos.
+266|C|E-commerce de moda|Varejista online global de moda e estilo de vida.
+267|S|Benefícios suplementares de saúde|Benefícios suplementares e engajamento de beneficiários para planos de saúde.
+268|T|Hospedagem e e-commerce|Hospedagem, nuvem e ferramentas de e-commerce para pequenas e médias empresas.|Brasil
+269|F|Pagamento instantâneo de salários|Pagamento em tempo real de salários por meios digitais.
+270|L|Logística internacional|Operadora logística independente de comércio internacional na China.
+271|S|Saúde digital|Saúde digital focada em mercados emergentes.
+272|T|Planejamento da cadeia de suprimentos|SaaS de planejamento da cadeia de suprimentos.
+273|F|Custódia de ativos digitais|Plataforma para guardar, transferir e emitir ativos digitais.
+274|T|Folha de pagamento e RH|SaaS de folha de pagamento e gestão de RH.
+275|S|Fisioterapia|Rede de fisioterapia.
+276|T|IA para marketing|Infraestrutura de IA sem código para otimizar marketing.
+277|S|Atenção primária baseada em valor|Atenção primária baseada em valor para idosos latinos nos EUA.
+278|F|Adquirência|Credenciadora (adquirente) independente na Colômbia.|Colômbia
+279|B|Reciclagem e resíduos comerciais|Marketplace com tecnologia para reciclagem e coleta de resíduos comerciais.
+280|S|Biofarmacêutica (oncologia)|Biofarmacêutica com conjugados anticorpo-fármaco e biespecíficos para câncer.
+281|T|Infraestrutura de dados para IA|Infraestrutura de dados para IA, deep learning e data centers com GPU.
+282|C|Centros de bem-estar|Rede de serviços de bem-estar preventivo.
+283|F|Pagamentos com bitcoin|App global de pagamentos rápidos com bitcoin.
+284|I|Aeroespacial (espaço comercial)|Empresa de espaço comercial.
+285|D|Sistemas de ensino para escolas|Plataforma de ensino para escolas particulares de educação básica no Brasil.|Brasil
+286|S|Cuidado integrado para idosos (PACE)|Operadora e prestadora integrada para idosos elegíveis a casas de repouso.
+287|M|Entretenimento social ao vivo|Plataforma de entretenimento social nas Filipinas.|Filipinas
+288|M|Classificados online|Grupo suíço de classificados e marketplaces digitais.|Suíça
+289|T|Identidade digital e biometria|Autenticação de identidade digital e biometria.
+290|T|Acesso remoto|Software de suporte e acesso remoto.
+291|T|Logs e segurança|Plataforma em nuvem de logs e analytics de segurança.
+292|T|Software de RH|Plataforma global de tecnologia de RH personalizável.
+293|T|Integração de dados|Plataforma em nuvem de integração e transformação de dados.
+294|C|Marketplace de relógios de luxo|Marketplace digital de relógios de luxo novos e usados.
+295|T|Folha de pagamento e RH para PMEs|Folha de pagamento, benefícios e RH em nuvem para pequenas empresas.
+296|S|Sequenciamento genético|Tecnologia de sequenciamento de genoma para pesquisa e uso clínico.
+297|S|Cuidado de idosos e deficiência|Tecnologia em saúde como alternativa aos modelos tradicionais de cuidado a idosos e pessoas com deficiência.
+298|C|E-commerce|Marketplace e e-commerce da Turquia.|Turquia
+299|C|Cafeterias (franquia)|Franqueado da rede de cafés % Arabica.
+300|D|Requalificação profissional online|Plataforma de cursos online para requalificação profissional na América Latina.
+301|T|Gestão de despesas|Plataforma de gestão de gastos para o financeiro.
+302|F|Ecossistema de pagamentos digitais|Ecossistema digital de banking, pagamentos, viagens e varejo no Vietnã.|Vietnã
+303|T|Atendimento ao cliente|Plataforma de experiência e atendimento ao cliente.
+304|D|Software para escolas|SaaS para escolas medirem e acompanharem o desempenho integral dos alunos.
+305|F|Fintech de cartões|Alternativa digital gratuita a débito e crédito no México.|México
+306|F|Pagamentos internacionais|Pagamentos para lojistas chineses que vendem no exterior.
+307|D|Ferramentas de e-learning|SaaS de treinamento online e criação de cursos.
+308|B|Informação de mercado de energia e commodities|Inteligência de mercado independente de energia e commodities.
+309|T|Gestão remota de TI|Monitoramento e gestão remota de TI com automação preditiva.
+310|F|Meios de pagamento|Provedor de pagamentos na Europa.
+311|T|Gestão de identidade e acesso|Orquestração de identidade e autenticação.
+312|C|Sabonetes e cuidados pessoais (franquia)|Franquia de produtos de cuidado pessoal e da casa à base de plantas.
+313|T|Software para salões de beleza|Software e pagamentos integrados para beleza e bem-estar.
+314|S|Tecnologia para saúde baseada em valor|Tecnologia para prestadores no cuidado baseado em valor.
+315|C|Eletrônicos recondicionados|Marketplace global de eletrônicos recondicionados.
+316|F|Serviços financeiros com bitcoin|Serviços financeiros e infraestrutura para bitcoin.
+317|C|Moda infantil online|Varejo online de roupas e acessórios infantis.
+318|T|Comunicação interna|Soluções digitais de comunicação interna.
+319|S|Equipamentos médicos|Plataforma de tecnologia e equipamentos médicos para mercados emergentes.
+320|S|Cuidado virtual de doenças crônicas|Atendimento virtual para doenças crônicas, saúde mental e estilo de vida.
+321|F|Seguro cibernético|Seguro e cibersegurança para empresas gerirem risco cibernético.
+322|S|Tecnologia para Medicaid e Medicare|Tecnologia e serviços para populações do Medicaid, Medicare e ACA.
+323|C|Varejo de beleza|Varejista de beleza e estilo de vida na China.
+324|S|Acesso a medicamentos especiais|Serviços com tecnologia para pacientes acessarem medicamentos especiais.
+325|T|Dados para bens de consumo|Dados, analytics e tecnologia para marcas e varejistas de produtos naturais e saudáveis.
+326|F|Finanças pessoais|Aconselhamento financeiro e poupança automática para consumidores.
+327|C|Ração premium para pets|Marca premium de alimentos para pets.
+328|F|Administração de fundos|Administradora independente de fundos de capital privado nos EUA.
+329|S|Biotecnologia (angioedema)|Biotech em fase clínica para angioedema hereditário.
+330|C|Maquiagem|Marca chinesa de maquiagem.
+331|C|Varejo multicategoria|Varejo físico e online de alimentos, moda e eletrônicos na Índia.
+332|T|Identidade digital e antifraude|Autenticação de identidade digital e antifraude.|Brasil
+333|R|Portal imobiliário|Plataforma de informação e transações imobiliárias.
+334|C|Roupas esportivas (DTC)|Varejista multinacional de roupas esportivas direto ao consumidor.
+335|T|Plataforma low-code|SaaS low-code para criar e implantar aplicações sob medida.
+336|C|Namoro online|Líder internacional em namoro online.
+337|S|Atendimento virtual e navegação em saúde|Atendimento virtual integrado e navegação no sistema de saúde.
+338|S|Saúde digital|Ecossistema digital de saúde física e mental no Brasil.|Brasil
+339|M|Telecom e serviços digitais|Plataforma de telecomunicações e serviços digitais acessíveis na Índia.
+340|S|Biofarmacêutica (oncologia)|Biofarmacêutica de terapias para câncer e imunologia.
+341|D|Plataforma de estudos|Plataforma online de estudos para criar e compartilhar conteúdo educacional.
+342|C|Supermercado online de frescos|E-commerce de alimentos frescos na China.
+343|D|Preparatório para concursos online|Preparatório online com aulas ao vivo em várias línguas na Índia.
+344|S|Terapia para autismo (ABA)|Análise do comportamento aplicada e serviços para pessoas com autismo.
+345|S|Biotecnologia (sistema nervoso)|Biotech em fase clínica para doenças do sistema nervoso central.
+346|F|Gestão de patrimônio|Planejamento financeiro, gestão de investimentos e aposentadoria.
+347|T|Atribuição de marketing mobile|Analytics e atribuição para marketing de aplicativos.
+348|D|Reforço escolar online|Plataforma de reforço escolar online na Indonésia.|Indonésia
+349|E|Remediação de resíduos|Soluções de remediação e gestão de resíduos com biotecnologia.
+350|F|Pagamentos em mercados emergentes|Facilitadora internacional de pagamentos para mercados emergentes.
+351|T|Antifraude com IA|Gestão de fraudes no e-commerce com IA.
+352|T|Analytics de produto|SaaS de analytics e feedback para adoção de produtos digitais.
+353|S|Clínicas para empregadores|Atenção primária e gestão de saúde populacional para empresas.
+354|C|Seminovos online|E-commerce de compra e venda de carros usados no México.|México
+355|C|Marcas de beleza|Incubadora e aceleradora de marcas de beleza.
+356|F|Banco digital|Banco digital brasileiro.|Brasil
+357|C|Reservas de viagens online|Plataforma de reservas de viagens.
+358|R|Plataforma imobiliária sem corretor|Transações imobiliárias entre pessoas na Índia.
+359|T|Plataforma de produtos digitais|Plataforma para produtores criarem, venderem e gerirem produtos digitais.
+360|T|Gestão de dispositivos e identidade|Plataforma de diretório e gestão de dispositivos para TI.
+361|C|Marketplace de tênis|Marketplace de tênis, streetwear e acessórios de edição limitada.
+362|S|Genéricos especiais|Farmacêutica de genéricos especiais e isentos de prescrição.
+363|S|Agendamento médico online|Plataforma de saúde digital que conecta médicos e pacientes na Europa.
+364|C|Marketplace de baixo preço|Marketplace online de produtos baratos.
+365|T|SaaS de engajamento e pagamentos|SaaS de engajamento de clientes e pagamentos digitais.
+366|C|Produtos de limpeza sustentáveis|Varejo online de produtos de limpeza e cuidados pessoais naturais.
+367|R|Aluguel residencial online|Marketplace imobiliário completo focado em aluguel residencial.
+368|R|Portal imobiliário|Portal imobiliário online nos Emirados Árabes.|Emirados Árabes Unidos
+369|F|Serviços para gestoras e emissores|Serviços a investidores e emissores para gestoras e empresas na Índia.
+370|C|Depilação (franquia)|Franquia de depilação com linha própria de produtos.
+371|M|Streaming de áudio|Plataforma de streaming de áudio na China.
+372|S|Hospitais de cardiologia|Rede privada de hospitais de cardiologia na China.
+373|T|Automação robótica de processos (RPA)|Software de automação robótica de processos.
+374|F|Fintech|Plataforma de tecnologia financeira para consumidores e instituições.
+375|C|Lojas de conveniência|Rede de lojas de conveniência com tecnologia na China.
+376|C|Moda feminina (marca digital)|Marca de moda parisiense nativa digital.|França
+377|D|Ensino superior online|Plataforma de ensino superior online com habilidades digitais.
+378|C|Plataforma de serviços ao consumidor|Plataforma europeia omnicanal de serviços ao consumidor e marcas (portfólio digital da ProSiebenSat.1).
+379|F|Gestão de patrimônio digital (white label)|Plataforma digital white label de investimentos para instituições financeiras.
+380|R|Aluguel residencial|Uma das maiores operadoras de apartamentos para aluguel com marca na China.
+381|T|Software de doações corporativas|Software de doações, voluntariado e engajamento de funcionários.
+382|T|Banco digital para cooperativas e bancos|Soluções de banco digital para cooperativas de crédito e bancos.
+383|C|Rede de restaurantes|Rede de restaurantes de churrasco na Índia e no Oriente Médio.
+384|C|Licenciamento de marcas|Desenvolvimento, gestão e licenciamento de marcas de estilo de vida e entretenimento.
+385|C|Varejo de moda e beleza|Grupo varejista multimarca de moda, acessórios e beleza.
+386|S|Cuidados pós-agudos|Cuidados pós-agudos (atenção domiciliar) com operadoras, hospitais e prestadores.
+387|T|Formulários online|Plataforma de coleta de dados por formulários conversacionais.
+388|C|Marketplace de bricolagem e jardinagem|Marketplace europeu de bricolagem e jardinagem.
+389|M|Plataformas de conteúdo com IA|Empresa chinesa que distribui conteúdo por interesse com IA.
+390|C|Rede de restaurantes|Rede de tacos fast casual.
+391|S|Busca de casas de repouso|Rede que ajuda famílias a encontrar moradia para idosos.
+392|B|Checagem de antecedentes|Checagem de antecedentes de candidatos e funcionários.
+393|C|Benefício de academias|Assinatura que dá acesso a academias, bem-estar, nutrição e sono para funcionários.
+394|F|Maquininhas e pagamentos para PMEs|Pagamentos digitais e comércio para pequenas empresas no México.|México
+395|C|Bares de sucos e café|Rede de bares de sucos e café com ingredientes naturais.
+396|M|Classificados online|Classificados online na China.
+397|C|Restaurantes e cafés|Varejo de alimentação com cinco marcas exclusivas na Indonésia.|Indonésia
+398|F|Gestora de private equity|Gestora de private equity focada em turismo e viagens na China.
+399|R|Dados do mercado imobiliário|Dados e marketing para o mercado imobiliário chinês.
+400|R|Portal imobiliário|Serviços para o portal imobiliário Fang.com.
+401|C|Hotelaria|Grupo hoteleiro privado no leste da China.
+402|C|Rede de farmácias|Terceira maior rede de farmácias do Brasil, presente em todos os estados.|Brasil
+403|F|Crédito online|Plataforma online de empréstimos nos EUA e no Reino Unido.
+404|F|Pagamentos online|Pagamentos eletrônicos para consumidores e empresas na Índia.
+405|L|Ônibus rodoviários|Empresa alemã de ônibus com plataforma online de rotas na Europa.|Alemanha
+406|S|Indústria farmacêutica|Farmacêutica independente mexicana presente em nove países da América Latina.|México
+407|T|Criação de sites|Plataforma em nuvem para criar e manter sites e blogs.
+408|F|Corretora de seguros|Corretora de seguros empresariais especializados e agência de subscrição.
+409|F|Corretora de investimentos|Corretora independente completa para clientes de varejo e institucionais.
+410|M|Mídia digital|Mídia digital que conecta consumidores a produtos e serviços.
+411|D|Ensino de idiomas online|Plataforma online de ensino de idiomas no Brasil.|Brasil
+412|M|Xadrez online|Site para jogar, aprender e assistir xadrez.
+413|T|Software para empresas de serviços|Plataforma em nuvem para empresas de serviços profissionais.
+414|F|Banco digital|Banco digital para consumidores.
